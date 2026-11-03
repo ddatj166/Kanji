@@ -377,10 +377,10 @@ export const AddKanjiModal: React.FC<AddKanjiModalProps> = ({
           body: JSON.stringify({ action: 'update', kanji: updatedKanji }),
         });
 
+        const data = await res.json().catch(() => ({}));
         if (!res.ok) {
-          throw new Error('Không thể lưu chỉnh sửa vào từ điển.');
+          throw new Error(data.error || 'Không thể lưu chỉnh sửa vào từ điển.');
         }
-        const data = await res.json();
         if (onKanjiUpdated) onKanjiUpdated(data.item || updatedKanji);
         onClose();
       } else {
@@ -406,10 +406,10 @@ export const AddKanjiModal: React.FC<AddKanjiModalProps> = ({
           body: JSON.stringify({ action: 'add', kanji: newKanji }),
         });
 
+        const data = await res.json().catch(() => ({}));
         if (!res.ok) {
-          throw new Error('Không thể thêm chữ Kanji mới vào từ điển.');
+          throw new Error(data.error || 'Không thể thêm chữ Kanji mới vào từ điển.');
         }
-        const data = await res.json();
         onKanjiAdded(data.item);
         onClose();
       }

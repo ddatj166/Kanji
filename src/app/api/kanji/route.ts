@@ -2,12 +2,12 @@ import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 import { KanjiEntry } from '@/types/kanji';
+import { createServerSupabaseClient } from '@/lib/supabase/server';
+import { getSupabaseConfig } from '@/lib/supabase/client';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 const BOOK1_FILE = path.join(DATA_DIR, 'book1.json');
 const BOOK2_FILE = path.join(DATA_DIR, 'book2.json');
-const CUSTOM_FILE = path.join(DATA_DIR, 'custom_kanji.json');
-const CUSTOM_IMG_DIR = path.join(process.cwd(), 'public', 'images', 'custom');
 
 function readJsonFile<T>(filePath: string, fallback: T): T {
   try {
@@ -21,52 +21,96 @@ function readJsonFile<T>(filePath: string, fallback: T): T {
   return fallback;
 }
 
-function writeJsonFile(filePath: string, data: any) {
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+function rowToKanjiEntry(row: any): KanjiEntry {
+  const isBookEntry = row.id.startsWith('b1-') || row.id.startsWith('b2-');
+  return {
+    id: row.id,
+    book: isBookEntry ? (row.id.startsWith('b1-') ? 1 : 2) : 3,
+    lesson: row.lesson ?? 1,
+    number: row.number ?? 1,
+    kanji: row.kanji ?? '',
+    han_viet: row.han_viet ?? '',
+    meaning_vi: row.meaning_vi ?? '',
+    meaning_en: row.meaning_en ?? '',
+    onyomi: Array.isArray(row.onyomi) ? row.onyomi : [],
+    kunyomi: Array.isArray(row.kunyomi) ? row.kunyomi : [],
+    strokes: Number(row.strokes) || 0,
+    jlpt: row.jlpt ?? 'N3',
+    mnemonic: row.mnemonic ?? { image_url: '', story: '' },
+    examples: Array.isArray(row.examples) ? row.examples : [],
+    custom: !isBookEntry,
+    isModified: isBookEntry ? true : undefined,
+  };
 }
 
-function cleanupOrphanedImages(customEntries: KanjiEntry[], immediateDeleteUrls: string[] = []) {
-  try {
-    if (!fs.existsSync(CUSTOM_IMG_DIR)) return;
-
-    const referencedFiles = new Set<string>();
-    for (const entry of customEntries) {
-      const url = entry.mnemonic?.image_url || '';
-      if (url.startsWith('/images/custom/')) {
-        referencedFiles.add(path.basename(url));
-      }
-    }
-
-    const immediateFiles = new Set(
-      immediateDeleteUrls
-        .filter((u) => u && u.startsWith('/images/custom/'))
-        .map((u) => path.basename(u))
-    );
-
-    const now = Date.now();
-    const TEN_MINUTES = 10 * 60 * 1000;
-
-    for (const file of fs.readdirSync(CUSTOM_IMG_DIR)) {
-      if (referencedFiles.has(file)) continue;
-      const fullPath = path.join(CUSTOM_IMG_DIR, file);
-      try {
-        const stat = fs.statSync(fullPath);
-        if (immediateFiles.has(file) || now - stat.mtimeMs > TEN_MINUTES) {
-          fs.unlinkSync(fullPath);
-        }
-      } catch {
-        // Ignore individual file errors
-      }
-    }
-  } catch (err) {
-    console.error('Error cleaning up orphaned images:', err);
-  }
+function kanjiEntryToRow(entry: KanjiEntry, userId: string) {
+  const isBookEntry = entry.id.startsWith('b1-') || entry.id.startsWith('b2-');
+  return {
+    id: entry.id,
+    user_id: userId,
+    book: isBookEntry ? (entry.id.startsWith('b1-') ? 1 : 2) : 3,
+    lesson: Number(entry.lesson) || 1,
+    number: Number(entry.number) || 1,
+    kanji: entry.kanji || '',
+    han_viet: entry.han_viet || '',
+    meaning_vi: entry.meaning_vi || '',
+    meaning_en: entry.meaning_en || '',
+    onyomi: Array.isArray(entry.onyomi) ? entry.onyomi : [],
+    kunyomi: Array.isArray(entry.kunyomi) ? entry.kunyomi : [],
+    strokes: Number(entry.strokes) || 0,
+    jlpt: entry.jlpt || 'N3',
+    mnemonic: entry.mnemonic || { image_url: '', story: '' },
+    examples: Array.isArray(entry.examples) ? entry.examples : [],
+    custom: !isBookEntry,
+    is_modified: isBookEntry,
+    updated_at: new Date().toISOString(),
+  };
 }
 
 export async function GET() {
   const b1: KanjiEntry[] = readJsonFile(BOOK1_FILE, []);
   const b2: KanjiEntry[] = readJsonFile(BOOK2_FILE, []);
-  const custom: KanjiEntry[] = readJsonFile(CUSTOM_FILE, []);
+
+  let custom: KanjiEntry[] = [];
+  let dbReady = true;
+  let userEmail: string | null = null;
+  let userId: string | null = null;
+
+  const { isConfigured } = getSupabaseConfig();
+  if (isConfigured) {
+    try {
+      const supabase = await createServerSupabaseClient();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+
+      if (user) {
+        userId = user.id;
+        userEmail = user.email || null;
+
+        const { data: rows, error } = await supabase
+          .from('user_kanji')
+          .select('*')
+          .eq('user_id', user.id)
+          .order('number', { ascending: true });
+
+        if (error) {
+          console.error('Supabase user_kanji query error:', error);
+          if (
+            error.code === '42P01' ||
+            error.code === 'PGRST205' ||
+            error.message?.includes('user_kanji')
+          ) {
+            dbReady = false;
+          }
+        } else if (rows) {
+          custom = rows.map(rowToKanjiEntry);
+        }
+      }
+    } catch (err) {
+      console.error('Error connecting to Supabase in GET /api/kanji:', err);
+    }
+  }
 
   const customMap = new Map<string, KanjiEntry>();
   const customOnly: KanjiEntry[] = [];
@@ -104,22 +148,69 @@ export async function GET() {
       book2: mergedB2.length,
       custom: customOnly.length,
     },
+    user: userId ? { id: userId, email: userEmail } : null,
+    dbReady,
     data: [...mergedB1, ...mergedB2, ...customOnly],
   });
 }
 
 export async function POST(request: Request) {
   try {
+    const { isConfigured } = getSupabaseConfig();
+    if (!isConfigured) {
+      return NextResponse.json(
+        { error: 'Chưa cấu hình kết nối Supabase.' },
+        { status: 500 }
+      );
+    }
+
+    const supabase = await createServerSupabaseClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json(
+        {
+          error: 'Vui lòng đăng nhập để thêm hoặc chỉnh sửa từ vựng riêng của bạn.',
+          requireAuth: true,
+        },
+        { status: 401 }
+      );
+    }
+
     const body = await request.json();
     const { action, kanji, id } = body;
 
-    const custom: KanjiEntry[] = readJsonFile(CUSTOM_FILE, []);
-
     if (action === 'add') {
-      const customBookItems = custom.filter(
-        (c) => !c.id.startsWith('b1-') && !c.id.startsWith('b2-')
+      const { data: existingCustom, error: countErr } = await supabase
+        .from('user_kanji')
+        .select('number')
+        .eq('user_id', user.id)
+        .eq('book', 3);
+
+      if (countErr) {
+        if (
+          countErr.code === '42P01' ||
+          countErr.code === 'PGRST205' ||
+          countErr.message?.includes('user_kanji')
+        ) {
+          return NextResponse.json(
+            {
+              error:
+                'Bảng dữ liệu user_kanji chưa được tạo trên Supabase. Vui lòng chạy lệnh SQL khởi tạo bảng.',
+              dbNotReady: true,
+            },
+            { status: 500 }
+          );
+        }
+        throw new Error(countErr.message);
+      }
+
+      const maxNumber = (existingCustom || []).reduce(
+        (max: number, c: any) => Math.max(max, c.number || 0),
+        0
       );
-      const maxNumber = customBookItems.reduce((max, c) => Math.max(max, c.number || 0), 0);
 
       const newEntry: KanjiEntry = {
         ...kanji,
@@ -129,16 +220,17 @@ export async function POST(request: Request) {
         number: maxNumber + 1,
         custom: true,
       };
-      custom.push(newEntry);
-      writeJsonFile(CUSTOM_FILE, custom);
-      cleanupOrphanedImages(custom);
+
+      const row = kanjiEntryToRow(newEntry, user.id);
+      const { error: insertErr } = await supabase
+        .from('user_kanji')
+        .upsert(row, { onConflict: 'user_id,id' });
+
+      if (insertErr) throw new Error(insertErr.message);
+
       return NextResponse.json({ success: true, item: newEntry });
     } else if (action === 'update' || action === 'update_or_add_example') {
-      const existingIdx = custom.findIndex((c) => c.id === kanji.id);
       const isBookEntry = kanji.id.startsWith('b1-') || kanji.id.startsWith('b2-');
-
-      const oldImgUrl = existingIdx >= 0 ? custom[existingIdx].mnemonic?.image_url : '';
-      const newImgUrl = kanji.mnemonic?.image_url || '';
 
       const updatedEntry: KanjiEntry = {
         ...kanji,
@@ -147,47 +239,48 @@ export async function POST(request: Request) {
         isModified: isBookEntry ? true : undefined,
       };
 
-      if (existingIdx >= 0) {
-        custom[existingIdx] = updatedEntry;
-      } else {
-        custom.push(updatedEntry);
-      }
+      const row = kanjiEntryToRow(updatedEntry, user.id);
+      const { error: upsertErr } = await supabase
+        .from('user_kanji')
+        .upsert(row, { onConflict: 'user_id,id' });
 
-      writeJsonFile(CUSTOM_FILE, custom);
-      cleanupOrphanedImages(
-        custom,
-        oldImgUrl && oldImgUrl !== newImgUrl ? [oldImgUrl] : []
-      );
+      if (upsertErr) throw new Error(upsertErr.message);
+
       return NextResponse.json({ success: true, item: updatedEntry });
     } else if (action === 'reset_to_original') {
       const targetId = id || kanji?.id;
-      const existing = custom.find((c) => c.id === targetId);
-      const updated = custom.filter((c) => c.id !== targetId);
-      writeJsonFile(CUSTOM_FILE, updated);
+      const { error: delErr } = await supabase
+        .from('user_kanji')
+        .delete()
+        .eq('user_id', user.id)
+        .eq('id', targetId);
+
+      if (delErr) throw new Error(delErr.message);
 
       const b1: KanjiEntry[] = readJsonFile(BOOK1_FILE, []);
       const b2: KanjiEntry[] = readJsonFile(BOOK2_FILE, []);
       const originalItem = [...b1, ...b2].find((item) => item.id === targetId) || null;
 
-      cleanupOrphanedImages(
-        updated,
-        existing?.mnemonic?.image_url ? [existing.mnemonic.image_url] : []
-      );
       return NextResponse.json({ success: true, item: originalItem });
     } else if (action === 'delete') {
       const targetId = id || kanji?.id;
-      const targetItem = custom.find((c) => c.id === targetId);
-      const updated = custom.filter((c) => c.id !== targetId);
-      writeJsonFile(CUSTOM_FILE, updated);
-      cleanupOrphanedImages(updated);
-      return NextResponse.json({ success: true, deletedItem: targetItem });
+      const { error: delErr } = await supabase
+        .from('user_kanji')
+        .delete()
+        .eq('user_id', user.id)
+        .eq('id', targetId);
+
+      if (delErr) throw new Error(delErr.message);
+
+      return NextResponse.json({ success: true });
     } else if (action === 'restore') {
       if (kanji && kanji.id) {
-        const exists = custom.some((c) => c.id === kanji.id);
-        if (!exists) {
-          custom.push(kanji);
-          writeJsonFile(CUSTOM_FILE, custom);
-        }
+        const row = kanjiEntryToRow(kanji, user.id);
+        const { error: restoreErr } = await supabase
+          .from('user_kanji')
+          .upsert(row, { onConflict: 'user_id,id' });
+
+        if (restoreErr) throw new Error(restoreErr.message);
         return NextResponse.json({ success: true, item: kanji });
       }
     }
@@ -204,14 +297,30 @@ export async function PUT(request: Request) {
 
 export async function DELETE(request: Request) {
   try {
+    const supabase = await createServerSupabaseClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const url = new URL(request.url);
     const id = url.searchParams.get('id');
-    const custom: KanjiEntry[] = readJsonFile(CUSTOM_FILE, []);
-    const targetItem = custom.find((c) => c.id === id);
-    const updated = custom.filter((c) => c.id !== id);
-    writeJsonFile(CUSTOM_FILE, updated);
-    cleanupOrphanedImages(updated);
-    return NextResponse.json({ success: true, deletedItem: targetItem });
+    if (!id) {
+      return NextResponse.json({ error: 'Missing id' }, { status: 400 });
+    }
+
+    const { error } = await supabase
+      .from('user_kanji')
+      .delete()
+      .eq('user_id', user.id)
+      .eq('id', id);
+
+    if (error) throw new Error(error.message);
+
+    return NextResponse.json({ success: true });
   } catch (err: any) {
     return NextResponse.json({ error: err.message }, { status: 500 });
   }

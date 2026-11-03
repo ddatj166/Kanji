@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import Fuse from 'fuse.js';
 import { Navbar } from '@/components/Navbar';
 import { FilterBar } from '@/components/FilterBar';
@@ -8,8 +8,10 @@ import { KanjiCard } from '@/components/KanjiCard';
 import { KanjiModal } from '@/components/KanjiModal';
 import { AddKanjiModal } from '@/components/AddKanjiModal';
 import { FlashcardModal } from '@/components/FlashcardModal';
+import { AuthModal } from '@/components/AuthModal';
 import { KanjiEntry, BookFilter } from '@/types/kanji';
-import { Loader2, SearchX, Undo2, X } from 'lucide-react';
+import { createClient } from '@/lib/supabase/client';
+import { Loader2, SearchX, Undo2, X, AlertTriangle } from 'lucide-react';
 
 function removeVietnameseTones(str: string): string {
   return str
@@ -24,6 +26,12 @@ export default function HomePage() {
   const [allKanji, setAllKanji] = useState<KanjiEntry[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [bookmarkedIds, setBookmarkedIds] = useState<Set<string>>(new Set());
+
+  // Auth & DB state
+  const [userEmail, setUserEmail] = useState<string | null>(null);
+  const [dbReady, setDbReady] = useState(true);
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+  const [authReasonMessage, setAuthReasonMessage] = useState('');
 
   // Undo / Delete history
   const [recentlyDeleted, setRecentlyDeleted] = useState<KanjiEntry[]>([]);
@@ -71,24 +79,58 @@ export default function HomePage() {
   }, []);
 
   // Fetch initial data
-  const fetchData = async () => {
+  const fetchData = useCallback(async () => {
     setIsLoading(true);
     try {
       const res = await fetch('/api/kanji');
       if (res.ok) {
         const json = await res.json();
         setAllKanji(json.data || []);
+        setUserEmail(json.user?.email || null);
+        setDbReady(json.dbReady !== false);
       }
     } catch (err) {
       console.error('Fetch error:', err);
     } finally {
       setIsLoading(false);
     }
-  };
+  }, []);
 
   useEffect(() => {
     fetchData();
-  }, []);
+
+    const supabase = createClient();
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      setUserEmail(session?.user?.email || null);
+    });
+
+    return () => {
+      subscription.unsubscribe();
+    };
+  }, [fetchData]);
+
+  const handleSignOut = async () => {
+    try {
+      const supabase = createClient();
+      await supabase.auth.signOut();
+      setUserEmail(null);
+      await fetchData();
+      showToast({ text: 'Đã đăng xuất tài khoản' });
+    } catch (err) {
+      console.error('Sign out error:', err);
+    }
+  };
+
+  const requireLogin = (reason: string): boolean => {
+    if (!userEmail) {
+      setAuthReasonMessage(reason);
+      setIsAuthModalOpen(true);
+      return false;
+    }
+    return true;
+  };
 
   // Toggle bookmark
   const handleToggleBookmark = (id: string, e?: React.MouseEvent) => {
@@ -120,6 +162,7 @@ export default function HomePage() {
 
   // Reset modified book Kanji back to original
   const handleResetKanji = async (target: KanjiEntry) => {
+    if (!requireLogin('Vui lòng đăng nhập để khôi phục dữ liệu chữ Kanji.')) return;
     try {
       const res = await fetch('/api/kanji', {
         method: 'POST',
@@ -146,6 +189,9 @@ export default function HomePage() {
   // Open edit modal
   const handleOpenEditModal = (kanji: KanjiEntry) => {
     setActiveKanji(null);
+    if (!requireLogin('Vui lòng đăng nhập để chỉnh sửa chữ Kanji và lưu vào kho từ riêng của bạn.')) {
+      return;
+    }
     setEditingKanji(kanji);
     setIsAddModalOpen(true);
   };
@@ -155,13 +201,14 @@ export default function HomePage() {
     setAllKanji((prev) => [newKanji, ...prev]);
     setActiveKanji(newKanji);
     showToast({
-      text: `Đã thêm chữ 「${newKanji.kanji}」 vào từ điển`,
+      text: `Đã thêm chữ 「${newKanji.kanji}」 vào từ điển của bạn`,
     });
   };
 
   // Delete Kanji (Custom Kanji)
   const handleDeleteKanji = async (target: KanjiEntry, e?: React.MouseEvent) => {
     if (e) e.stopPropagation();
+    if (!requireLogin('Vui lòng đăng nhập để xóa chữ Kanji.')) return;
 
     const prevList = allKanji;
     setAllKanji((prev) => prev.filter((k) => k.id !== target.id));
@@ -353,12 +400,39 @@ export default function HomePage() {
         }}
         onResetAll={handleResetAll}
         onOpenAddModal={() => {
+          if (
+            !requireLogin(
+              'Vui lòng đăng nhập để thêm từ mới vào kho từ vựng cá nhân của bạn.'
+            )
+          ) {
+            return;
+          }
           setEditingKanji(null);
           setIsAddModalOpen(true);
         }}
         onOpenFlashcards={() => setIsFlashcardOpen(true)}
         filteredCount={filteredKanji.length}
+        userEmail={userEmail}
+        onOpenAuthModal={() => {
+          setAuthReasonMessage('');
+          setIsAuthModalOpen(true);
+        }}
+        onSignOut={handleSignOut}
       />
+
+      {/* DB Not Ready Warning Banner */}
+      {!dbReady && (
+        <div className="bg-amber-50 border-b border-amber-200 px-4 py-2.5">
+          <div className="max-w-7xl mx-auto flex items-center gap-2 text-xs text-amber-900">
+            <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+            <span>
+              <b>Chưa tạo bảng dữ liệu trên Supabase:</b> Hãy mở mục <b>SQL Editor</b> trên
+              Supabase, dán nội dung file <code>supabase/schema.sql</code> và nhấn <b>Run</b> để
+              kích hoạt lưu từ vựng.
+            </span>
+          </div>
+        </div>
+      )}
 
       {/* Single-Row Segmented Toolbar */}
       <FilterBar
@@ -394,18 +468,37 @@ export default function HomePage() {
             <div className="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center text-slate-400">
               <SearchX className="w-6 h-6" />
             </div>
-            <h3 className="text-sm font-bold text-slate-700">Không tìm thấy chữ Kanji phù hợp</h3>
+            <h3 className="text-sm font-bold text-slate-700">
+              {activeTab === 'custom' && !userEmail
+                ? 'Bạn chưa đăng nhập'
+                : 'Không tìm thấy chữ Kanji phù hợp'}
+            </h3>
             <p className="text-xs text-slate-400 max-w-xs">
-              Thử đổi từ khóa tìm kiếm, đặt lại bộ lọc, hoặc bấm nút <b>+ Thêm từ</b> để bổ sung chữ mới.
+              {activeTab === 'custom' && !userEmail
+                ? 'Hãy đăng nhập để xem và thêm các chữ Kanji của riêng bạn.'
+                : 'Thử đổi từ khóa tìm kiếm, đặt lại bộ lọc, hoặc bấm nút + Thêm từ để bổ sung chữ mới.'}
             </p>
-            {hasActiveFilters && (
+            {activeTab === 'custom' && !userEmail ? (
               <button
                 type="button"
-                onClick={handleResetFilters}
-                className="px-3.5 py-1.5 text-xs font-semibold text-red-600 bg-red-50 hover:bg-red-100 rounded-xl transition-colors"
+                onClick={() => {
+                  setAuthReasonMessage('');
+                  setIsAuthModalOpen(true);
+                }}
+                className="px-4 py-2 text-xs font-semibold text-white bg-red-600 hover:bg-red-700 rounded-xl transition-colors"
               >
-                Xóa bộ lọc tìm kiếm
+                Đăng nhập ngay
               </button>
+            ) : (
+              hasActiveFilters && (
+                <button
+                  type="button"
+                  onClick={handleResetFilters}
+                  className="px-3.5 py-1.5 text-xs font-semibold text-red-600 bg-red-50 hover:bg-red-100 rounded-xl transition-colors"
+                >
+                  Xóa bộ lọc tìm kiếm
+                </button>
+              )
             )}
           </div>
         ) : (
@@ -527,6 +620,17 @@ export default function HomePage() {
         isOpen={isFlashcardOpen}
         onClose={() => setIsFlashcardOpen(false)}
         kanjiList={filteredKanji}
+      />
+
+      {/* Sign-in / Sign-up Modal */}
+      <AuthModal
+        isOpen={isAuthModalOpen}
+        onClose={() => setIsAuthModalOpen(false)}
+        onAuthSuccess={() => {
+          fetchData();
+          showToast({ text: 'Đăng nhập thành công!' });
+        }}
+        reasonMessage={authReasonMessage}
       />
     </div>
   );
