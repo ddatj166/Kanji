@@ -66,19 +66,7 @@ export default function HomePage() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [isFlashcardOpen, setIsFlashcardOpen] = useState(false);
 
-  // Load bookmarks from localStorage
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem('kanji_bookmarks');
-      if (saved) {
-        setBookmarkedIds(new Set(JSON.parse(saved)));
-      }
-    } catch (e) {
-      console.error(e);
-    }
-  }, []);
-
-  // Fetch initial data
+  // Fetch initial data & user's database bookmarks
   const fetchData = useCallback(async () => {
     setIsLoading(true);
     try {
@@ -88,6 +76,43 @@ export default function HomePage() {
         setAllKanji(json.data || []);
         setUserEmail(json.user?.email || null);
         setDbReady(json.dbReady !== false);
+
+        if (json.user) {
+          if (!json.bookmarksInitialized) {
+            // Migrate any existing browser bookmarks to this user's database account once
+            let initialBookmarks: string[] = [];
+            try {
+              const savedLocal = localStorage.getItem('kanji_bookmarks');
+              if (savedLocal) {
+                const parsed = JSON.parse(savedLocal);
+                if (Array.isArray(parsed)) {
+                  initialBookmarks = parsed;
+                }
+                localStorage.removeItem('kanji_bookmarks');
+              }
+            } catch (e) {
+              console.error(e);
+            }
+            setBookmarkedIds(new Set(initialBookmarks));
+            fetch('/api/kanji', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                action: 'update_bookmarks',
+                bookmarks: initialBookmarks,
+              }),
+            }).catch((err) => console.error('Initial bookmark sync error:', err));
+          } else {
+            setBookmarkedIds(new Set(json.bookmarks || []));
+            try {
+              localStorage.removeItem('kanji_bookmarks');
+            } catch {
+              // ignore
+            }
+          }
+        } else {
+          setBookmarkedIds(new Set());
+        }
       }
     } catch (err) {
       console.error('Fetch error:', err);
@@ -132,9 +157,13 @@ export default function HomePage() {
     return true;
   };
 
-  // Toggle bookmark
+  // Toggle bookmark (Saved per user in Supabase Database)
   const handleToggleBookmark = (id: string, e?: React.MouseEvent) => {
     if (e) e.stopPropagation();
+    if (!requireLogin('Vui lòng đăng nhập để lưu chữ Kanji vào mục Đã lưu của tài khoản.')) {
+      return;
+    }
+
     setBookmarkedIds((prev) => {
       const next = new Set(prev);
       if (next.has(id)) {
@@ -142,11 +171,17 @@ export default function HomePage() {
       } else {
         next.add(id);
       }
-      try {
-        localStorage.setItem('kanji_bookmarks', JSON.stringify(Array.from(next)));
-      } catch (err) {
-        console.error(err);
-      }
+      const nextArray = Array.from(next);
+      fetch('/api/kanji', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'update_bookmarks',
+          bookmarks: nextArray,
+        }),
+      }).catch((err) => {
+        console.error('Failed to sync bookmarks to database:', err);
+      });
       return next;
     });
   };
@@ -469,16 +504,16 @@ export default function HomePage() {
               <SearchX className="w-6 h-6" />
             </div>
             <h3 className="text-sm font-bold text-slate-700">
-              {activeTab === 'custom' && !userEmail
+              {(activeTab === 'custom' || activeTab === 'bookmarked') && !userEmail
                 ? 'Bạn chưa đăng nhập'
                 : 'Không tìm thấy chữ Kanji phù hợp'}
             </h3>
             <p className="text-xs text-slate-400 max-w-xs">
-              {activeTab === 'custom' && !userEmail
-                ? 'Hãy đăng nhập để xem và thêm các chữ Kanji của riêng bạn.'
+              {(activeTab === 'custom' || activeTab === 'bookmarked') && !userEmail
+                ? 'Hãy đăng nhập để xem danh sách chữ Kanji đã lưu và tự thêm của riêng bạn.'
                 : 'Thử đổi từ khóa tìm kiếm, đặt lại bộ lọc, hoặc bấm nút + Thêm từ để bổ sung chữ mới.'}
             </p>
-            {activeTab === 'custom' && !userEmail ? (
+            {(activeTab === 'custom' || activeTab === 'bookmarked') && !userEmail ? (
               <button
                 type="button"
                 onClick={() => {

@@ -75,6 +75,8 @@ export async function GET() {
   let dbReady = true;
   let userEmail: string | null = null;
   let userId: string | null = null;
+  let userBookmarks: string[] = [];
+  let bookmarksInitialized = false;
 
   const { isConfigured } = getSupabaseConfig();
   if (isConfigured) {
@@ -87,6 +89,8 @@ export async function GET() {
       if (user) {
         userId = user.id;
         userEmail = user.email || null;
+        bookmarksInitialized = Array.isArray(user.user_metadata?.bookmarks);
+        userBookmarks = bookmarksInitialized ? user.user_metadata.bookmarks : [];
 
         const { data: rows, error } = await supabase
           .from('user_kanji')
@@ -149,6 +153,8 @@ export async function GET() {
       custom: customOnly.length,
     },
     user: userId ? { id: userId, email: userEmail } : null,
+    bookmarks: userBookmarks,
+    bookmarksInitialized,
     dbReady,
     data: [...mergedB1, ...mergedB2, ...customOnly],
   });
@@ -283,6 +289,14 @@ export async function POST(request: Request) {
         if (restoreErr) throw new Error(restoreErr.message);
         return NextResponse.json({ success: true, item: kanji });
       }
+    } else if (action === 'update_bookmarks') {
+      const bookmarks = Array.isArray(body.bookmarks) ? body.bookmarks : [];
+      const { error: updateErr } = await supabase.auth.updateUser({
+        data: { bookmarks },
+      });
+
+      if (updateErr) throw new Error(updateErr.message);
+      return NextResponse.json({ success: true, bookmarks });
     }
 
     return NextResponse.json({ error: 'Invalid action' }, { status: 400 });
