@@ -15,8 +15,7 @@ interface FilterBarProps {
   onViewModeChange: (mode: 'grid' | 'compact') => void;
   counts: {
     total: number;
-    book1: number;
-    book2: number;
+    lessons: number;
     custom: number;
     bookmarked: number;
   };
@@ -46,8 +45,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
     icon?: React.ReactNode;
   }[] = [
     { id: 'all', label: 'Tất cả', count: counts.total },
-    { id: 'book1', label: 'Quyển 1', count: counts.book1 },
-    { id: 'book2', label: 'Quyển 2', count: counts.book2 },
+    { id: 'lessons', label: 'Học theo bài', count: counts.lessons },
     { id: 'custom', label: 'Tự thêm', count: counts.custom },
     {
       id: 'bookmarked',
@@ -64,22 +62,23 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   ];
 
   return (
-    <div className="bg-white/90 backdrop-blur-sm border-b border-slate-200/70 sticky top-16 z-20">
+    <div className="bg-[#fffdf9]/95 backdrop-blur-sm border-b border-[#e7decd] sticky top-16 z-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           {/* Segmented Source Tabs */}
-          <div className="flex items-center gap-1 bg-slate-100/90 p-1 rounded-xl overflow-x-auto no-scrollbar max-w-full">
+          <div className="flex items-center gap-2 sm:gap-4 overflow-x-auto no-scrollbar max-w-full">
             {tabs.map((tab) => {
               const isActive = activeTab === tab.id;
               return (
                 <button
                   key={tab.id}
                   type="button"
+                  aria-current={isActive ? "page" : undefined}
                   onClick={() => onTabChange(tab.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs rounded-lg whitespace-nowrap transition-all ${
+                  className={`inline-flex items-center gap-1.5 px-1.5 py-2 text-sm border-b-2 whitespace-nowrap transition-colors ${
                     isActive
-                      ? 'bg-white text-slate-900 font-semibold shadow-sm'
-                      : 'text-slate-600 hover:text-slate-900 font-medium'
+                      ? 'border-[#973d2e] text-[#973d2e] font-semibold'
+                      : 'border-transparent text-[#655941] hover:text-[#973d2e] font-medium'
                   }`}
                 >
                   {tab.icon}

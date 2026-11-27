@@ -1,3 +1,5 @@
+import { bookForId } from '@/lib/bookSource';
+import worksheetCards from '../../../../data/worksheet_cards.json';
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
@@ -22,10 +24,10 @@ function readJsonFile<T>(filePath: string, fallback: T): T {
 }
 
 function rowToKanjiEntry(row: any): KanjiEntry {
-  const isBookEntry = row.id.startsWith('b1-') || row.id.startsWith('b2-');
+  const isBookEntry = bookForId(row.id) !== 3;
   return {
     id: row.id,
-    book: isBookEntry ? (row.id.startsWith('b1-') ? 1 : 2) : 3,
+    book: bookForId(row.id),
     lesson: row.lesson ?? 1,
     number: row.number ?? 1,
     kanji: row.kanji ?? '',
@@ -44,11 +46,11 @@ function rowToKanjiEntry(row: any): KanjiEntry {
 }
 
 function kanjiEntryToRow(entry: KanjiEntry, userId: string) {
-  const isBookEntry = entry.id.startsWith('b1-') || entry.id.startsWith('b2-');
+  const isBookEntry = bookForId(entry.id) !== 3;
   return {
     id: entry.id,
     user_id: userId,
-    book: isBookEntry ? (entry.id.startsWith('b1-') ? 1 : 2) : 3,
+    book: bookForId(entry.id),
     lesson: Number(entry.lesson) || 1,
     number: Number(entry.number) || 1,
     kanji: entry.kanji || '',
@@ -120,7 +122,7 @@ export async function GET() {
   const customOnly: KanjiEntry[] = [];
 
   for (const item of custom) {
-    if (item.id.startsWith('b1-') || item.id.startsWith('b2-')) {
+    if (bookForId(item.id) !== 3) {
       customMap.set(item.id, item);
     } else {
       customOnly.push({
@@ -131,32 +133,20 @@ export async function GET() {
     }
   }
 
-  const mergedB1 = b1.map((item) => {
-    const override = customMap.get(item.id);
-    return override
-      ? { ...override, book: 1, custom: false, isModified: true }
-      : item;
-  });
-
-  const mergedB2 = b2.map((item) => {
-    const override = customMap.get(item.id);
-    return override
-      ? { ...override, book: 2, custom: false, isModified: true }
-      : item;
-  });
-
+  const shared = [...b1, ...b2, ...worksheetCards].map((item) => customMap.get(item.id) ?? item);
   return NextResponse.json({
-    total: mergedB1.length + mergedB2.length + customOnly.length,
+    total: shared.length + customOnly.length,
     counts: {
-      book1: mergedB1.length,
-      book2: mergedB2.length,
+      book1: b1.length,
+      book2: b2.length,
+      worksheet: worksheetCards.length,
       custom: customOnly.length,
     },
     user: userId ? { id: userId, email: userEmail } : null,
     bookmarks: userBookmarks,
     bookmarksInitialized,
     dbReady,
-    data: [...mergedB1, ...mergedB2, ...customOnly],
+    data: [...shared, ...customOnly],
   });
 }
 
@@ -236,11 +226,11 @@ export async function POST(request: Request) {
 
       return NextResponse.json({ success: true, item: newEntry });
     } else if (action === 'update' || action === 'update_or_add_example') {
-      const isBookEntry = kanji.id.startsWith('b1-') || kanji.id.startsWith('b2-');
+      const isBookEntry = bookForId(kanji.id) !== 3;
 
       const updatedEntry: KanjiEntry = {
         ...kanji,
-        book: isBookEntry ? (kanji.id.startsWith('b1-') ? 1 : 2) : 3,
+        book: bookForId(kanji.id),
         custom: !isBookEntry,
         isModified: isBookEntry ? true : undefined,
       };
@@ -265,7 +255,7 @@ export async function POST(request: Request) {
 
       const b1: KanjiEntry[] = readJsonFile(BOOK1_FILE, []);
       const b2: KanjiEntry[] = readJsonFile(BOOK2_FILE, []);
-      const originalItem = [...b1, ...b2].find((item) => item.id === targetId) || null;
+      const originalItem = [...b1, ...b2, ...worksheetCards].find((item) => item.id === targetId) || null;
 
       return NextResponse.json({ success: true, item: originalItem });
     } else if (action === 'delete') {

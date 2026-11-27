@@ -351,7 +351,7 @@ export const AddKanjiModal: React.FC<AddKanjiModalProps> = ({
 
       if (isEditMode && initialKanji) {
         const isBookEntry =
-          initialKanji.id.startsWith('b1-') || initialKanji.id.startsWith('b2-');
+          initialKanji.book !== 3;
         const updatedKanji: KanjiEntry = {
           ...initialKanji,
           kanji: kanjiChar.trim(),

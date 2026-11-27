@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ws-帽",
+    "book": 4,
+    "lesson": 26,
+    "number": 3,
+    "kanji": "帽",
+    "han_viet": "MẠO",
+    "meaning_vi": "mũ",
+    "onyomi": [
+      "ボウ",
+      "モウ"
+    ],
+    "kunyomi": [
+      "ずきん",
+      "おおう"
+    ],
+    "strokes": 12,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "帽子",
+        "reading": "ぼうし",
+        "han_viet": "MẠO TỬ",
+        "meaning": "mũ, nón"
+      },
+      {
+        "word": "帽子屋",
+        "reading": "ぼうしや",
+        "han_viet": "MẠO TỬ ỐC",
+        "meaning": "cửa hàng bán mũ"
+      },
+      {
+        "word": "脱帽",
+        "reading": "だつぼう",
+        "han_viet": "THOÁT MẠO",
+        "meaning": "bỏ mũ, ngả mũ thán phục"
+      },
+      {
+        "word": "制帽",
+        "reading": "せいぼう",
+        "han_viet": "CHẾ MẠO",
+        "meaning": "mũ đồng phục"
+      },
+      {
+        "word": "学生帽",
+        "reading": "がくせいぼう",
+        "han_viet": "HỌC SINH MẠO",
+        "meaning": "mũ đồng phục học sinh"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/帽.png",
+      "story": "Phác bằng nét đen trên nền trắng một người vừa kéo mũ len xuống sát mắt. Bên phải chữ 帽, khung trên là chóp mũ với hai đường gân ngang, còn 目 ở dưới là con mắt hé nhìn ra. Bên trái, giữ nguyên hình 巾 làm chiếc khăn có hai vạt buông cạnh má. Nhìn thấy mắt dưới chóp là nhớ ngay 帽 trong 帽子, chiếc mũ."
+    }
+  },
+  {
+    "id": "ws-具",
+    "book": 4,
+    "lesson": 27,
+    "number": 2,
+    "kanji": "具",
+    "han_viet": "CỤ",
+    "meaning_vi": "dụng cụ",
+    "onyomi": [
+      "グ"
+    ],
+    "kunyomi": [
+      "そなえる",
+      "つぶさに"
+    ],
+    "strokes": 8,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "道具",
+        "reading": "どうぐ",
+        "han_viet": "ĐẠO CỤ",
+        "meaning": "dụng cụ, đồ nghề"
+      },
+      {
+        "word": "家具",
+        "reading": "かぐ",
+        "han_viet": "GIA CỤ",
+        "meaning": "đồ nội thất"
+      },
+      {
+        "word": "文房具",
+        "reading": "ぶんぼうぐ",
+        "han_viet": "VĂN PHÒNG CỤ",
+        "meaning": "văn phòng phẩm"
+      },
+      {
+        "word": "工具",
+        "reading": "こうぐ",
+        "han_viet": "CÔNG CỤ",
+        "meaning": "dụng cụ lao động, đồ nghề"
+      },
+      {
+        "word": "具合",
+        "reading": "ぐあい",
+        "han_viet": "CỤ HỢP",
+        "meaning": "tình trạng, trạng thái"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/具.png",
+      "story": "Trên nền trắng, vẽ chiếc tủ đồ nghề bằng nét đen ngay trong chữ 具. Phần giống 目 là tủ có các ngăn xếp chồng. Nét ngang dài bên dưới làm mặt bàn, hai nét xòe ra là chân bàn. Thêm một chiếc cờ lê nhỏ nằm trong ngăn giữa. Muốn lấy dụng cụ, hãy mở ngăn tủ của chữ 具."
+    }
+  },
+  {
+    "id": "ws-波",
+    "book": 4,
+    "lesson": 27,
+    "number": 5,
+    "kanji": "波",
+    "han_viet": "BA",
+    "meaning_vi": "sóng",
+    "onyomi": [
+      "ハ"
+    ],
+    "kunyomi": [
+      "なみ"
+    ],
+    "strokes": 8,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "波",
+        "reading": "なみ",
+        "han_viet": "BA",
+        "meaning": "sóng"
+      },
+      {
+        "word": "波の音",
+        "reading": "なみのおと",
+        "han_viet": "BA ÂM",
+        "meaning": "tiếng sóng"
+      },
+      {
+        "word": "津波",
+        "reading": "つなみ",
+        "han_viet": "TÂN BA",
+        "meaning": "sóng thần"
+      },
+      {
+        "word": "電波",
+        "reading": "でんぱ",
+        "han_viet": "ĐIỆN BA",
+        "meaning": "sóng vô tuyến"
+      },
+      {
+        "word": "波長",
+        "reading": "はちょう",
+        "han_viet": "BA TRƯỜNG",
+        "meaning": "bước sóng"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/波.png",
+      "story": "Hãy nhìn 波 như một con sóng đang vỗ bờ. Trên nền trắng, vẽ ba giọt nước bằng đúng ba nét 氵 ở bên trái. Giữ nguyên 皮 bên phải, cho đầu nét gấp phía trên nhô ra như ngọn sóng và kéo một đường bọt mảnh theo nét xiên cuối đang xòe xuống. Bọt bắn thành ba giọt, thế là nhìn thấy sóng trong 波."
+    }
+  },
+  {
+    "id": "ws-登",
+    "book": 4,
+    "lesson": 27,
+    "number": 9,
+    "kanji": "登",
+    "han_viet": "ĐĂNG",
+    "meaning_vi": "leo lên",
+    "onyomi": [
+      "トウ",
+      "ト",
+      "ドウ",
+      "ショウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "のぼる",
+      "あがる"
+    ],
+    "strokes": 12,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "登る",
+        "reading": "のぼる",
+        "han_viet": "ĐĂNG",
+        "meaning": "leo, trèo lên"
+      },
+      {
+        "word": "登山",
+        "reading": "とざん",
+        "han_viet": "ĐĂNG SƠN",
+        "meaning": "việc leo núi"
+      },
+      {
+        "word": "登校",
+        "reading": "とうこう",
+        "han_viet": "ĐĂNG HIỆU",
+        "meaning": "việc đến trường"
+      },
+      {
+        "word": "登録",
+        "reading": "とうろく",
+        "han_viet": "ĐĂNG LỤC",
+        "meaning": "đăng ký, ghi danh"
+      },
+      {
+        "word": "登場",
+        "reading": "とうじょう",
+        "han_viet": "ĐĂNG TRƯỜNG",
+        "meaning": "sự xuất hiện, việc ra sân khấu"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/登.png",
+      "story": "Hình dung một người đang trèo lên chiếc bục cao. Phác chữ 登 bằng nét đen trên nền trắng. Giữ cụm 豆 ở dưới làm bục có mặt phẳng và chân đế. Biến hai cụm nét xòe phía trên thành hai đế giày có vạch chống trượt, một chân vừa nhấc lên khỏi bục. Đôi giày trèo lên bục nhắc ta đọc 登る là のぼる."
+    }
+  },
+  {
+    "id": "ws-願",
+    "book": 4,
+    "lesson": 27,
+    "number": 11,
+    "kanji": "願",
+    "han_viet": "NGUYỆN",
+    "meaning_vi": "ước nguyện, cầu mong",
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "ねがう",
+      "ねがい"
+    ],
+    "strokes": 19,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "願う",
+        "reading": "ねがう",
+        "han_viet": "NGUYỆN",
+        "meaning": "mong ước, cầu mong"
+      },
+      {
+        "word": "願い事",
+        "reading": "ねがいごと",
+        "han_viet": "NGUYỆN SỰ",
+        "meaning": "điều ước"
+      },
+      {
+        "word": "願書",
+        "reading": "がんしょ",
+        "han_viet": "NGUYỆN THƯ",
+        "meaning": "đơn xin, đơn dự tuyển"
+      },
+      {
+        "word": "願い",
+        "reading": "ねがい",
+        "han_viet": "NGUYỆN",
+        "meaning": "điều mong ước"
+      },
+      {
+        "word": "出願",
+        "reading": "しゅつがん",
+        "han_viet": "XUẤT NGUYỆN",
+        "meaning": "việc nộp đơn dự tuyển"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/願.png",
+      "story": "Vẽ chữ 願 bằng nét đen trên nền trắng. Dưới mái dốc của 原 bên trái, biến khung 白 thành tờ giấy ghi điều ước, mấy nét nhỏ bên dưới thành dây treo. Ở bên phải, lấy khung lớn của 頁 làm gương mặt và thêm đôi mắt nhắm. Người ấy khẽ cúi đầu trước tờ giấy, thầm nguyện cho điều ước thành sự thật."
+    }
+  },
+  {
+    "id": "ws-袋",
+    "book": 4,
+    "lesson": 29,
+    "number": 3,
+    "kanji": "袋",
+    "han_viet": "ĐẠI",
+    "meaning_vi": "túi",
+    "onyomi": [
+      "タイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "ふくろ"
+    ],
+    "strokes": 11,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "袋",
+        "reading": "ふくろ",
+        "han_viet": "ĐẠI",
+        "meaning": "cái túi"
+      },
+      {
+        "word": "紙袋",
+        "reading": "かみぶくろ",
+        "han_viet": "CHỈ ĐẠI",
+        "meaning": "túi giấy"
+      },
+      {
+        "word": "手袋",
+        "reading": "てぶくろ",
+        "han_viet": "THỦ ĐẠI",
+        "meaning": "găng tay"
+      },
+      {
+        "word": "足袋",
+        "reading": "たび",
+        "han_viet": "TÚC ĐẠI",
+        "meaning": "tất truyền thống của Nhật có ngăn riêng cho ngón chân cái"
+      },
+      {
+        "word": "ごみ袋",
+        "reading": "ごみぶくろ",
+        "han_viet": "ĐẠI",
+        "meaning": "túi đựng rác"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/袋.png",
+      "story": "Hãy tưởng tượng một bạn nhỏ cởi áo làm túi đựng đồ. Vẽ phần 代 phía trên như bàn tay đang xách quai. Bên dưới, giữ nguyên cổ và hai vạt của 衣, rồi thêm một nét cong mảnh nối hai vạt thành đáy túi. Nhìn chiếc áo treo lủng lẳng là nhớ 袋 nghĩa là túi."
+    }
+  },
+  {
+    "id": "ws-落",
+    "book": 4,
+    "lesson": 29,
+    "number": 5,
+    "kanji": "落",
+    "han_viet": "LẠC",
+    "meaning_vi": "rơi, rụng",
+    "onyomi": [
+      "ラク"
+    ],
+    "kunyomi": [
+      "おちる",
+      "おち",
+      "おとす"
+    ],
+    "strokes": 12,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "落ちる",
+        "reading": "おちる",
+        "han_viet": "LẠC",
+        "meaning": "rơi, rụng"
+      },
+      {
+        "word": "落とす",
+        "reading": "おとす",
+        "han_viet": "LẠC",
+        "meaning": "làm rơi"
+      },
+      {
+        "word": "落ち葉",
+        "reading": "おちば",
+        "han_viet": "LẠC DIỆP",
+        "meaning": "lá rụng"
+      },
+      {
+        "word": "落書き",
+        "reading": "らくがき",
+        "han_viet": "LẠC THƯ",
+        "meaning": "chữ viết hoặc hình vẽ nguệch ngoạc"
+      },
+      {
+        "word": "落下",
+        "reading": "らっか",
+        "han_viet": "LẠC HẠ",
+        "meaning": "sự rơi xuống"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/落.png",
+      "story": "Vẽ một chiếc lá nhỏ mắc trên ngọn cỏ 艹 ở đầu chữ. Từ đó, cho mắt lần theo ba chấm nước 氵 bên trái như ba vị trí liên tiếp của một giọt sương đang rơi. Phía dưới bên phải, ô 口 của 各 làm chiếc cốc hứng giọt cuối cùng. Giọt nước rơi khỏi lá gợi chữ 落."
+    }
+  },
+  {
+    "id": "ws-隅",
+    "book": 4,
+    "lesson": 30,
+    "number": 2,
+    "kanji": "隅",
+    "han_viet": "NGUNG",
+    "meaning_vi": "góc",
+    "onyomi": [
+      "グウ"
+    ],
+    "kunyomi": [
+      "すみ"
+    ],
+    "strokes": 12,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "隅",
+        "reading": "すみ",
+        "han_viet": "NGUNG",
+        "meaning": "góc, xó"
+      },
+      {
+        "word": "片隅",
+        "reading": "かたすみ",
+        "han_viet": "PHIẾN NGUNG",
+        "meaning": "một góc nhỏ"
+      },
+      {
+        "word": "四隅",
+        "reading": "よすみ",
+        "han_viet": "TỨ NGUNG",
+        "meaning": "bốn góc"
+      },
+      {
+        "word": "隅々",
+        "reading": "すみずみ",
+        "han_viet": "NGUNG NGUNG",
+        "meaning": "mọi ngóc ngách"
+      },
+      {
+        "word": "一隅",
+        "reading": "いちぐう",
+        "han_viet": "NHẤT NGUNG",
+        "meaning": "một góc, một phần nhỏ"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/隅.png",
+      "story": "Hình dung một căn phòng nhìn từ trên xuống. Tô đậm nét đứng dài của 阝 bên trái làm bức tường. Ở phần 禺 bên phải, dùng khung vuông phía trên làm thùng đồ và nét gập phía dưới làm hai cạnh tường gặp nhau. Chiếc thùng được đẩy sát vào góc ấy. Nhớ vị trí của thùng là nhớ 隅 nghĩa là góc."
+    }
+  },
+  {
+    "id": "ws-机",
+    "book": 4,
+    "lesson": 30,
+    "number": 3,
+    "kanji": "机",
+    "han_viet": "CƠ",
+    "meaning_vi": "bàn",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "つくえ"
+    ],
+    "strokes": 6,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "机",
+        "reading": "つくえ",
+        "han_viet": "CƠ",
+        "meaning": "cái bàn"
+      },
+      {
+        "word": "書き物机",
+        "reading": "かきものづくえ",
+        "han_viet": "THƯ VẬT CƠ",
+        "meaning": "bàn viết"
+      },
+      {
+        "word": "勉強机",
+        "reading": "べんきょうづくえ",
+        "han_viet": "MIỄN CƯỜNG CƠ",
+        "meaning": "bàn học"
+      },
+      {
+        "word": "事務机",
+        "reading": "じむづくえ",
+        "han_viet": "SỰ VỤ CƠ",
+        "meaning": "bàn làm việc văn phòng"
+      },
+      {
+        "word": "机上",
+        "reading": "きじょう",
+        "han_viet": "CƠ THƯỢNG",
+        "meaning": "trên mặt bàn"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/机.png",
+      "story": "Vẽ 木 như một cây còn đứng bên trái. Bên phải, kéo bút theo 几 thành mặt bàn và hai chân, giữ nguyên cái móc nhỏ ở chân phải. Chỉ cần thêm một quyển vở mỏng trên nét ngang là thấy ngay chiếc bàn gỗ 机."
+    }
+  },
+  {
+    "id": "ws-箱",
+    "book": 4,
+    "lesson": 30,
+    "number": 5,
+    "kanji": "箱",
+    "han_viet": "TƯƠNG",
+    "meaning_vi": "hộp",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はこ"
+    ],
+    "strokes": 15,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "箱",
+        "reading": "はこ",
+        "han_viet": "TƯƠNG",
+        "meaning": "cái hộp"
+      },
+      {
+        "word": "ごみ箱",
+        "reading": "ごみばこ",
+        "han_viet": "TƯƠNG",
+        "meaning": "thùng rác"
+      },
+      {
+        "word": "本箱",
+        "reading": "ほんばこ",
+        "han_viet": "BẢN TƯƠNG",
+        "meaning": "tủ hoặc kệ sách"
+      },
+      {
+        "word": "筆箱",
+        "reading": "ふでばこ",
+        "han_viet": "BÚT TƯƠNG",
+        "meaning": "hộp bút"
+      },
+      {
+        "word": "空き箱",
+        "reading": "あきばこ",
+        "han_viet": "KHÔNG TƯƠNG",
+        "meaning": "hộp rỗng"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/箱.png",
+      "story": "Vẽ chiếc hộp đựng bút với hai cụm nét của ⺮ làm nan tre trên nắp. Dưới nắp, giữ nguyên 木 bên trái như dấu hiệu đồ gỗ. Lấy khung 目 bên phải làm thân hộp, hai nét ngang bên trong thành vạch chia ngăn. Mở chiếc nắp tre ấy là nhớ chữ 箱 nghĩa là hộp."
+    }
+  },
+  {
+    "id": "ws-置",
+    "book": 4,
+    "lesson": 30,
+    "number": 6,
+    "kanji": "置",
+    "han_viet": "TRÍ",
+    "meaning_vi": "đặt, để",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おく",
+      "おき"
+    ],
+    "strokes": 13,
+    "jlpt": "N3",
+    "examples": [
+      {
+        "word": "置く",
+        "reading": "おく",
+        "han_viet": "TRÍ",
+        "meaning": "đặt, để"
+      },
+      {
+        "word": "位置",
+        "reading": "いち",
+        "han_viet": "VỊ TRÍ",
+        "meaning": "vị trí"
+      },
+      {
+        "word": "設置",
+        "reading": "せっち",
+        "han_viet": "THIẾT TRÍ",
+        "meaning": "việc lắp đặt"
+      },
+      {
+        "word": "配置",
+        "reading": "はいち",
+        "han_viet": "PHỐI TRÍ",
+        "meaning": "sự bố trí, sắp xếp"
+      },
+      {
+        "word": "置き場",
+        "reading": "おきば",
+        "han_viet": "TRÍ TRƯỜNG",
+        "meaning": "chỗ để đồ"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/置.png",
+      "story": "Ai vừa đặt giỏ đồ lên kệ? Trên nền trắng, vẽ chiếc giỏ nhìn ngang thành 罒, giữ nguyên các nan dọc. Ngay dưới giỏ, dùng phần 直 làm giá đỡ, lấy nét ngang dài dưới cùng làm chân kệ. Thêm hai đầu ngón tay vừa buông quai giỏ. Nhìn từ trên xuống, bạn thấy chiếc giỏ đã được đặt ngay ngắn vào chỗ."
+    }
+  },
+  {
+    "id": "ws-触",
+    "book": 4,
+    "lesson": 33,
+    "number": 6,
+    "kanji": "触",
+    "han_viet": "XÚC",
+    "meaning_vi": "chạm",
+    "onyomi": [
+      "ショク"
+    ],
+    "kunyomi": [
+      "ふれる",
+      "さわる",
+      "さわ"
+    ],
+    "strokes": 13,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "触る",
+        "reading": "さわる",
+        "han_viet": "XÚC",
+        "meaning": "sờ, chạm vào"
+      },
+      {
+        "word": "触れる",
+        "reading": "ふれる",
+        "han_viet": "XÚC",
+        "meaning": "chạm khẽ, tiếp xúc"
+      },
+      {
+        "word": "接触",
+        "reading": "せっしょく",
+        "han_viet": "TIẾP XÚC",
+        "meaning": "sự tiếp xúc"
+      },
+      {
+        "word": "触覚",
+        "reading": "しょっかく",
+        "han_viet": "XÚC GIÁC",
+        "meaning": "xúc giác"
+      },
+      {
+        "word": "感触",
+        "reading": "かんしょく",
+        "han_viet": "CẢM XÚC",
+        "meaning": "cảm giác khi chạm vào"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/触.png",
+      "story": "Một con bọ đậu cạnh chiếc sừng. Dùng những nét của 角 bên trái làm chiếc sừng, với đầu nhọn ở trên. Bên phải, giữ nguyên khung của 虫 làm thân bọ, thêm hai chân mảnh và một chiếc râu vươn sang trái. Chấm một chấm đen ở nơi đầu râu vừa chạm sừng để nhớ 触 là chạm."
+    }
+  },
+  {
+    "id": "ws-菓",
+    "book": 4,
+    "lesson": 34,
+    "number": 3,
+    "kanji": "菓",
+    "han_viet": "QUẢ",
+    "meaning_vi": "bánh kẹo",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokes": 11,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "お菓子",
+        "reading": "おかし",
+        "han_viet": "QUẢ TỬ",
+        "meaning": "bánh kẹo"
+      },
+      {
+        "word": "和菓子",
+        "reading": "わがし",
+        "han_viet": "HÒA QUẢ TỬ",
+        "meaning": "bánh ngọt truyền thống Nhật Bản"
+      },
+      {
+        "word": "洋菓子",
+        "reading": "ようがし",
+        "han_viet": "DƯƠNG QUẢ TỬ",
+        "meaning": "bánh ngọt kiểu phương Tây"
+      },
+      {
+        "word": "駄菓子",
+        "reading": "だがし",
+        "han_viet": "ĐÀ QUẢ TỬ",
+        "meaning": "bánh kẹo bình dân, giá rẻ"
+      },
+      {
+        "word": "製菓",
+        "reading": "せいか",
+        "han_viet": "CHẾ QUẢ",
+        "meaning": "việc làm bánh kẹo"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/菓.png",
+      "story": "Tưởng tượng một chiếc kẹo trái cây có que cắm. Vẽ ô vuông chia tư của 果 thành viên kẹo có bốn múi, kéo nét dọc ở giữa xuống làm que và dùng hai nét xòe của 木 làm hai góc giấy gói. Trên đỉnh, biến 艹 thành hai chiếc lá nhỏ nhưng giữ đường ngang nối chúng. Thấy viên kẹo hình quả dưới đôi lá là nhớ 菓 trong お菓子."
+    }
+  },
+  {
+    "id": "ws-磨",
+    "book": 4,
+    "lesson": 34,
+    "number": 6,
+    "kanji": "磨",
+    "han_viet": "MA",
+    "meaning_vi": "mài, đánh bóng",
+    "onyomi": [
+      "マ"
+    ],
+    "kunyomi": [
+      "みがく",
+      "する"
+    ],
+    "strokes": 16,
+    "jlpt": "N2",
+    "examples": [
+      {
+        "word": "磨く",
+        "reading": "みがく",
+        "han_viet": "MA",
+        "meaning": "mài, đánh bóng, chải cho sạch"
+      },
+      {
+        "word": "歯磨き",
+        "reading": "はみがき",
+        "han_viet": "XỈ MA",
+        "meaning": "việc đánh răng"
+      },
+      {
+        "word": "靴磨き",
+        "reading": "くつみがき",
+        "han_viet": "NGOA MA",
+        "meaning": "việc đánh giày"
+      },
+      {
+        "word": "研磨",
+        "reading": "けんま",
+        "han_viet": "NGHIÊN MA",
+        "meaning": "sự mài, đánh bóng bề mặt"
+      },
+      {
+        "word": "歯を磨く",
+        "reading": "はをみがく",
+        "han_viet": "XỈ MA",
+        "meaning": "đánh răng"
+      }
+    ],
+    "mnemonic": {
+      "image_url": "/images/worksheets/磨.png",
+      "story": "Trong xưởng nhỏ, một người thợ đang mài đá. Phác mái xưởng theo nét 广, dùng hai hình cây dưới mái làm hai cán gỗ. Ngay dưới cán, giữ nguyên 石 làm hòn đá mài, thêm hai nét cong ngắn cạnh mặt đá để gợi động tác chà qua chà lại. Đọc hình từ trên xuống: cán gỗ chuyển động trên đá, đồ vật dần nhẵn bóng."
+    }
+  }
+]

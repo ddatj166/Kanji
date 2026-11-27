@@ -86,7 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   else searchInputRef.current?.blur();
                 }
               }}
-              placeholder="Tìm Kanji, Hán Việt, nghĩa, âm đọc..."
+              placeholder="Tìm Kanji, Hán Việt, Rōmaji…"
               className="w-full pl-9 pr-14 py-2 bg-slate-100/80 hover:bg-slate-100 focus:bg-white text-slate-800 placeholder-slate-400 text-sm rounded-xl border border-transparent focus:border-red-500 focus:ring-2 focus:ring-red-500/15 outline-none transition-all"
             />
             {searchQuery ? (

@@ -1,13 +1,16 @@
 'use client';
 
 import React from 'react';
-import { Star, Volume2 } from 'lucide-react';
+import { ChevronRight, Star, Volume2 } from 'lucide-react';
 import { KanjiEntry } from '@/types/kanji';
 import { speakJapanese } from '@/lib/speech';
 
 interface KanjiCardProps {
   kanji: KanjiEntry;
   isBookmarked: boolean;
+  lessonStyle?: boolean;
+  lessonGloss?: string;
+  lessonNumbers?: number[];
   onToggleBookmark: (id: string, e: React.MouseEvent) => void;
   onClick: () => void;
   viewMode: 'grid' | 'compact';
@@ -19,6 +22,9 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
   onToggleBookmark,
   onClick,
   viewMode,
+  lessonStyle,
+  lessonGloss,
+  lessonNumbers,
 }) => {
   const handleAudio = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -30,70 +36,57 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
       ? `Q1 · B${kanji.lesson}`
       : kanji.book === 2
       ? `Q2 · B${kanji.lesson}`
-      : `Tự thêm · B${kanji.lesson}`;
+      : kanji.book === 4 ? `Phiếu · B${kanji.lesson}` : `Tự thêm · B${kanji.lesson}`;
 
-  if (viewMode === 'compact') {
-    const readings = [
+  const readings = [
       ...(kanji.onyomi || []),
       ...(kanji.kunyomi || []),
     ]
       .slice(0, 3)
       .join(' · ');
 
+  const lessonLabel = lessonNumbers?.map(number => `Bài ${number}`).join(' · ');
+
+  if (viewMode === 'compact') {
     return (
-      <div
-        onClick={onClick}
-        className="group flex items-center justify-between gap-3 px-4 py-2.5 bg-white hover:bg-slate-50/90 border border-slate-200/80 hover:border-slate-300 rounded-xl cursor-pointer transition-all"
-      >
-        <div className="flex items-center gap-3.5 min-w-0 flex-1">
-          <span className="w-10 text-center text-2xl font-bold font-serif text-slate-900 group-hover:text-red-700 transition-colors shrink-0">
-            {kanji.kanji}
+      <article className="study-row">
+        <button type="button" onClick={onClick} className="study-row-main">
+          <span className="study-row-kanji" lang="ja">{kanji.kanji}</span>
+          <span className="study-row-definition">
+            <strong>{kanji.han_viet}</strong>
+            <span>{kanji.meaning_vi || kanji.meaning_en}</span>
+            {readings && <small lang="ja">{readings}</small>}
+            {lessonLabel && <small>{lessonLabel}</small>}
           </span>
-
-          <div className="min-w-0 flex-1 flex flex-col sm:flex-row sm:items-baseline gap-0.5 sm:gap-3">
-            <span className="text-xs font-bold text-red-700 uppercase tracking-wide shrink-0 sm:w-28 truncate">
-              {kanji.han_viet || '---'}
-            </span>
-            <span className="text-xs text-slate-700 truncate flex-1">
-              {kanji.meaning_vi || kanji.meaning_en || '---'}
-            </span>
-            {readings && (
-              <span className="hidden lg:inline text-xs text-slate-400 truncate max-w-[180px]">
-                {readings}
-              </span>
-            )}
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2 shrink-0">
-          <span className="hidden md:inline text-[11px] text-slate-400 font-medium">
-            {sourceLabel}
-          </span>
-
-          <button
-            type="button"
-            onClick={handleAudio}
-            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-lg transition-colors"
-            title="Nghe phát âm"
-          >
-            <Volume2 className="w-4 h-4" />
+          <span className="study-row-level">{kanji.jlpt}</span>
+          <ChevronRight size={16} className="study-row-chevron" aria-hidden="true"/>
+        </button>
+        <div className="study-row-actions">
+          <button type="button" onClick={handleAudio} aria-label={`Nghe phát âm ${kanji.kanji}`} title="Nghe phát âm">
+            <Volume2 size={17}/>
           </button>
-
-          <button
-            type="button"
-            onClick={(e) => onToggleBookmark(kanji.id, e)}
-            className={`p-1.5 rounded-lg transition-colors ${
-              isBookmarked
-                ? 'text-amber-500 hover:bg-amber-50'
-                : 'text-slate-300 hover:text-amber-500 hover:bg-slate-100'
-            }`}
-            title={isBookmarked ? 'Bỏ lưu' : 'Lưu chữ này'}
-          >
-            <Star className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
+          <button type="button" onClick={e => onToggleBookmark(kanji.id, e)} aria-pressed={isBookmarked}
+            aria-label={(isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + kanji.kanji} title={isBookmarked ? 'Bỏ lưu' : 'Lưu chữ này'}>
+            <Star size={17} fill={isBookmarked ? 'currentColor' : 'none'}/>
           </button>
         </div>
-      </div>
+      </article>
     );
+  }
+
+  if (lessonStyle) {
+    return <article className="study-glyph">
+      <button className="study-glyph-main" onClick={onClick}>
+        <span lang="ja">{kanji.kanji}</span>
+        <strong>{kanji.han_viet}</strong>
+        <small>{(lessonGloss ?? (kanji.meaning_vi || kanji.meaning_en)) || readings}</small>
+        {lessonLabel && <em className="study-glyph-lesson">{lessonLabel}</em>}
+      </button>
+      <button className="study-star" aria-label={(isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + kanji.kanji}
+        aria-pressed={isBookmarked} onClick={e=>onToggleBookmark(kanji.id,e)}>
+        <Star size={15} fill={isBookmarked ? 'currentColor' : 'none'}/>
+      </button>
+    </article>;
   }
 
   // Minimalist Grid Mode: Only Kanji prominently, no image

@@ -1,0 +1,5079 @@
+[
+  {
+    "number": 1,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-02-01",
+      "b1-02-02",
+      "b1-02-03",
+      "b1-02-04",
+      "b1-02-05",
+      "b1-02-06",
+      "b1-02-07",
+      "b1-10-01",
+      "b1-10-02",
+      "b1-04-01"
+    ],
+    "pages": [
+      2
+    ],
+    "words": [
+      {
+        "word": "日よう日",
+        "reading": "にちようび",
+        "meaning": "Chủ nhật",
+        "page": 3
+      },
+      {
+        "word": "月よう日",
+        "reading": "げつようび",
+        "meaning": "Thứ hai",
+        "page": 3
+      },
+      {
+        "word": "火よう日",
+        "reading": "かようび",
+        "meaning": "Thứ ba",
+        "page": 3
+      },
+      {
+        "word": "水よう日",
+        "reading": "すいようび",
+        "meaning": "Thứ tư",
+        "page": 3
+      },
+      {
+        "word": "木よう日",
+        "reading": "もくようび",
+        "meaning": "Thứ năm",
+        "page": 3
+      },
+      {
+        "word": "金よう日",
+        "reading": "きんようび",
+        "meaning": "Thứ sáu",
+        "page": 3
+      },
+      {
+        "word": "土よう日",
+        "reading": "どようび",
+        "meaning": "Thứ bảy",
+        "page": 3
+      },
+      {
+        "word": "日",
+        "reading": "ひ",
+        "meaning": "Ngày, mặt trời",
+        "page": 3
+      },
+      {
+        "word": "月",
+        "reading": "つき",
+        "meaning": "Mặt trăng",
+        "page": 3
+      },
+      {
+        "word": "火",
+        "reading": "ひ",
+        "meaning": "lửa",
+        "page": 3
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "meaning": "nước",
+        "page": 3
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "meaning": "cây",
+        "page": 3
+      },
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "meaning": "tiền",
+        "page": 3
+      },
+      {
+        "word": "土",
+        "reading": "つち",
+        "meaning": "đất",
+        "page": 3
+      },
+      {
+        "word": "山",
+        "reading": "やま",
+        "meaning": "ngọn núi, núi",
+        "page": 3
+      },
+      {
+        "word": "川",
+        "reading": "かわ",
+        "meaning": "sông",
+        "page": 3
+      },
+      {
+        "word": "山川さん",
+        "reading": "やまかわさん",
+        "meaning": "Anh/chị Yamakawa",
+        "page": 3
+      },
+      {
+        "word": "山田さん",
+        "reading": "やまださん",
+        "meaning": "Anh/Chị Yamada",
+        "page": 3
+      },
+      {
+        "word": "火山",
+        "reading": "かざん",
+        "meaning": "núi lửa",
+        "page": 3
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 2,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-01-01",
+      "b1-01-02",
+      "b1-01-03",
+      "b1-01-04",
+      "b1-01-05",
+      "b1-01-06",
+      "b1-01-07",
+      "b1-01-08",
+      "b1-01-09",
+      "b1-01-10",
+      "b1-01-11",
+      "b1-01-12",
+      "b1-01-13",
+      "b1-01-14"
+    ],
+    "pages": [
+      4
+    ],
+    "words": [
+      {
+        "word": "一日",
+        "reading": "いちにち",
+        "meaning": "Một ngày",
+        "page": 5
+      },
+      {
+        "word": "一日",
+        "reading": "ついたち",
+        "meaning": "Ngày 1 (mùng 1)",
+        "page": 5
+      },
+      {
+        "word": "一月一日",
+        "reading": "いちがつついたち",
+        "meaning": "Ngày 1 tháng 1",
+        "page": 5
+      },
+      {
+        "word": "二月二日",
+        "reading": "にがつふつか",
+        "meaning": "Ngày 2 tháng 2",
+        "page": 5
+      },
+      {
+        "word": "三月三日",
+        "reading": "さんがつみっか",
+        "meaning": "Ngày 3 tháng 3",
+        "page": 5
+      },
+      {
+        "word": "四月四日",
+        "reading": "しがつよっか",
+        "meaning": "Ngày 4 tháng 4",
+        "page": 5
+      },
+      {
+        "word": "五月五日",
+        "reading": "ごがついつか",
+        "meaning": "Ngày 5 tháng 5",
+        "page": 5
+      },
+      {
+        "word": "六月六日",
+        "reading": "ろくがつむいか",
+        "meaning": "Ngày 6 tháng 6",
+        "page": 5
+      },
+      {
+        "word": "七月七日",
+        "reading": "しちがつなのか",
+        "meaning": "Ngày 7 tháng 7",
+        "page": 5
+      },
+      {
+        "word": "八月八日",
+        "reading": "はちがつようか",
+        "meaning": "Ngày 8 tháng 8",
+        "page": 5
+      },
+      {
+        "word": "九月九日",
+        "reading": "くがつここのか",
+        "meaning": "Ngày 9 tháng 9",
+        "page": 5
+      },
+      {
+        "word": "十月十日",
+        "reading": "じゅうがつとおか",
+        "meaning": "Ngày 10 tháng 10",
+        "page": 5
+      },
+      {
+        "word": "二十日",
+        "reading": "はつか",
+        "meaning": "ngày 20; 20 ngày",
+        "page": 5
+      },
+      {
+        "word": "二百",
+        "reading": "にひゃく",
+        "meaning": "200",
+        "page": 5
+      },
+      {
+        "word": "三百",
+        "reading": "さんびゃく",
+        "meaning": "300",
+        "page": 5
+      },
+      {
+        "word": "四千",
+        "reading": "よんせん",
+        "meaning": "Bốn nghìn",
+        "page": 5
+      },
+      {
+        "word": "八千",
+        "reading": "はっせん",
+        "meaning": "8000",
+        "page": 5
+      },
+      {
+        "word": "十万円",
+        "reading": "じゅうまんえん",
+        "meaning": "Một trăm nghìn yên",
+        "page": 5
+      },
+      {
+        "word": "六百万円",
+        "reading": "ろっぴゃくまんえん",
+        "meaning": "Sáu triệu yên",
+        "page": 5
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 3,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-04-06",
+      "b1-04-07",
+      "b1-04-08",
+      "b1-05-08",
+      "b1-07-11",
+      "b1-17-13",
+      "b1-17-01",
+      "b1-15-03",
+      "b1-02-09",
+      "b1-03-03",
+      "b1-04-16",
+      "b1-02-10"
+    ],
+    "pages": [
+      6
+    ],
+    "words": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "meaning": "học sinh, sinh viên",
+        "page": 7
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "meaning": "giáo viên",
+        "page": 7
+      },
+      {
+        "word": "先月",
+        "reading": "せんげつ",
+        "meaning": "tháng rồi, tháng trước",
+        "page": 7
+      },
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaning": "công ty",
+        "page": 7
+      },
+      {
+        "word": "社会",
+        "reading": "しゃかい",
+        "meaning": "xã hội",
+        "page": 7
+      },
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "meaning": "nhân viên",
+        "page": 7
+      },
+      {
+        "word": "友達に会います",
+        "reading": "ともだちにあいます",
+        "meaning": "Gặp bạn",
+        "page": 7
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "meaning": "bác sĩ",
+        "page": 7
+      },
+      {
+        "word": "本",
+        "reading": "ほん",
+        "meaning": "quyển sách",
+        "page": 7
+      },
+      {
+        "word": "日本",
+        "reading": "にほん",
+        "meaning": "Nhật Bản",
+        "page": 7
+      },
+      {
+        "word": "日本人",
+        "reading": "にほんじん",
+        "meaning": "người Nhật",
+        "page": 7
+      },
+      {
+        "word": "田中さん",
+        "reading": "たなかさん",
+        "meaning": "Anh/Chị Tanaka",
+        "page": 7
+      },
+      {
+        "word": "お国",
+        "reading": "おくに",
+        "meaning": "Đất nước của bạn",
+        "page": 7
+      },
+      {
+        "word": "中国",
+        "reading": "ちゅうごく",
+        "meaning": "Trung Quốc",
+        "page": 7
+      },
+      {
+        "word": "中学生",
+        "reading": "ちゅうがくせい",
+        "meaning": "Học sinh trung học cơ sở",
+        "page": 7
+      },
+      {
+        "word": "中国人",
+        "reading": "ちゅうごくじん",
+        "meaning": "Người Trung Quốc",
+        "page": 7
+      },
+      {
+        "word": "中川さん",
+        "reading": "なかがわさん",
+        "meaning": "Anh/chị Nakagawa",
+        "page": 7
+      },
+      {
+        "word": "あの人",
+        "reading": "あのひと",
+        "meaning": "Người kia",
+        "page": 7
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 4,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-02-11",
+      "b1-09-05",
+      "b1-09-06",
+      "b1-09-09",
+      "b1-02-13",
+      "b1-02-16",
+      "b1-02-14",
+      "b1-03-10",
+      "b1-03-08",
+      "b1-03-09",
+      "b1-08-01",
+      "b1-04-14",
+      "b1-04-09"
+    ],
+    "pages": [
+      8
+    ],
+    "words": [
+      {
+        "word": "今",
+        "reading": "いま",
+        "meaning": "bây giờ",
+        "page": 9
+      },
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "meaning": "hôm nay",
+        "page": 9
+      },
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "meaning": "tháng này",
+        "page": 9
+      },
+      {
+        "word": "朝",
+        "reading": "あさ",
+        "meaning": "sáng, buổi sáng",
+        "page": 9
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaning": "sáng nay",
+        "page": 9
+      },
+      {
+        "word": "昼",
+        "reading": "ひる",
+        "meaning": "trưa, buổi trưa",
+        "page": 9
+      },
+      {
+        "word": "晩",
+        "reading": "ばん",
+        "meaning": "buổi tối, ban đêm",
+        "page": 9
+      },
+      {
+        "word": "今晩",
+        "reading": "こんばん",
+        "meaning": "tối nay",
+        "page": 9
+      },
+      {
+        "word": "十時五分",
+        "reading": "じゅうじごふん",
+        "meaning": "Mười giờ năm phút",
+        "page": 9
+      },
+      {
+        "word": "四時半",
+        "reading": "よじはん",
+        "meaning": "Bốn giờ rưỡi",
+        "page": 9
+      },
+      {
+        "word": "午前",
+        "reading": "ごぜん",
+        "meaning": "buổi sáng (A.M)",
+        "page": 9
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "meaning": "buổi chiều (P.M)",
+        "page": 9
+      },
+      {
+        "word": "半分",
+        "reading": "はんぶん",
+        "meaning": "phân nửa",
+        "page": 9
+      },
+      {
+        "word": "休みます",
+        "reading": "やすみます",
+        "meaning": "Nghỉ",
+        "page": 9
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "meaning": "mỗi ngày",
+        "page": 9
+      },
+      {
+        "word": "毎月",
+        "reading": "まいつき",
+        "meaning": "mỗi tháng",
+        "page": 9
+      },
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "meaning": "mỗi sáng",
+        "page": 9
+      },
+      {
+        "word": "毎晩",
+        "reading": "まいばん",
+        "meaning": "mỗi đêm",
+        "page": 9
+      },
+      {
+        "word": "何時",
+        "reading": "なんじ",
+        "meaning": "mấy giờ",
+        "page": 9
+      },
+      {
+        "word": "何分",
+        "reading": "なんぷん",
+        "meaning": "Bao nhiêu phút",
+        "page": 10
+      },
+      {
+        "word": "何をしますか。",
+        "reading": "なにをしますか",
+        "meaning": "Bạn làm gì?",
+        "page": 10
+      },
+      {
+        "word": "何の本ですか。",
+        "reading": "なんのほんですか",
+        "meaning": "Sách về gì?",
+        "page": 10
+      },
+      {
+        "word": "何月何日",
+        "reading": "なんがつなんにち",
+        "meaning": "Ngày nào, tháng mấy?",
+        "page": 10
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 5,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-05-02",
+      "b1-05-04",
+      "b1-07-12",
+      "b1-05-16",
+      "b1-04-13",
+      "b1-04-12",
+      "b1-07-10",
+      "b1-07-07",
+      "b1-07-08",
+      "b1-12-04",
+      "b1-12-05"
+    ],
+    "pages": [
+      11
+    ],
+    "words": [
+      {
+        "word": "行きます",
+        "reading": "いきます",
+        "meaning": "Đi",
+        "page": 12
+      },
+      {
+        "word": "来ます",
+        "reading": "きます",
+        "meaning": "đến, tới",
+        "page": 12
+      },
+      {
+        "word": "来月",
+        "reading": "らいげつ",
+        "meaning": "tháng sau",
+        "page": 12
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaning": "trường học",
+        "page": 12
+      },
+      {
+        "word": "中学校",
+        "reading": "ちゅうがっこう",
+        "meaning": "trường trung học, trường cấp 2",
+        "page": 12
+      },
+      {
+        "word": "今週",
+        "reading": "こんしゅう",
+        "meaning": "tuần này",
+        "page": 12
+      },
+      {
+        "word": "先週",
+        "reading": "せんしゅう",
+        "meaning": "tuần trước",
+        "page": 12
+      },
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaning": "tuần tới",
+        "page": 12
+      },
+      {
+        "word": "毎週",
+        "reading": "まいしゅう",
+        "meaning": "mỗi tuần",
+        "page": 12
+      },
+      {
+        "word": "去年",
+        "reading": "きょねん",
+        "meaning": "năm rồi",
+        "page": 12
+      },
+      {
+        "word": "今年",
+        "reading": "ことし",
+        "meaning": "năm nay",
+        "page": 12
+      },
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "meaning": "năm sau",
+        "page": 12
+      },
+      {
+        "word": "毎年",
+        "reading": "まいとし",
+        "meaning": "mỗi năm",
+        "page": 12
+      },
+      {
+        "word": "半年",
+        "reading": "はんとし",
+        "meaning": "nửa năm",
+        "page": 12
+      },
+      {
+        "word": "駅",
+        "reading": "えき",
+        "meaning": "ga, nhà ga",
+        "page": 12
+      },
+      {
+        "word": "駅前",
+        "reading": "えきまえ",
+        "meaning": "trước nhà ga",
+        "page": 12
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "meaning": "tàu điện",
+        "page": 12
+      },
+      {
+        "word": "車",
+        "reading": "くるま",
+        "meaning": "xe, xe cộ",
+        "page": 12
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "meaning": "xe đạp",
+        "page": 12
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 6,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-06-03",
+      "b1-06-04",
+      "b1-06-01",
+      "b1-06-02",
+      "b1-06-05",
+      "b1-06-06",
+      "b1-10-11",
+      "b1-10-12",
+      "b1-10-10",
+      "b1-10-13"
+    ],
+    "pages": [
+      13
+    ],
+    "words": [
+      {
+        "word": "高い",
+        "reading": "たかい",
+        "meaning": "Cao, đắt",
+        "page": 14
+      },
+      {
+        "word": "円高",
+        "reading": "えんだか",
+        "meaning": "giá yên cao",
+        "page": 14
+      },
+      {
+        "word": "高校",
+        "reading": "こうこう",
+        "meaning": "trường cấp 3",
+        "page": 14
+      },
+      {
+        "word": "高校生",
+        "reading": "こうこうせい",
+        "meaning": "học sinh cấp 3",
+        "page": 14
+      },
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "meaning": "rẻ",
+        "page": 14
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきい",
+        "meaning": "to, lớn",
+        "page": 14
+      },
+      {
+        "word": "大学",
+        "reading": "だいがく",
+        "meaning": "đại học",
+        "page": 14
+      },
+      {
+        "word": "大学生",
+        "reading": "だいがくせい",
+        "meaning": "sinh viên đại học",
+        "page": 14
+      },
+      {
+        "word": "小さい",
+        "reading": "ちいさい",
+        "meaning": "nhỏ, bé",
+        "page": 14
+      },
+      {
+        "word": "小学生",
+        "reading": "しょうがくせい",
+        "meaning": "học sinh tiểu học",
+        "page": 14
+      },
+      {
+        "word": "小学校",
+        "reading": "しょうがっこう",
+        "meaning": "trường tiểu học",
+        "page": 14
+      },
+      {
+        "word": "新しい",
+        "reading": "あたらしい",
+        "meaning": "mới",
+        "page": 14
+      },
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "báo chí",
+        "page": 14
+      },
+      {
+        "word": "古い",
+        "reading": "ふるい",
+        "meaning": "cũ, cổ",
+        "page": 14
+      },
+      {
+        "word": "古本",
+        "reading": "ふるほん",
+        "meaning": "sách cũ",
+        "page": 14
+      },
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "meaning": "màu xanh/ xanh",
+        "page": 14
+      },
+      {
+        "word": "白い",
+        "reading": "しろい",
+        "meaning": "màu trắng/ trắng",
+        "page": 14
+      },
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "meaning": "màu đỏ/  đỏ",
+        "page": 14
+      },
+      {
+        "word": "黒い",
+        "reading": "くろい",
+        "meaning": "màu đen/ đen",
+        "page": 14
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 7,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-03-01",
+      "b1-03-02",
+      "b1-04-10",
+      "b1-04-11",
+      "b1-04-05",
+      "b1-09-12",
+      "b1-06-15",
+      "b1-13-12",
+      "b1-11-08",
+      "b1-10-15",
+      "b1-05-06",
+      "b1-05-07",
+      "b1-20-12"
+    ],
+    "pages": [
+      15
+    ],
+    "words": [
+      {
+        "word": "机の上",
+        "reading": "つくえのうえ",
+        "meaning": "Trên bàn",
+        "page": 16
+      },
+      {
+        "word": "ベッドの下",
+        "reading": "ベッドのした",
+        "meaning": "Dưới giường",
+        "page": 16
+      },
+      {
+        "word": "父",
+        "reading": "ちち",
+        "meaning": "cha (tôi)",
+        "page": 16
+      },
+      {
+        "word": "お父さん",
+        "reading": "おとうさん",
+        "meaning": "cha (người khác)",
+        "page": 16
+      },
+      {
+        "word": "母",
+        "reading": "はは",
+        "meaning": "mẹ (tôi)",
+        "page": 16
+      },
+      {
+        "word": "お母さん",
+        "reading": "おかあさん",
+        "meaning": "mẹ (người khác)",
+        "page": 16
+      },
+      {
+        "word": "子ども",
+        "reading": "こども",
+        "meaning": "Trẻ em",
+        "page": 16
+      },
+      {
+        "word": "手",
+        "reading": "て",
+        "meaning": "tay, bàn tay",
+        "page": 16
+      },
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "meaning": "Giỏi",
+        "page": 16
+      },
+      {
+        "word": "好き",
+        "reading": "すき",
+        "meaning": "Thích",
+        "page": 16
+      },
+      {
+        "word": "下手",
+        "reading": "へた",
+        "meaning": "Kém",
+        "page": 16
+      },
+      {
+        "word": "大好き",
+        "reading": "だいすき",
+        "meaning": "Rất thích",
+        "page": 16
+      },
+      {
+        "word": "ご主人",
+        "reading": "ごしゅじん",
+        "meaning": "Chồng của người khác",
+        "page": 16
+      },
+      {
+        "word": "ぶた肉",
+        "reading": "ぶたにく",
+        "meaning": "Thịt lợn",
+        "page": 16
+      },
+      {
+        "word": "魚",
+        "reading": "さかな",
+        "meaning": "cá",
+        "page": 16
+      },
+      {
+        "word": "食べます",
+        "reading": "たべます",
+        "meaning": "Ăn",
+        "page": 16
+      },
+      {
+        "word": "食べ物",
+        "reading": "たべもの",
+        "meaning": "thức ăn, đồ ăn",
+        "page": 16
+      },
+      {
+        "word": "飲みます",
+        "reading": "のみます",
+        "meaning": "Uống",
+        "page": 16
+      },
+      {
+        "word": "飲み物",
+        "reading": "のみもの",
+        "meaning": "thức uống, đồ uống",
+        "page": 17
+      },
+      {
+        "word": "朝ごはん",
+        "reading": "あさごはん",
+        "meaning": "Bữa sáng",
+        "page": 17
+      },
+      {
+        "word": "昼ごはん",
+        "reading": "ひるごはん",
+        "meaning": "Bữa trưa",
+        "page": 17
+      },
+      {
+        "word": "晩ごはん",
+        "reading": "ばんごはん",
+        "meaning": "Bữa tối",
+        "page": 17
+      },
+      {
+        "word": "朝食",
+        "reading": "ちょうしょく",
+        "meaning": "bữa ăn sáng",
+        "page": 17
+      },
+      {
+        "word": "昼食",
+        "reading": "ちゅうしょく",
+        "meaning": "bữa ăn trưa",
+        "page": 17
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 8,
+    "source": "Vở luyện viết",
+    "ids": [
+      "b1-15-02",
+      "b1-03-12",
+      "b1-03-05",
+      "b1-03-07",
+      "b1-03-04",
+      "b1-04-03",
+      "b1-04-04",
+      "b1-10-16"
+    ],
+    "pages": [
+      18
+    ],
+    "words": [
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "meaning": "gần",
+        "page": 19
+      },
+      {
+        "word": "近く",
+        "reading": "ちかく",
+        "meaning": "( nơi) gần",
+        "page": 19
+      },
+      {
+        "word": "間",
+        "reading": "あいだ",
+        "meaning": "ở giữa",
+        "page": 19
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "thời gian",
+        "page": 19
+      },
+      {
+        "word": "六時間半",
+        "reading": "ろくじかんはん",
+        "meaning": "Sáu tiếng rưỡi",
+        "page": 19
+      },
+      {
+        "word": "一週間",
+        "reading": "いっしゅうかん",
+        "meaning": "một tuần",
+        "page": 19
+      },
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "meaning": "bên phải",
+        "page": 19
+      },
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "meaning": "tay phải",
+        "page": 19
+      },
+      {
+        "word": "左",
+        "reading": "ひだり",
+        "meaning": "bên trái",
+        "page": 19
+      },
+      {
+        "word": "左手",
+        "reading": "ひだりて",
+        "meaning": "tay trái",
+        "page": 19
+      },
+      {
+        "word": "外",
+        "reading": "そと",
+        "meaning": "ở ngoài, bên ngoài",
+        "page": 19
+      },
+      {
+        "word": "外国人",
+        "reading": "がいこくじん",
+        "meaning": "Người nước ngoài",
+        "page": 19
+      },
+      {
+        "word": "男の人",
+        "reading": "おとこのひと",
+        "meaning": "nam, người đàn ông",
+        "page": 19
+      },
+      {
+        "word": "男の子",
+        "reading": "おとこのこ",
+        "meaning": "bé trai, chàng trai",
+        "page": 19
+      },
+      {
+        "word": "女の人",
+        "reading": "おんなのひと",
+        "meaning": "nữ, phụ nữ",
+        "page": 19
+      },
+      {
+        "word": "女の子",
+        "reading": "おんなのこ",
+        "meaning": "bé gái, cô gái",
+        "page": 19
+      },
+      {
+        "word": "犬",
+        "reading": "いぬ",
+        "meaning": "chó",
+        "page": 19
+      },
+      {
+        "word": "小犬",
+        "reading": "こいぬ",
+        "meaning": "Chó con",
+        "page": 19
+      },
+      {
+        "word": "駅の前",
+        "reading": "えきのまえ",
+        "meaning": "Trước nhà ga",
+        "page": 19
+      },
+      {
+        "word": "学校の後ろ",
+        "reading": "がっこうのうしろ",
+        "meaning": "Phía sau trường",
+        "page": 19
+      },
+      {
+        "word": "車の中",
+        "reading": "くるまのなか",
+        "meaning": "Trong xe",
+        "page": 19
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 9,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-08-08",
+      "b1-05-10",
+      "b1-08-07",
+      "b1-05-01",
+      "b1-05-12",
+      "b1-08-05",
+      "b1-08-03",
+      "b1-08-09",
+      "b1-06-16",
+      "b1-31-12"
+    ],
+    "pages": [
+      3
+    ],
+    "words": [
+      {
+        "word": "書きます",
+        "reading": "かきます",
+        "meaning": "Viết",
+        "page": 2
+      },
+      {
+        "word": "聞きます",
+        "reading": "ききます",
+        "meaning": "Nghe, hỏi",
+        "page": 2
+      },
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "báo chí",
+        "page": 2
+      },
+      {
+        "word": "会話",
+        "reading": "かいわ",
+        "meaning": "hội thoại, đàm thoại",
+        "page": 2
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaning": "điện thoại",
+        "page": 2
+      },
+      {
+        "word": "買います",
+        "reading": "かいます",
+        "meaning": "Mua",
+        "page": 2
+      },
+      {
+        "word": "読みます",
+        "reading": "よみます",
+        "meaning": "Đọc",
+        "page": 2
+      },
+      {
+        "word": "読書",
+        "reading": "どくしょ",
+        "meaning": "việc đọc sách",
+        "page": 2
+      },
+      {
+        "word": "読者",
+        "reading": "どくしゃ",
+        "meaning": "độc giả, đọc giả",
+        "page": 2
+      },
+      {
+        "word": "見ます",
+        "reading": "みます",
+        "meaning": "Xem",
+        "page": 2
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "meaning": "việc mua sắm",
+        "page": 2
+      },
+      {
+        "word": "起きます",
+        "reading": "おきます",
+        "meaning": "Thức dậy",
+        "page": 2
+      },
+      {
+        "word": "帰ります",
+        "reading": "かえります",
+        "meaning": "Trở về",
+        "page": 2
+      },
+      {
+        "word": "見せます",
+        "reading": "みせます",
+        "meaning": "Cho xem",
+        "page": 2
+      },
+      {
+        "word": "見学",
+        "reading": "けんがく",
+        "meaning": "tham quan (để học hỏi)",
+        "page": 2
+      },
+      {
+        "word": "見物",
+        "reading": "けんぶつ",
+        "meaning": "tham quan, ngắm cảnh",
+        "page": 2
+      },
+      {
+        "word": "話します",
+        "reading": "はなします",
+        "meaning": "Nói",
+        "page": 2
+      },
+      {
+        "word": "帰国",
+        "reading": "きこく",
+        "meaning": "về nước",
+        "page": 2
+      },
+      {
+        "word": "友達",
+        "reading": "ともだち",
+        "meaning": "bạn bè",
+        "page": 2
+      },
+      {
+        "word": "友人",
+        "reading": "ゆうじん",
+        "meaning": "bạn",
+        "page": 2
+      },
+      {
+        "word": "時々",
+        "reading": "ときどき",
+        "meaning": "thỉnh thoảng",
+        "page": 2
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 10,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-11-09",
+      "b1-21-09",
+      "b1-12-07",
+      "b1-12-08",
+      "b1-13-16",
+      "b1-12-11",
+      "b1-12-12",
+      "b1-07-13",
+      "b1-12-10",
+      "b1-08-16"
+    ],
+    "pages": [
+      6
+    ],
+    "words": [
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "meaning": "trà (Nhật)",
+        "page": 5
+      },
+      {
+        "word": "お酒",
+        "reading": "おさけ",
+        "meaning": "TỬU rượu; rượu sakê",
+        "page": 5
+      },
+      {
+        "word": "日本酒",
+        "reading": "にほんしゅ",
+        "meaning": "rượu Nhật",
+        "page": 5
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaning": "tấm hình",
+        "page": 5
+      },
+      {
+        "word": "真っ白",
+        "reading": "まっしろ",
+        "meaning": "trắng toát, trắng tinh",
+        "page": 5
+      },
+      {
+        "word": "真っ黒",
+        "reading": "まっくろ",
+        "meaning": "đen thui, đen kịt",
+        "page": 5
+      },
+      {
+        "word": "真っ赤",
+        "reading": "まっか",
+        "meaning": "đỏ thẫm",
+        "page": 5
+      },
+      {
+        "word": "真ん中",
+        "reading": "まんなか",
+        "meaning": "chính giữa",
+        "page": 5
+      },
+      {
+        "word": "紙",
+        "reading": "かみ",
+        "meaning": "giấy",
+        "page": 5
+      },
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "meaning": "bức thư, thư từ",
+        "page": 5
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "phim, phim ảnh",
+        "page": 5
+      },
+      {
+        "word": "店",
+        "reading": "みせ",
+        "meaning": "cửa hàng, tiệm",
+        "page": 5
+      },
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "meaning": "nhân viên cửa hàng",
+        "page": 5
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "quán nước",
+        "page": 5
+      },
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "meaning": "tiếng Anh",
+        "page": 5
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "meaning": "tiếng Nhật",
+        "page": 5
+      },
+      {
+        "word": "中国語",
+        "reading": "ちゅうごくご",
+        "meaning": "tiếng Trung Quốc",
+        "page": 5
+      },
+      {
+        "word": "外国語",
+        "reading": "がいこくご",
+        "meaning": "tiếng nước ngoài",
+        "page": 5
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 11,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-16-06",
+      "b1-11-13",
+      "b1-18-07",
+      "b1-18-05",
+      "b1-20-14",
+      "b1-14-01",
+      "b1-14-04",
+      "b1-08-10",
+      "b1-08-13",
+      "b1-10-08"
+    ],
+    "pages": [
+      9
+    ],
+    "words": [
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaning": "Gửi, tiễn",
+        "page": 8
+      },
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaning": "Cắt",
+        "page": 8
+      },
+      {
+        "word": "切手",
+        "reading": "きって",
+        "meaning": "con tem",
+        "page": 8
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "meaning": "Quan trọng",
+        "page": 8
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "meaning": "THÂN THIẾT sự tốt bụng; sự tử tế; tốt bụng; tử tế",
+        "page": 8
+      },
+      {
+        "word": "貸します",
+        "reading": "かします",
+        "meaning": "Cho mượn",
+        "page": 8
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "Mượn",
+        "page": 8
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "meaning": "du lịch, lữ hành",
+        "page": 8
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaning": "Dạy",
+        "page": 8
+      },
+      {
+        "word": "教会",
+        "reading": "きょうかい",
+        "meaning": "nhà thờ",
+        "page": 8
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaning": "phòng học",
+        "page": 8
+      },
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaning": "Học",
+        "page": 8
+      },
+      {
+        "word": "自習",
+        "reading": "じしゅう",
+        "meaning": "tự tập, tự ôn tập",
+        "page": 8
+      },
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "meaning": "Việc học",
+        "page": 8
+      },
+      {
+        "word": "強い",
+        "reading": "つよい",
+        "meaning": "mạnh; khoẻ; bền",
+        "page": 8
+      },
+      {
+        "word": "花",
+        "reading": "はな",
+        "meaning": "hoa",
+        "page": 8
+      },
+      {
+        "word": "花見",
+        "reading": "はなみ",
+        "meaning": "việc ngắm hoa (anh đào)",
+        "page": 8
+      },
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "meaning": "pháo hoa",
+        "page": 8
+      },
+      {
+        "word": "生け花",
+        "reading": "いけばな",
+        "meaning": "cắm hoa nghệ thuật",
+        "page": 8
+      },
+      {
+        "word": "教員",
+        "reading": "きょういん",
+        "meaning": "giáo viên",
+        "page": 8
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 12,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-16-04",
+      "b1-05-14",
+      "b1-05-13",
+      "b1-16-03",
+      "b1-07-06",
+      "b1-07-01",
+      "b1-07-02",
+      "b1-08-06",
+      "b1-16-05",
+      "b1-11-14"
+    ],
+    "pages": [
+      12
+    ],
+    "words": [
+      {
+        "word": "歩きます",
+        "reading": "あるきます",
+        "meaning": "Đi bộ",
+        "page": 11
+      },
+      {
+        "word": "歩いて",
+        "reading": "あるいて",
+        "meaning": "Đi bộ (thể て)",
+        "page": 11
+      },
+      {
+        "word": "散歩します",
+        "reading": "さんぽします",
+        "meaning": "Đi dạo",
+        "page": 11
+      },
+      {
+        "word": "待ちます",
+        "reading": "まちます",
+        "meaning": "Chờ",
+        "page": 11
+      },
+      {
+        "word": "立ちます",
+        "reading": "たちます",
+        "meaning": "Đứng",
+        "page": 11
+      },
+      {
+        "word": "国立大学",
+        "reading": "こくりつだいがく",
+        "meaning": "đại học công lập",
+        "page": 11
+      },
+      {
+        "word": "止めます",
+        "reading": "とめます",
+        "meaning": "Dừng lại (một vật)",
+        "page": 11
+      },
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "meaning": "mưa",
+        "page": 11
+      },
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "meaning": "mưa lớn",
+        "page": 11
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "Đi vào",
+        "page": 11
+      },
+      {
+        "word": "入れます",
+        "reading": "いれます",
+        "meaning": "Cho vào",
+        "page": 11
+      },
+      {
+        "word": "入学",
+        "reading": "にゅうがく",
+        "meaning": "Nhập học",
+        "page": 11
+      },
+      {
+        "word": "新入社員",
+        "reading": "しんにゅうしゃいん",
+        "meaning": "Nhân viên mới",
+        "page": 11
+      },
+      {
+        "word": "出ます",
+        "reading": "でます",
+        "meaning": "Đi ra",
+        "page": 11
+      },
+      {
+        "word": "出します",
+        "reading": "だします",
+        "meaning": "Đưa ra",
+        "page": 11
+      },
+      {
+        "word": "売ります",
+        "reading": "うります",
+        "meaning": "Bán",
+        "page": 11
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "Sử dụng",
+        "page": 11
+      },
+      {
+        "word": "使い方",
+        "reading": "つかいかた",
+        "meaning": "Cách dùng",
+        "page": 11
+      },
+      {
+        "word": "作ります",
+        "reading": "つくります",
+        "meaning": "Làm, chế tạo",
+        "page": 11
+      },
+      {
+        "word": "作り方",
+        "reading": "つくりかた",
+        "meaning": "Cách làm",
+        "page": 11
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 13,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-06-14",
+      "b1-15-11",
+      "b1-06-11",
+      "b1-06-09",
+      "b1-06-10",
+      "b1-06-13",
+      "b1-15-14",
+      "b1-15-10",
+      "b1-15-06",
+      "b1-15-07",
+      "b1-06-12"
+    ],
+    "pages": [
+      15
+    ],
+    "words": [
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "tươi sáng; vui vẻ;  sáng sủa",
+        "page": 14
+      },
+      {
+        "word": "明日",
+        "reading": "あす",
+        "meaning": "ngày mai",
+        "page": 14
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "tối",
+        "page": 14
+      },
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaning": "rộng, rộng rãi",
+        "page": 14
+      },
+      {
+        "word": "多い",
+        "reading": "おおい",
+        "meaning": "nhiều",
+        "page": 14
+      },
+      {
+        "word": "多くの人",
+        "reading": "おおくのひと",
+        "meaning": "Nhiều người",
+        "page": 14
+      },
+      {
+        "word": "少ない",
+        "reading": "すくない",
+        "meaning": "ít",
+        "page": 14
+      },
+      {
+        "word": "少し",
+        "reading": "すこし",
+        "meaning": "một ít, ít",
+        "page": 14
+      },
+      {
+        "word": "長い",
+        "reading": "ながい",
+        "meaning": "dài, lâu",
+        "page": 14
+      },
+      {
+        "word": "社長",
+        "reading": "しゃちょう",
+        "meaning": "giám đốc",
+        "page": 14
+      },
+      {
+        "word": "校長",
+        "reading": "こうちょう",
+        "meaning": "hiệu trưởng",
+        "page": 14
+      },
+      {
+        "word": "学長",
+        "reading": "がくちょう",
+        "meaning": "Hiệu trưởng đại học",
+        "page": 14
+      },
+      {
+        "word": "短い",
+        "reading": "みじかい",
+        "meaning": "ngắn",
+        "page": 14
+      },
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaning": "xấu",
+        "page": 14
+      },
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning": "nặng",
+        "page": 14
+      },
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "nhẹ",
+        "page": 14
+      },
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "meaning": "sớm",
+        "page": 14
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 14,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-19-15",
+      "b1-24-08",
+      "b1-06-07",
+      "b1-06-08",
+      "b1-13-04",
+      "b1-17-08",
+      "b1-08-15",
+      "b1-18-08",
+      "b1-30-04",
+      "b1-17-15",
+      "b1-17-16"
+    ],
+    "pages": [
+      18
+    ],
+    "words": [
+      {
+        "word": "便利",
+        "reading": "べんり",
+        "meaning": "thuận tiện; tiện lợi",
+        "page": 17
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "meaning": "Khỏe mạnh",
+        "page": 17
+      },
+      {
+        "word": "電気",
+        "reading": "でんき",
+        "meaning": "điện, đèn",
+        "page": 17
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "meaning": "bệnh",
+        "page": 17
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "meaning": "thời tiết",
+        "page": 17
+      },
+      {
+        "word": "親",
+        "reading": "おや",
+        "meaning": "ba mẹ, song thân",
+        "page": 17
+      },
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "meaning": "ba mẹ",
+        "page": 17
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "meaning": "THÂN THIẾT sự tốt bụng; sự tử tế; tốt bụng; tử tế",
+        "page": 17
+      },
+      {
+        "word": "母親",
+        "reading": "ははおや",
+        "meaning": "mẹ",
+        "page": 17
+      },
+      {
+        "word": "父親",
+        "reading": "ちちおや",
+        "meaning": "ba",
+        "page": 17
+      },
+      {
+        "word": "有名",
+        "reading": "ゆうめい",
+        "meaning": "Nổi tiếng",
+        "page": 17
+      },
+      {
+        "word": "有ります",
+        "reading": "あります",
+        "meaning": "Có (vật)",
+        "page": 17
+      },
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "meaning": "tên",
+        "page": 17
+      },
+      {
+        "word": "地名",
+        "reading": "ちめい",
+        "meaning": "Địa danh",
+        "page": 17
+      },
+      {
+        "word": "地下鉄",
+        "reading": "ちかてつ",
+        "meaning": "tàu điện ngầm",
+        "page": 17
+      },
+      {
+        "word": "土地",
+        "reading": "とち",
+        "meaning": "đất đai",
+        "page": 17
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "công việc",
+        "page": 17
+      },
+      {
+        "word": "食事",
+        "reading": "しょくじ",
+        "meaning": "bữa ăn",
+        "page": 17
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning": "vụ cháy",
+        "page": 17
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 15,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-03-13",
+      "b1-03-14",
+      "b1-03-15",
+      "b1-03-16",
+      "b1-19-12",
+      "b1-09-10",
+      "b1-11-01",
+      "b1-11-02",
+      "b1-01-15",
+      "b1-01-16",
+      "b1-09-13",
+      "b1-02-08"
+    ],
+    "pages": [
+      21
+    ],
+    "words": [
+      {
+        "word": "東",
+        "reading": "ひがし",
+        "meaning": "hướng đông, phía đông",
+        "page": 20
+      },
+      {
+        "word": "西",
+        "reading": "にし",
+        "meaning": "hướng tây, phía tây",
+        "page": 20
+      },
+      {
+        "word": "南",
+        "reading": "みなみ",
+        "meaning": "hướng nam, phía nam",
+        "page": 20
+      },
+      {
+        "word": "北",
+        "reading": "きた",
+        "meaning": "hướng bắc, phía bắc",
+        "page": 20
+      },
+      {
+        "word": "東南アジア",
+        "reading": "とうなんアジア",
+        "meaning": "Đông Nam Á",
+        "page": 20
+      },
+      {
+        "word": "東京",
+        "reading": "とうきょう",
+        "meaning": "Tokyo",
+        "page": 20
+      },
+      {
+        "word": "北部",
+        "reading": "ほくぶ",
+        "meaning": "Miền Bắc",
+        "page": 20
+      },
+      {
+        "word": "夜",
+        "reading": "よる",
+        "meaning": "tối, buổi tối, đêm",
+        "page": 20
+      },
+      {
+        "word": "夜中",
+        "reading": "よなか",
+        "meaning": "nửa đêm",
+        "page": 20
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaning": "món ăn",
+        "page": 20
+      },
+      {
+        "word": "口",
+        "reading": "くち",
+        "meaning": "miệng",
+        "page": 20
+      },
+      {
+        "word": "有料",
+        "reading": "ゆうりょう",
+        "meaning": "có phí, có tính phí",
+        "page": 20
+      },
+      {
+        "word": "送料",
+        "reading": "そうりょう",
+        "meaning": "cước gửi",
+        "page": 20
+      },
+      {
+        "word": "人口",
+        "reading": "じんこう",
+        "meaning": "dân số",
+        "page": 20
+      },
+      {
+        "word": "早口",
+        "reading": "はやくち",
+        "meaning": "nhanh miệng",
+        "page": 20
+      },
+      {
+        "word": "入り口",
+        "reading": "いりぐち",
+        "meaning": "lối vào",
+        "page": 20
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning": "lối ra",
+        "page": 20
+      },
+      {
+        "word": "目",
+        "reading": "め",
+        "meaning": "mắt",
+        "page": 20
+      },
+      {
+        "word": "足",
+        "reading": "あし",
+        "meaning": "chân",
+        "page": 20
+      },
+      {
+        "word": "手足",
+        "reading": "てあし",
+        "meaning": "Tay chân",
+        "page": 20
+      },
+      {
+        "word": "足ります",
+        "reading": "たります",
+        "meaning": "Đủ",
+        "page": 20
+      },
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "meaning": "thứ bảy",
+        "page": 20
+      },
+      {
+        "word": "何曜日",
+        "reading": "なんようび",
+        "meaning": "Thứ mấy",
+        "page": 20
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 16,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-31-15",
+      "b1-16-13",
+      "b1-24-11",
+      "b1-17-03",
+      "b1-05-11",
+      "b1-16-14",
+      "b1-16-02",
+      "b1-19-10",
+      "b1-14-05",
+      "b1-14-06",
+      "b1-09-08"
+    ],
+    "pages": [
+      24
+    ],
+    "words": [
+      {
+        "word": "雨が降ります",
+        "reading": "あめがふります",
+        "meaning": "Trời mưa",
+        "page": 23
+      },
+      {
+        "word": "電車を降ります",
+        "reading": "でんしゃをおります",
+        "meaning": "Xuống tàu điện",
+        "page": 23
+      },
+      {
+        "word": "思います",
+        "reading": "おもいます",
+        "meaning": "Nghĩ",
+        "page": 23
+      },
+      {
+        "word": "思い出します",
+        "reading": "おもいだします",
+        "meaning": "Nhớ lại",
+        "page": 23
+      },
+      {
+        "word": "寝ます",
+        "reading": "ねます",
+        "meaning": "Ngủ",
+        "page": 23
+      },
+      {
+        "word": "終わります",
+        "reading": "おわります",
+        "meaning": "Kết thúc",
+        "page": 23
+      },
+      {
+        "word": "言います",
+        "reading": "いいます",
+        "meaning": "Nói",
+        "page": 23
+      },
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaning": "Biết",
+        "page": 23
+      },
+      {
+        "word": "知り合い",
+        "reading": "しりあい",
+        "meaning": "quen biết",
+        "page": 23
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "Chuyển động",
+        "page": 23
+      },
+      {
+        "word": "動物",
+        "reading": "どうぶつ",
+        "meaning": "động vật",
+        "page": 23
+      },
+      {
+        "word": "自動ドア",
+        "reading": "じどうドア",
+        "meaning": "cửa tự động",
+        "page": 23
+      },
+      {
+        "word": "自動車",
+        "reading": "じどうしゃ",
+        "meaning": "xe hơi, ô tô",
+        "page": 23
+      },
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "meaning": "cùng, như nhau, giống nhau",
+        "page": 23
+      },
+      {
+        "word": "あの方",
+        "reading": "あのかた",
+        "meaning": "ngài kia, vị kia (cách nói lịch sự)",
+        "page": 23
+      },
+      {
+        "word": "書き方",
+        "reading": "かきかた",
+        "meaning": "Cách viết",
+        "page": 23
+      },
+      {
+        "word": "使い方",
+        "reading": "つかいかた",
+        "meaning": "Cách dùng",
+        "page": 23
+      },
+      {
+        "word": "作り方",
+        "reading": "つくりかた",
+        "meaning": "Cách làm",
+        "page": 23
+      },
+      {
+        "word": "教え方",
+        "reading": "おしえかた",
+        "meaning": "Cách dạy",
+        "page": 23
+      },
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "meaning": "chữ Hán",
+        "page": 23
+      },
+      {
+        "word": "上の方",
+        "reading": "うえのほう",
+        "meaning": "Phía trên",
+        "page": 23
+      },
+      {
+        "word": "地方",
+        "reading": "ちほう",
+        "meaning": "địa phương; vùng",
+        "page": 23
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 17,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-18-01",
+      "b1-18-03",
+      "b1-07-14",
+      "b1-07-04",
+      "b1-13-13",
+      "b1-18-11",
+      "b1-12-15",
+      "b1-12-16",
+      "b1-12-01",
+      "b1-12-02",
+      "b1-08-14"
+    ],
+    "pages": [
+      27
+    ],
+    "words": [
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "meaning": "bản đồ",
+        "page": 26
+      },
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaning": "thư viện",
+        "page": 26
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "meaning": "rạp chiếu phim",
+        "page": 26
+      },
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "meaning": "nhà trọ",
+        "page": 26
+      },
+      {
+        "word": "大使館",
+        "reading": "たいしかん",
+        "meaning": "đại sứ quán",
+        "page": 26
+      },
+      {
+        "word": "銀行員",
+        "reading": "ぎんこういん",
+        "meaning": "nhân viên ngân hàng",
+        "page": 26
+      },
+      {
+        "word": "銀",
+        "reading": "ぎん",
+        "meaning": "bạc",
+        "page": 26
+      },
+      {
+        "word": "町",
+        "reading": "まち",
+        "meaning": "thị trấn, con phố",
+        "page": 26
+      },
+      {
+        "word": "住みます",
+        "reading": "すみます",
+        "meaning": "Sinh sống",
+        "page": 26
+      },
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "địa chỉ",
+        "page": 26
+      },
+      {
+        "word": "一度",
+        "reading": "いちど",
+        "meaning": "một lần, một khi",
+        "page": 26
+      },
+      {
+        "word": "何度も",
+        "reading": "なんども",
+        "meaning": "Nhiều lần",
+        "page": 26
+      },
+      {
+        "word": "服",
+        "reading": "ふく",
+        "meaning": "trang phục, quần áo",
+        "page": 26
+      },
+      {
+        "word": "着ます",
+        "reading": "きます",
+        "meaning": "Mặc",
+        "page": 26
+      },
+      {
+        "word": "着物",
+        "reading": "きもの",
+        "meaning": "đồ kimono",
+        "page": 26
+      },
+      {
+        "word": "上着",
+        "reading": "うわぎ",
+        "meaning": "áo khoác",
+        "page": 26
+      },
+      {
+        "word": "下着",
+        "reading": "したぎ",
+        "meaning": "đồ lót",
+        "page": 26
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaning": "âm thanh",
+        "page": 26
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaning": "âm nhạc",
+        "page": 26
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaning": "vui vẻ",
+        "page": 26
+      },
+      {
+        "word": "楽な",
+        "reading": "らくな",
+        "meaning": "nhàn nhã, thoải mái",
+        "page": 26
+      },
+      {
+        "word": "持ちます",
+        "reading": "もちます",
+        "meaning": "Cầm, mang",
+        "page": 26
+      },
+      {
+        "word": "お金持ち",
+        "reading": "おかねもち",
+        "meaning": "người giàu có",
+        "page": 26
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 18,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-09-01",
+      "b1-09-02",
+      "b1-09-03",
+      "b1-09-04",
+      "b1-09-16",
+      "b1-20-05",
+      "b1-20-11",
+      "b1-07-15",
+      "b1-07-16",
+      "b1-09-14",
+      "b1-16-01",
+      "b1-12-06"
+    ],
+    "pages": [
+      30
+    ],
+    "words": [
+      {
+        "word": "春",
+        "reading": "はる",
+        "meaning": "mùa xuân",
+        "page": 29
+      },
+      {
+        "word": "春休み",
+        "reading": "はるやすみ",
+        "meaning": "kỳ nghỉ xuân",
+        "page": 29
+      },
+      {
+        "word": "夏",
+        "reading": "なつ",
+        "meaning": "mùa hè",
+        "page": 29
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "meaning": "kỳ nghỉ hè",
+        "page": 29
+      },
+      {
+        "word": "秋",
+        "reading": "あき",
+        "meaning": "mùa thu",
+        "page": 29
+      },
+      {
+        "word": "冬",
+        "reading": "ふゆ",
+        "meaning": "mùa đông",
+        "page": 29
+      },
+      {
+        "word": "冬休み",
+        "reading": "ふゆやすみ",
+        "meaning": "kỳ nghỉ đông",
+        "page": 29
+      },
+      {
+        "word": "道",
+        "reading": "みち",
+        "meaning": "đường đi, con đường",
+        "page": 29
+      },
+      {
+        "word": "茶道",
+        "reading": "さどう",
+        "meaning": "trà đạo",
+        "page": 29
+      },
+      {
+        "word": "水道",
+        "reading": "すいどう",
+        "meaning": "nước máy",
+        "page": 29
+      },
+      {
+        "word": "食堂",
+        "reading": "しょくどう",
+        "meaning": "nhà ăn",
+        "page": 29
+      },
+      {
+        "word": "学生食堂",
+        "reading": "がくせいしょくどう",
+        "meaning": "Nhà ăn sinh viên",
+        "page": 29
+      },
+      {
+        "word": "建てます",
+        "reading": "たてます",
+        "meaning": "Xây dựng",
+        "page": 29
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "meaning": "toà nhà",
+        "page": 29
+      },
+      {
+        "word": "高い建物",
+        "reading": "たかいたてもの",
+        "meaning": "Tòa nhà cao",
+        "page": 29
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "meaning": "bệnh",
+        "page": 29
+      },
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "meaning": "bệnh viện",
+        "page": 29
+      },
+      {
+        "word": "入院",
+        "reading": "にゅういん",
+        "meaning": "Nhập viện",
+        "page": 29
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "thân thể, cơ thể",
+        "page": 29
+      },
+      {
+        "word": "運転手",
+        "reading": "うんてんしゅ",
+        "meaning": "tài xế",
+        "page": 29
+      },
+      {
+        "word": "運動",
+        "reading": "うんどう",
+        "meaning": "sự vận động; việc chơi thể thao; phong trào",
+        "page": 29
+      },
+      {
+        "word": "運動会",
+        "reading": "うんどうかい",
+        "meaning": "Hội thao",
+        "page": 29
+      },
+      {
+        "word": "車に乗る",
+        "reading": "くるまにのる",
+        "meaning": "Lên xe",
+        "page": 29
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 19,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-13-01",
+      "b1-31-10",
+      "b1-13-03",
+      "b1-13-05",
+      "b1-13-07",
+      "b1-27-11",
+      "b1-13-06",
+      "b1-13-08",
+      "b1-10-06",
+      "b1-19-11"
+    ],
+    "pages": [
+      33
+    ],
+    "words": [
+      {
+        "word": "家",
+        "reading": "いえ",
+        "meaning": "nhà",
+        "page": 32
+      },
+      {
+        "word": "家内",
+        "reading": "かない",
+        "meaning": "vợ (tôi)",
+        "page": 32
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "gia đình",
+        "page": 32
+      },
+      {
+        "word": "家事",
+        "reading": "かじ",
+        "meaning": "việc nhà",
+        "page": 32
+      },
+      {
+        "word": "社内",
+        "reading": "しゃない",
+        "meaning": "Trong công ty",
+        "page": 32
+      },
+      {
+        "word": "校内",
+        "reading": "こうない",
+        "meaning": "Trong trường",
+        "page": 32
+      },
+      {
+        "word": "国内",
+        "reading": "こくない",
+        "meaning": "quốc nội, trong nước",
+        "page": 32
+      },
+      {
+        "word": "水族館",
+        "reading": "すいぞくかん",
+        "meaning": "bể nuôi cá",
+        "page": 32
+      },
+      {
+        "word": "兄",
+        "reading": "あに",
+        "meaning": "anh trai (tôi)",
+        "page": 32
+      },
+      {
+        "word": "お兄さん",
+        "reading": "おにいさん",
+        "meaning": "anh trai (của người khác)",
+        "page": 32
+      },
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaning": "anh em",
+        "page": 32
+      },
+      {
+        "word": "弟",
+        "reading": "おとうと",
+        "meaning": "em trai (tôi)",
+        "page": 32
+      },
+      {
+        "word": "弟さん",
+        "reading": "おとうとさん",
+        "meaning": "Em trai của người khác",
+        "page": 32
+      },
+      {
+        "word": "奥さん",
+        "reading": "おくさん",
+        "meaning": "vợ; bà nhà; chị nhà",
+        "page": 32
+      },
+      {
+        "word": "奥",
+        "reading": "おく",
+        "meaning": "bên trong",
+        "page": 32
+      },
+      {
+        "word": "姉",
+        "reading": "あね",
+        "meaning": "chị (tôi)",
+        "page": 32
+      },
+      {
+        "word": "お姉さん",
+        "reading": "おねえさん",
+        "meaning": "chị (của người khác)",
+        "page": 32
+      },
+      {
+        "word": "妹",
+        "reading": "いもうと",
+        "meaning": "em gái (tôi)",
+        "page": 32
+      },
+      {
+        "word": "妹さん",
+        "reading": "いもうとさん",
+        "meaning": "Em gái của người khác",
+        "page": 32
+      },
+      {
+        "word": "姉妹",
+        "reading": "しまい",
+        "meaning": "chị em",
+        "page": 32
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "meaning": "biển",
+        "page": 32
+      },
+      {
+        "word": "海外",
+        "reading": "かいがい",
+        "meaning": "hải ngoại",
+        "page": 32
+      },
+      {
+        "word": "北海道",
+        "reading": "ほっかいどう",
+        "meaning": "Hokkaido",
+        "page": 32
+      },
+      {
+        "word": "時計",
+        "reading": "とけい",
+        "meaning": "đồng hồ",
+        "page": 32
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaning": "âm thanh",
+        "page": 32
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "meaning": "việc mua sắm",
+        "page": 32
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 20,
+    "source": "Phiếu luyện Kanji",
+    "ids": [
+      "b1-24-02",
+      "b1-20-04",
+      "b1-14-02",
+      "b1-26-11",
+      "b1-16-09",
+      "b1-16-10",
+      "b1-12-03",
+      "b1-18-16",
+      "b1-11-16",
+      "b1-10-09",
+      "b1-16-15"
+    ],
+    "pages": [
+      36
+    ],
+    "words": [
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "meaning": "căn phòng",
+        "page": 35
+      },
+      {
+        "word": "学部",
+        "reading": "がくぶ",
+        "meaning": "ngành học",
+        "page": 35
+      },
+      {
+        "word": "部長",
+        "reading": "ぶちょう",
+        "meaning": "trưởng phòng",
+        "page": 35
+      },
+      {
+        "word": "屋上",
+        "reading": "おくじょう",
+        "meaning": "sân thượng",
+        "page": 35
+      },
+      {
+        "word": "本屋",
+        "reading": "ほんや",
+        "meaning": "nhà sách",
+        "page": 35
+      },
+      {
+        "word": "酒屋",
+        "reading": "さかや",
+        "meaning": "quán rượu",
+        "page": 35
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaning": "phòng học",
+        "page": 35
+      },
+      {
+        "word": "パン屋",
+        "reading": "パンや",
+        "meaning": "Tiệm bánh mì",
+        "page": 35
+      },
+      {
+        "word": "図書室",
+        "reading": "としょしつ",
+        "meaning": "Phòng đọc sách",
+        "page": 35
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "cửa sổ",
+        "page": 35
+      },
+      {
+        "word": "窓を開けます",
+        "reading": "まどをあけます",
+        "meaning": "Mở cửa sổ",
+        "page": 35
+      },
+      {
+        "word": "窓が開きます",
+        "reading": "まどがあきます",
+        "meaning": "Cửa sổ mở",
+        "page": 35
+      },
+      {
+        "word": "窓を閉めます",
+        "reading": "まどをしめます",
+        "meaning": "Đóng cửa sổ",
+        "page": 35
+      },
+      {
+        "word": "窓が閉じます",
+        "reading": "まどがしまります",
+        "meaning": "Cửa sổ đóng",
+        "page": 35
+      },
+      {
+        "word": "歌",
+        "reading": "うた",
+        "meaning": "bài hát",
+        "page": 35
+      },
+      {
+        "word": "歌います",
+        "reading": "うたいます",
+        "meaning": "Hát",
+        "page": 35
+      },
+      {
+        "word": "歌手",
+        "reading": "かしゅう",
+        "meaning": "ca sĩ",
+        "page": 35
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "meaning": "ý kiến",
+        "page": 35
+      },
+      {
+        "word": "味",
+        "reading": "あじ",
+        "meaning": "vị, mùi vị",
+        "page": 35
+      },
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaning": "nghĩa",
+        "page": 35
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "meaning": "thời tiết",
+        "page": 35
+      },
+      {
+        "word": "考えます",
+        "reading": "かんがえます",
+        "meaning": "Suy nghĩ",
+        "page": 35
+      },
+      {
+        "word": "自分で",
+        "reading": "じぶんで",
+        "meaning": "Tự mình",
+        "page": 35
+      }
+    ],
+    "quiz": []
+  },
+  {
+    "number": 24,
+    "source": "Worksheet",
+    "ids": [
+      "b1-14-08",
+      "b1-14-09",
+      "b1-14-15",
+      "b1-14-11",
+      "b1-19-08",
+      "b1-05-09",
+      "b1-18-13",
+      "b1-17-02",
+      "b1-19-13",
+      "b1-17-05",
+      "b1-17-06",
+      "b1-12-09"
+    ],
+    "pages": [
+      5
+    ],
+    "words": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaning": "kỳ thi",
+        "page": 6
+      },
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "meaning": "vấn đề, bài tập",
+        "page": 6
+      },
+      {
+        "word": "答え",
+        "reading": "こたえ",
+        "meaning": "câu trả lời",
+        "page": 6
+      },
+      {
+        "word": "耳",
+        "reading": "みみ",
+        "meaning": "tai",
+        "page": 6
+      },
+      {
+        "word": "用事",
+        "reading": "ようじ",
+        "meaning": "việc bận",
+        "page": 6
+      },
+      {
+        "word": "始めます",
+        "reading": "はじめます",
+        "meaning": "Bắt đầu",
+        "page": 6
+      },
+      {
+        "word": "集めます",
+        "reading": "あつめます",
+        "meaning": "Thu thập",
+        "page": 6
+      },
+      {
+        "word": "研究します",
+        "reading": "けんきゅうします",
+        "meaning": "Nghiên cứu",
+        "page": 6
+      },
+      {
+        "word": "２台",
+        "reading": "にだい",
+        "meaning": "Hai chiếc (xe, máy)",
+        "page": 6
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "ごだい",
+        "answer": "五台"
+      },
+      {
+        "prompt": "けんきゅうしています",
+        "answer": "研究しています"
+      },
+      {
+        "prompt": "もんだい",
+        "answer": "問題"
+      },
+      {
+        "prompt": "あつめています",
+        "answer": "集めています"
+      },
+      {
+        "prompt": "みみ",
+        "answer": "耳"
+      },
+      {
+        "prompt": "はじめましょう",
+        "answer": "始めましょう"
+      },
+      {
+        "prompt": "こたえます",
+        "answer": "答えます"
+      },
+      {
+        "prompt": "ようじ",
+        "answer": "用事"
+      },
+      {
+        "prompt": "しけんのもんだい",
+        "answer": "試験の問題"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "source": "Worksheet",
+    "ids": [
+      "b1-11-04",
+      "b1-20-01",
+      "b1-19-09",
+      "b1-18-09",
+      "b1-18-10",
+      "b1-16-08",
+      "b1-19-04",
+      "b1-20-07",
+      "b1-15-08",
+      "b1-15-09",
+      "b1-19-14"
+    ],
+    "pages": [
+      10
+    ],
+    "words": [
+      {
+        "word": "ご飯",
+        "reading": "ごはん",
+        "meaning": "cơm, bữa ăn",
+        "page": 11
+      },
+      {
+        "word": "売り場",
+        "reading": "うりば",
+        "meaning": "quầy hàng",
+        "page": 11
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaning": "Tết, năm mới",
+        "page": 11
+      },
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaning": "thế giới",
+        "page": 11
+      },
+      {
+        "word": "急行",
+        "reading": "きゅうこう",
+        "meaning": "tàu tốc hành",
+        "page": 11
+      },
+      {
+        "word": "特急",
+        "reading": "とっきゅう",
+        "meaning": "tàu siêu tốc",
+        "page": 11
+      },
+      {
+        "word": "秋田県",
+        "reading": "あきたけん",
+        "meaning": "Tỉnh Akita",
+        "page": 11
+      },
+      {
+        "word": "低い",
+        "reading": "ひくい",
+        "meaning": "thấp",
+        "page": 11
+      },
+      {
+        "word": "弱い",
+        "reading": "よわい",
+        "meaning": "yếu, kém cỏi",
+        "page": 11
+      },
+      {
+        "word": "不便なところ",
+        "reading": "ふべんなところ",
+        "meaning": "Nơi bất tiện",
+        "page": 11
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaning": "Vội, khẩn trương",
+        "page": 11
+      },
+      {
+        "word": "日本料理の中で、特にすしが好きです。",
+        "reading": "にほんりょうりのなかでとくにすしがすきです",
+        "meaning": "Trong các món Nhật, tôi đặc biệt thích sushi.",
+        "page": 11
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "ここはふべんです",
+        "answer": "ここは不便です"
+      },
+      {
+        "prompt": "とけいうりば",
+        "answer": "時計売り場"
+      },
+      {
+        "prompt": "きゅうこうにのります",
+        "answer": "急行に乗ります"
+      },
+      {
+        "prompt": "ひくいやま",
+        "answer": "低い山"
+      },
+      {
+        "prompt": "とくにありません",
+        "answer": "特にありません"
+      },
+      {
+        "prompt": "おさけはよわいです",
+        "answer": "お酒は弱いです"
+      },
+      {
+        "prompt": "いそぎます",
+        "answer": "急ぎます"
+      },
+      {
+        "prompt": "せかい",
+        "answer": "世界"
+      },
+      {
+        "prompt": "やまぐちけん",
+        "answer": "山口県"
+      },
+      {
+        "prompt": "おしょうがつ",
+        "answer": "お正月"
+      },
+      {
+        "prompt": "とっきゅうでいきます",
+        "answer": "特急で行きます"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "source": "Worksheet",
+    "ids": [
+      "b1-25-15",
+      "b1-30-07",
+      "ws-帽",
+      "b1-32-12",
+      "b1-07-03",
+      "b1-23-14",
+      "b1-20-03",
+      "b1-32-03",
+      "b1-32-04",
+      "b1-30-06",
+      "b1-15-01",
+      "b1-28-05"
+    ],
+    "pages": [
+      15
+    ],
+    "words": [
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "meaning": "hội nghị",
+        "page": 16
+      },
+      {
+        "word": "国会議事堂",
+        "reading": "こっかいぎじどう",
+        "meaning": "tòa nhà quốc hội",
+        "page": 16
+      },
+      {
+        "word": "駐車場",
+        "reading": "ちゅうしゃじょう",
+        "meaning": "bãi đậu xe",
+        "page": 16
+      },
+      {
+        "word": "帽子",
+        "reading": "ぼうし",
+        "meaning": "mũ",
+        "page": 16
+      },
+      {
+        "word": "横",
+        "reading": "よこ",
+        "meaning": "bên cạnh; chiều ngang",
+        "page": 16
+      },
+      {
+        "word": "市役所",
+        "reading": "しやくしょ",
+        "meaning": "toà thị chính",
+        "page": 16
+      },
+      {
+        "word": "場所",
+        "reading": "ばしょ",
+        "meaning": "nơi chốn, địa điểm",
+        "page": 16
+      },
+      {
+        "word": "拾う",
+        "reading": "ひろう",
+        "meaning": "lượm; nhặt",
+        "page": 16
+      },
+      {
+        "word": "捨てる",
+        "reading": "すてる",
+        "meaning": "vứt, vứt đi",
+        "page": 16
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "meaning": "đến muộn; chậm trễ; muộn; quá thời hạn",
+        "page": 16
+      },
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "meaning": "xa",
+        "page": 16
+      },
+      {
+        "word": "～歳",
+        "reading": "さい",
+        "meaning": "Tuổi (hậu tố)",
+        "page": 16
+      },
+      {
+        "word": "運動会",
+        "reading": "うんどうかい",
+        "meaning": "Hội thao",
+        "page": 16
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "meaning": "lần sau",
+        "page": 16
+      },
+      {
+        "word": "気分がいい",
+        "reading": "きぶんがいい",
+        "meaning": "Cảm thấy dễ chịu",
+        "page": 16
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "ぼうし",
+        "answer": "帽子"
+      },
+      {
+        "prompt": "しやくしょ",
+        "answer": "市役所"
+      },
+      {
+        "prompt": "ごみをひろいます",
+        "answer": "ごみを拾います"
+      },
+      {
+        "prompt": "ごみをすてます",
+        "answer": "ごみを捨てます"
+      },
+      {
+        "prompt": "よこ",
+        "answer": "横"
+      },
+      {
+        "prompt": "かいぎをします",
+        "answer": "会議をします"
+      },
+      {
+        "prompt": "がっこうにおくれます",
+        "answer": "学校に遅れます"
+      },
+      {
+        "prompt": "とおいくに",
+        "answer": "遠い国"
+      },
+      {
+        "prompt": "こっかいぎじどう",
+        "answer": "国会議事堂"
+      },
+      {
+        "prompt": "なんさいですか",
+        "answer": "何歳ですか"
+      },
+      {
+        "prompt": "ばしょ",
+        "answer": "場所"
+      },
+      {
+        "prompt": "ちゅうしゃじょう",
+        "answer": "駐車場"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "source": "Worksheet",
+    "ids": [
+      "b1-19-03",
+      "ws-具",
+      "b1-11-07",
+      "b1-29-15",
+      "ws-波",
+      "b1-24-14",
+      "b1-30-10",
+      "b1-08-02",
+      "ws-登",
+      "b2-03-044",
+      "ws-願",
+      "b1-28-10"
+    ],
+    "pages": [
+      20
+    ],
+    "words": [
+      {
+        "word": "声",
+        "reading": "こえ",
+        "meaning": "tiếng; giọng nói",
+        "page": 21
+      },
+      {
+        "word": "道具",
+        "reading": "どうぐ",
+        "meaning": "đạo cụ, dụng cụ, phương tiện",
+        "page": 21
+      },
+      {
+        "word": "鳥",
+        "reading": "とり",
+        "meaning": "chim",
+        "page": 21
+      },
+      {
+        "word": "夢",
+        "reading": "ゆめ",
+        "meaning": "giấc mơ; ước mơ",
+        "page": 21
+      },
+      {
+        "word": "波",
+        "reading": "なみ",
+        "meaning": "Sóng",
+        "page": 21
+      },
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "cuối tuần",
+        "page": 21
+      },
+      {
+        "word": "座る",
+        "reading": "すわる",
+        "meaning": "ngồi",
+        "page": 21
+      },
+      {
+        "word": "走る",
+        "reading": "はしる",
+        "meaning": "chạy",
+        "page": 21
+      },
+      {
+        "word": "登る",
+        "reading": "のぼる",
+        "meaning": "leo lên",
+        "page": 21
+      },
+      {
+        "word": "修理する",
+        "reading": "しゅうりする",
+        "meaning": "Sửa chữa",
+        "page": 21
+      },
+      {
+        "word": "お願いします",
+        "reading": "おねがいします",
+        "meaning": "Xin vui lòng",
+        "page": 21
+      },
+      {
+        "word": "～階",
+        "reading": "かい",
+        "meaning": "Tầng (hậu tố)",
+        "page": 21
+      },
+      {
+        "word": "大声",
+        "reading": "おおごえ",
+        "meaning": "Giọng lớn",
+        "page": 21
+      },
+      {
+        "word": "月末",
+        "reading": "げつまつ",
+        "meaning": "cuối tháng",
+        "page": 21
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "こえ",
+        "answer": "声"
+      },
+      {
+        "prompt": "おねがいします",
+        "answer": "お願いします"
+      },
+      {
+        "prompt": "なみのおと",
+        "answer": "波の音"
+      },
+      {
+        "prompt": "すわります",
+        "answer": "座ります"
+      },
+      {
+        "prompt": "やまにのぼります",
+        "answer": "山に登ります"
+      },
+      {
+        "prompt": "しゅうまつ",
+        "answer": "週末"
+      },
+      {
+        "prompt": "あおいとり",
+        "answer": "青い鳥"
+      },
+      {
+        "prompt": "はしります",
+        "answer": "走ります"
+      },
+      {
+        "prompt": "しゅうりします",
+        "answer": "修理します"
+      },
+      {
+        "prompt": "どうぐ",
+        "answer": "道具"
+      },
+      {
+        "prompt": "３かいです",
+        "answer": "三階です"
+      },
+      {
+        "prompt": "ゆめ",
+        "answer": "夢"
+      },
+      {
+        "prompt": "とざん",
+        "answer": "登山"
+      },
+      {
+        "prompt": "ねんまつ",
+        "answer": "年末"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "source": "Worksheet",
+    "ids": [
+      "b1-26-16",
+      "b1-20-13",
+      "b1-04-02",
+      "b1-21-02",
+      "b1-09-11",
+      "b1-25-07",
+      "b1-26-14",
+      "b1-10-14",
+      "b1-22-12",
+      "b1-14-16",
+      "b1-29-10",
+      "b1-20-15"
+    ],
+    "pages": [
+      26
+    ],
+    "words": [
+      {
+        "word": "形",
+        "reading": "かたち",
+        "meaning": "hình dáng; kiểu",
+        "page": 27
+      },
+      {
+        "word": "品物",
+        "reading": "しなもの",
+        "meaning": "hàng hoá",
+        "page": 27
+      },
+      {
+        "word": "力",
+        "reading": "ちから",
+        "meaning": "lực; sức lực; khả năng",
+        "page": 27
+      },
+      {
+        "word": "熱",
+        "reading": "ねつ",
+        "meaning": "nhiệt, sốt",
+        "page": 27
+      },
+      {
+        "word": "熱心な",
+        "reading": "ねっしんな",
+        "meaning": "nhiệt tình, nhiệt tâm",
+        "page": 27
+      },
+      {
+        "word": "経験",
+        "reading": "けいけん",
+        "meaning": "kinh nghiệm",
+        "page": 27
+      },
+      {
+        "word": "景色",
+        "reading": "けしき",
+        "meaning": "cảnh sắc, phong cảnh",
+        "page": 27
+      },
+      {
+        "word": "色",
+        "reading": "いろ",
+        "meaning": "màu sắc",
+        "page": 27
+      },
+      {
+        "word": "眠い",
+        "reading": "ねむい",
+        "meaning": "buồn ngủ",
+        "page": 27
+      },
+      {
+        "word": "説明する",
+        "reading": "せつめいする",
+        "meaning": "Giải thích",
+        "page": 27
+      },
+      {
+        "word": "選ぶ",
+        "reading": "えらぶ",
+        "meaning": "lựa chọn",
+        "page": 27
+      },
+      {
+        "word": "通う",
+        "reading": "かよう",
+        "meaning": "đi học",
+        "page": 27
+      },
+      {
+        "word": "色々な",
+        "reading": "いろいろな",
+        "meaning": "đủ loại, đa dạng",
+        "page": 27
+      },
+      {
+        "word": "人形",
+        "reading": "にんぎょう",
+        "meaning": "búp bê",
+        "page": 27
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "ねつがあります",
+        "answer": "熱があります"
+      },
+      {
+        "prompt": "けしきがいいです",
+        "answer": "景色がいいです"
+      },
+      {
+        "prompt": "ねむくなります",
+        "answer": "眠くなります"
+      },
+      {
+        "prompt": "かたち",
+        "answer": "形"
+      },
+      {
+        "prompt": "けいけん",
+        "answer": "経験"
+      },
+      {
+        "prompt": "くるまをえらびます",
+        "answer": "車を選びます"
+      },
+      {
+        "prompt": "しなもの",
+        "answer": "品物"
+      },
+      {
+        "prompt": "せつめいします",
+        "answer": "説明します"
+      },
+      {
+        "prompt": "だいがくにかよいます",
+        "answer": "大学に通います"
+      },
+      {
+        "prompt": "ちゃいろ",
+        "answer": "茶色"
+      },
+      {
+        "prompt": "ちからがつよいです",
+        "answer": "力が強いです"
+      },
+      {
+        "prompt": "ねっしん",
+        "answer": "熱心"
+      },
+      {
+        "prompt": "こうねつ",
+        "answer": "高熱"
+      },
+      {
+        "prompt": "でんりょく",
+        "answer": "電力"
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "source": "Worksheet",
+    "ids": [
+      "b1-28-04",
+      "b1-28-12",
+      "ws-袋",
+      "b1-23-02",
+      "ws-落",
+      "b1-21-05",
+      "b1-16-07",
+      "b1-21-11",
+      "b1-23-01",
+      "b1-31-05",
+      "b1-28-01",
+      "b2-01-013",
+      "b1-26-12"
+    ],
+    "pages": [
+      32
+    ],
+    "words": [
+      {
+        "word": "番号",
+        "reading": "ばんごう",
+        "meaning": "số",
+        "page": 33
+      },
+      {
+        "word": "袋",
+        "reading": "ふくろ",
+        "meaning": "cái túi",
+        "page": 33
+      },
+      {
+        "word": "忘れ物",
+        "reading": "わすれもの",
+        "meaning": "đồ bị bỏ quên; vật bị bỏ quên",
+        "page": 33
+      },
+      {
+        "word": "忘れる",
+        "reading": "わすれる",
+        "meaning": "quên; lãng quên",
+        "page": 33
+      },
+      {
+        "word": "落とす",
+        "reading": "おとす",
+        "meaning": "làm rơi",
+        "page": 33
+      },
+      {
+        "word": "汚れる",
+        "reading": "よごれる",
+        "meaning": "dơ, bị dơ",
+        "page": 33
+      },
+      {
+        "word": "洗う",
+        "reading": "あらう",
+        "meaning": "giặt; rửa; tắm gội",
+        "page": 33
+      },
+      {
+        "word": "付く",
+        "reading": "つく",
+        "meaning": "dính",
+        "page": 33
+      },
+      {
+        "word": "覚える",
+        "reading": "おぼえる",
+        "meaning": "học thuộc; nhớ",
+        "page": 33
+      },
+      {
+        "word": "調べる",
+        "reading": "しらべる",
+        "meaning": "điều tra; nghiên cứu; kiểm tra",
+        "page": 33
+      },
+      {
+        "word": "取る",
+        "reading": "とる",
+        "meaning": "nắm; giữ; kéo; thu; lấy",
+        "page": 33
+      },
+      {
+        "word": "～辺",
+        "reading": "へん",
+        "meaning": "Vùng, khu vực",
+        "page": 33
+      },
+      {
+        "word": "～側",
+        "reading": "がわ",
+        "meaning": "Phía, bên",
+        "page": 33
+      },
+      {
+        "word": "洗車",
+        "reading": "せんしゃ",
+        "meaning": "Rửa xe",
+        "page": 33
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "わすれます",
+        "answer": "忘れます"
+      },
+      {
+        "prompt": "よごれます",
+        "answer": "汚れます"
+      },
+      {
+        "prompt": "てをあらいます",
+        "answer": "手を洗います"
+      },
+      {
+        "prompt": "ちずでしらべます",
+        "answer": "地図で調べます"
+      },
+      {
+        "prompt": "どのへんですか",
+        "answer": "どの辺ですか"
+      },
+      {
+        "prompt": "なまえをおぼえます",
+        "answer": "名前を覚えます"
+      },
+      {
+        "prompt": "ポケットがついています",
+        "answer": "ポケットが付いています"
+      },
+      {
+        "prompt": "でんわばんごう",
+        "answer": "電話番号"
+      },
+      {
+        "prompt": "スーパーのふくろ",
+        "answer": "スーパーの袋"
+      },
+      {
+        "prompt": "おとします",
+        "answer": "落とします"
+      },
+      {
+        "prompt": "ひだりがわ",
+        "answer": "左側"
+      },
+      {
+        "prompt": "わすれます",
+        "answer": "忘れます"
+      },
+      {
+        "prompt": "とりにいきます",
+        "answer": "取りに行きます"
+      },
+      {
+        "prompt": "てぶくろ",
+        "answer": "手袋"
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "source": "Worksheet",
+    "ids": [
+      "b1-21-08",
+      "ws-隅",
+      "ws-机",
+      "b1-16-12",
+      "ws-箱",
+      "ws-置",
+      "b1-21-12",
+      "b1-23-10",
+      "b1-11-10",
+      "b1-29-11",
+      "b2-02-028",
+      "b1-26-10",
+      "b2-01-004"
+    ],
+    "pages": [
+      39,
+      40
+    ],
+    "words": [
+      {
+        "word": "お皿",
+        "reading": "おさら",
+        "meaning": "đĩa, dĩa",
+        "page": 41
+      },
+      {
+        "word": "隅",
+        "reading": "すみ",
+        "meaning": "góc phòng",
+        "page": 41
+      },
+      {
+        "word": "机",
+        "reading": "つくえ",
+        "meaning": "bàn học",
+        "page": 41
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "ngăn kéo",
+        "page": 41
+      },
+      {
+        "word": "箱",
+        "reading": "はこ",
+        "meaning": "Cái hộp",
+        "page": 41
+      },
+      {
+        "word": "ごみ箱",
+        "reading": "ごみばこ",
+        "meaning": "thùng rác",
+        "page": 41
+      },
+      {
+        "word": "置く",
+        "reading": "おく",
+        "meaning": "đặt xuống",
+        "page": 41
+      },
+      {
+        "word": "片づける",
+        "reading": "かたづける",
+        "meaning": "Dọn dẹp",
+        "page": 41
+      },
+      {
+        "word": "復習する",
+        "reading": "ふくしゅうする",
+        "meaning": "Ôn bài",
+        "page": 41
+      },
+      {
+        "word": "予習する",
+        "reading": "よしゅうする",
+        "meaning": "Chuẩn bị bài",
+        "page": 41
+      },
+      {
+        "word": "予約する",
+        "reading": "よやくする",
+        "meaning": "Đặt trước",
+        "page": 41
+      },
+      {
+        "word": "並べる",
+        "reading": "ならべる",
+        "meaning": "Xếp thành hàng",
+        "page": 41
+      },
+      {
+        "word": "連絡する",
+        "reading": "れんらくする",
+        "meaning": "liên lạc",
+        "page": 41
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaning": "lời hứa",
+        "page": 41
+      },
+      {
+        "word": "片道",
+        "reading": "かたみち",
+        "meaning": "một chiều; một lượt",
+        "page": 41
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "まんなか",
+        "answer": "真ん中"
+      },
+      {
+        "prompt": "りょうりをならべます",
+        "answer": "料理を並べます"
+      },
+      {
+        "prompt": "かたづけます",
+        "answer": "片づけます"
+      },
+      {
+        "prompt": "よしゅうします",
+        "answer": "予習します"
+      },
+      {
+        "prompt": "ホテルをよやくします",
+        "answer": "ホテルを予約します"
+      },
+      {
+        "prompt": "れんらくします",
+        "answer": "連絡します"
+      },
+      {
+        "prompt": "つくえのうえ",
+        "answer": "机の上"
+      },
+      {
+        "prompt": "ひきだしのすみ",
+        "answer": "引き出しの隅"
+      },
+      {
+        "prompt": "ふくしゅうします",
+        "answer": "復習します"
+      },
+      {
+        "prompt": "はこのなか",
+        "answer": "箱の中"
+      },
+      {
+        "prompt": "おきます",
+        "answer": "置きます"
+      },
+      {
+        "prompt": "おおきいおさら",
+        "answer": "大きいお皿"
+      },
+      {
+        "prompt": "ごみばこ",
+        "answer": "ごみ箱"
+      },
+      {
+        "prompt": "よすみ",
+        "answer": "四隅"
+      },
+      {
+        "prompt": "こざら",
+        "answer": "小皿"
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "source": "Worksheet",
+    "ids": [
+      "b1-26-08",
+      "b1-30-01",
+      "b1-30-02",
+      "b1-27-12",
+      "b1-31-02",
+      "b1-23-04",
+      "b1-19-02",
+      "b1-23-06",
+      "b1-23-03"
+    ],
+    "pages": [
+      46
+    ],
+    "words": [
+      {
+        "word": "動物園",
+        "reading": "どうぶつえん",
+        "meaning": "vườn bách thú",
+        "page": 47
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaning": "công viên",
+        "page": 47
+      },
+      {
+        "word": "飛行機",
+        "reading": "ひこうき",
+        "meaning": "máy bay",
+        "page": 47
+      },
+      {
+        "word": "飛びます",
+        "reading": "とびます",
+        "meaning": "Bay",
+        "page": 47
+      },
+      {
+        "word": "機会",
+        "reading": "きかい",
+        "meaning": "cơ hội",
+        "page": 47
+      },
+      {
+        "word": "神様",
+        "reading": "かみさま",
+        "meaning": "thần; chúa",
+        "page": 47
+      },
+      {
+        "word": "神社",
+        "reading": "じんじゃ",
+        "meaning": "đền, miếu thờ thần Đạo",
+        "page": 47
+      },
+      {
+        "word": "予定",
+        "reading": "よてい",
+        "meaning": "dự định, kế hoạch",
+        "page": 47
+      },
+      {
+        "word": "決定",
+        "reading": "けってい",
+        "meaning": "sự quyết định; quyết định",
+        "page": 47
+      },
+      {
+        "word": "定休日",
+        "reading": "ていきゅうび",
+        "meaning": "ngày nghỉ định kỳ (của cửa hàng)",
+        "page": 47
+      },
+      {
+        "word": "定食",
+        "reading": "ていしょく",
+        "meaning": "Suất ăn theo phần",
+        "page": 47
+      },
+      {
+        "word": "決める",
+        "reading": "きめる",
+        "meaning": "quyết định; quyết",
+        "page": 47
+      },
+      {
+        "word": "決まる",
+        "reading": "きまる",
+        "meaning": "được quyết định",
+        "page": 47
+      },
+      {
+        "word": "決心",
+        "reading": "けっしん",
+        "meaning": "quyết tâm; quyết chí",
+        "page": 47
+      },
+      {
+        "word": "受ける",
+        "reading": "うける",
+        "meaning": "chịu (ảnh hưởng), tiếp thu; tiếp nhận",
+        "page": 47
+      },
+      {
+        "word": "受かる",
+        "reading": "うかる",
+        "meaning": "đỗ; vượt qua",
+        "page": 47
+      },
+      {
+        "word": "受験",
+        "reading": "じゅけん",
+        "meaning": "dự thi",
+        "page": 47
+      },
+      {
+        "word": "受け付け",
+        "reading": "うけつけ",
+        "meaning": "lễ tân, tiếp tân",
+        "page": 47
+      },
+      {
+        "word": "顔",
+        "reading": "かお",
+        "meaning": "mặt, khuôn mặt",
+        "page": 48
+      },
+      {
+        "word": "顔色",
+        "reading": "かおいろ",
+        "meaning": "Sắc mặt",
+        "page": 48
+      },
+      {
+        "word": "寝顔",
+        "reading": "ねがお",
+        "meaning": "Gương mặt khi ngủ",
+        "page": 48
+      },
+      {
+        "word": "将来",
+        "reading": "しょうらい",
+        "meaning": "tương lai",
+        "page": 48
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "うける",
+        "answer": "受ける"
+      },
+      {
+        "prompt": "うかる",
+        "answer": "受かる"
+      },
+      {
+        "prompt": "じゅけん",
+        "answer": "受験"
+      },
+      {
+        "prompt": "うけつけ",
+        "answer": "受付"
+      },
+      {
+        "prompt": "けってい",
+        "answer": "決定"
+      },
+      {
+        "prompt": "けっしん",
+        "answer": "決心"
+      },
+      {
+        "prompt": "きめる",
+        "answer": "決める"
+      },
+      {
+        "prompt": "きまる",
+        "answer": "決まる"
+      },
+      {
+        "prompt": "ていしょく",
+        "answer": "定食"
+      },
+      {
+        "prompt": "ていきゅうび",
+        "answer": "定休日"
+      },
+      {
+        "prompt": "ていねん",
+        "answer": "定年"
+      },
+      {
+        "prompt": "かおいろ",
+        "answer": "顔色"
+      },
+      {
+        "prompt": "かお",
+        "answer": "顔"
+      },
+      {
+        "prompt": "ねがお",
+        "answer": "寝顔"
+      },
+      {
+        "prompt": "どうぶつえん",
+        "answer": "動物園"
+      },
+      {
+        "prompt": "がくえん",
+        "answer": "学園"
+      },
+      {
+        "prompt": "しょうらい",
+        "answer": "将来"
+      },
+      {
+        "prompt": "ひこうき",
+        "answer": "飛行機"
+      },
+      {
+        "prompt": "ひこうじょう",
+        "answer": "飛行場"
+      },
+      {
+        "prompt": "きかい",
+        "answer": "機会"
+      },
+      {
+        "prompt": "とびます",
+        "answer": "飛びます"
+      },
+      {
+        "prompt": "かみ様",
+        "answer": "神様"
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "source": "Worksheet",
+    "ids": [
+      "b1-31-13",
+      "b1-31-14",
+      "b1-10-05",
+      "b1-09-07",
+      "b1-25-08",
+      "b1-19-07",
+      "b1-26-09",
+      "b1-21-03",
+      "b1-23-09",
+      "b1-29-01",
+      "b1-29-07",
+      "b1-26-01",
+      "b1-28-02",
+      "b1-25-11"
+    ],
+    "pages": [
+      54,
+      55
+    ],
+    "words": [
+      {
+        "word": "星",
+        "reading": "ほし",
+        "meaning": "ngôi sao",
+        "page": 56
+      },
+      {
+        "word": "金星",
+        "reading": "きんせい",
+        "meaning": "Sao Kim",
+        "page": 56
+      },
+      {
+        "word": "水星",
+        "reading": "すいせい",
+        "meaning": "Sao Thủy",
+        "page": 56
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "meaning": "tuyết",
+        "page": 56
+      },
+      {
+        "word": "大雪",
+        "reading": "おおゆき",
+        "meaning": "tuyết rơi nhiều; tuyết rơi dày",
+        "page": 56
+      },
+      {
+        "word": "空",
+        "reading": "そら",
+        "meaning": "bầu trời",
+        "page": 56
+      },
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "meaning": "sân bay",
+        "page": 56
+      },
+      {
+        "word": "空気",
+        "reading": "くうき",
+        "meaning": "không khí",
+        "page": 56
+      },
+      {
+        "word": "空間",
+        "reading": "くうかん",
+        "meaning": "Không gian",
+        "page": 56
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "meaning": "buổi chiều, xế chiều, xế tà",
+        "page": 56
+      },
+      {
+        "word": "夕食",
+        "reading": "ゆうしょく",
+        "meaning": "bữa ăn tối",
+        "page": 56
+      },
+      {
+        "word": "夕飯",
+        "reading": "ゆうはん",
+        "meaning": "TỊCH PHẠN bữa ăn tối",
+        "page": 56
+      },
+      {
+        "word": "経済",
+        "reading": "けいざい",
+        "meaning": "kinh tế",
+        "page": 56
+      },
+      {
+        "word": "済む",
+        "reading": "すむ",
+        "meaning": "kết thúc; hoàn tất",
+        "page": 56
+      },
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "meaning": "cuộc thi đấu, trận đấu",
+        "page": 56
+      },
+      {
+        "word": "間に合う",
+        "reading": "まにあう",
+        "meaning": "kịp giờ",
+        "page": 56
+      },
+      {
+        "word": "話し合う",
+        "reading": "はなしあう",
+        "meaning": "thảo luận, bàn bạc",
+        "page": 56
+      },
+      {
+        "word": "込む",
+        "reading": "こむ",
+        "meaning": "đông đúc",
+        "page": 56
+      },
+      {
+        "word": "冷やす",
+        "reading": "ひやす",
+        "meaning": "làm lạnh",
+        "page": 57
+      },
+      {
+        "word": "冷える",
+        "reading": "ひえる",
+        "meaning": "lạnh đi; nguội đi",
+        "page": 57
+      },
+      {
+        "word": "冷たい",
+        "reading": "つめたい",
+        "meaning": "lạnh",
+        "page": 57
+      },
+      {
+        "word": "冷水",
+        "reading": "れいすい",
+        "meaning": "Nước lạnh",
+        "page": 57
+      },
+      {
+        "word": "練習する",
+        "reading": "れんしゅうする",
+        "meaning": "Luyện tập",
+        "page": 57
+      },
+      {
+        "word": "勝つ",
+        "reading": "かつ",
+        "meaning": "thắng; giành chiến thắng; hạ",
+        "page": 57
+      },
+      {
+        "word": "決勝",
+        "reading": "けっしょう",
+        "meaning": "trận chung kết; quyết thắng",
+        "page": 57
+      },
+      {
+        "word": "続く",
+        "reading": "つづく",
+        "meaning": "tiếp theo",
+        "page": 57
+      },
+      {
+        "word": "続ける",
+        "reading": "つづける",
+        "meaning": "liên tục; tiếp tục",
+        "page": 57
+      },
+      {
+        "word": "連続",
+        "reading": "れんぞく",
+        "meaning": "liên tục",
+        "page": 57
+      },
+      {
+        "word": "手続き",
+        "reading": "てつづき",
+        "meaning": "thủ tục",
+        "page": 57
+      },
+      {
+        "word": "遊ぶ",
+        "reading": "あそぶ",
+        "meaning": "chơi; vui chơi; đùa giỡn",
+        "page": 57
+      },
+      {
+        "word": "遊び場",
+        "reading": "あそびば",
+        "meaning": "Chỗ vui chơi",
+        "page": 57
+      },
+      {
+        "word": "遊園地",
+        "reading": "ゆうえんち",
+        "meaning": "khu vực vui chơi; khu vực giải",
+        "page": 57
+      },
+      {
+        "word": "最後",
+        "reading": "さいご",
+        "meaning": "cuối cùng",
+        "page": 57
+      },
+      {
+        "word": "最近",
+        "reading": "さいきん",
+        "meaning": "gần đây",
+        "page": 57
+      },
+      {
+        "word": "最高",
+        "reading": "さいこう",
+        "meaning": "tốt nhất",
+        "page": 57
+      },
+      {
+        "word": "最新",
+        "reading": "さいしん",
+        "meaning": "sự tối tân; cái mới nhất",
+        "page": 57
+      },
+      {
+        "word": "国際",
+        "reading": "こくさい",
+        "meaning": "quốc tế",
+        "page": 57
+      },
+      {
+        "word": "交際",
+        "reading": "こうさい",
+        "meaning": "mối quan hệ; giao tế; tình bằng hữu",
+        "page": 57
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "あそぶ",
+        "answer": "遊ぶ"
+      },
+      {
+        "prompt": "あそびば",
+        "answer": "遊び場"
+      },
+      {
+        "prompt": "ゆうえんち",
+        "answer": "遊園地"
+      },
+      {
+        "prompt": "ゆうがた",
+        "answer": "夕方"
+      },
+      {
+        "prompt": "ゆうしょく",
+        "answer": "夕食"
+      },
+      {
+        "prompt": "ゆうはん",
+        "answer": "夕飯"
+      },
+      {
+        "prompt": "けいざい",
+        "answer": "経済"
+      },
+      {
+        "prompt": "こむ",
+        "answer": "込む"
+      },
+      {
+        "prompt": "しあい",
+        "answer": "試合"
+      },
+      {
+        "prompt": "まにあう",
+        "answer": "間に合う"
+      },
+      {
+        "prompt": "はなしあう",
+        "answer": "話し合う"
+      },
+      {
+        "prompt": "ひやす",
+        "answer": "冷やす"
+      },
+      {
+        "prompt": "ひえる",
+        "answer": "冷える"
+      },
+      {
+        "prompt": "つめたい",
+        "answer": "冷たい"
+      },
+      {
+        "prompt": "れいすい",
+        "answer": "冷水"
+      },
+      {
+        "prompt": "れんぞく",
+        "answer": "連続"
+      },
+      {
+        "prompt": "てつづき",
+        "answer": "手続き"
+      },
+      {
+        "prompt": "つづく",
+        "answer": "続く"
+      },
+      {
+        "prompt": "つづける",
+        "answer": "続ける"
+      },
+      {
+        "prompt": "さいご",
+        "answer": "最後"
+      },
+      {
+        "prompt": "さいきん",
+        "answer": "最近"
+      },
+      {
+        "prompt": "さいこう",
+        "answer": "最高"
+      },
+      {
+        "prompt": "さいしん",
+        "answer": "最新"
+      },
+      {
+        "prompt": "そら",
+        "answer": "空"
+      },
+      {
+        "prompt": "くうこう",
+        "answer": "空港"
+      },
+      {
+        "prompt": "くうき",
+        "answer": "空気"
+      },
+      {
+        "prompt": "くうかん",
+        "answer": "空間"
+      },
+      {
+        "prompt": "けいざい",
+        "answer": "経済"
+      },
+      {
+        "prompt": "すむ",
+        "answer": "済む"
+      },
+      {
+        "prompt": "ほし",
+        "answer": "星"
+      },
+      {
+        "prompt": "きんせい",
+        "answer": "金星"
+      },
+      {
+        "prompt": "すいせい",
+        "answer": "水星"
+      },
+      {
+        "prompt": "ゆき",
+        "answer": "雪"
+      },
+      {
+        "prompt": "おおゆき",
+        "answer": "大雪"
+      },
+      {
+        "prompt": "れんしゅうする",
+        "answer": "練習する"
+      },
+      {
+        "prompt": "かつ",
+        "answer": "勝つ"
+      },
+      {
+        "prompt": "けっしょう",
+        "answer": "決勝"
+      },
+      {
+        "prompt": "こくさい",
+        "answer": "国際"
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "source": "Worksheet",
+    "ids": [
+      "b1-30-11",
+      "b1-24-05",
+      "b1-32-01",
+      "b1-32-02",
+      "b2-21-332",
+      "ws-触",
+      "b1-29-09",
+      "b1-32-06",
+      "b1-32-14",
+      "b2-11-169",
+      "b1-32-05"
+    ],
+    "pages": [
+      62
+    ],
+    "words": [
+      {
+        "word": "席",
+        "reading": "せき",
+        "meaning": "chỗ ngồi",
+        "page": 63
+      },
+      {
+        "word": "出席する",
+        "reading": "しゅっせきする",
+        "meaning": "Có mặt",
+        "page": 63
+      },
+      {
+        "word": "主席",
+        "reading": "しゅせき",
+        "meaning": "Chủ tịch",
+        "page": 63
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "hành lý, đồ đạc",
+        "page": 63
+      },
+      {
+        "word": "入荷",
+        "reading": "にゅうか",
+        "meaning": "sự nhập hàng; sự nhận hàng",
+        "page": 63
+      },
+      {
+        "word": "危険",
+        "reading": "きけん",
+        "meaning": "sự nguy hiểm; mối nguy hiểm",
+        "page": 63
+      },
+      {
+        "word": "危ない",
+        "reading": "あぶない",
+        "meaning": "nguy; nguy hiểm",
+        "page": 63
+      },
+      {
+        "word": "使用禁止",
+        "reading": "しようきんし",
+        "meaning": "Cấm sử dụng",
+        "page": 63
+      },
+      {
+        "word": "立ち入り禁止",
+        "reading": "たちいりきんし",
+        "meaning": "Cấm vào",
+        "page": 63
+      },
+      {
+        "word": "触る",
+        "reading": "さわる",
+        "meaning": "chạm vào",
+        "page": 63
+      },
+      {
+        "word": "投げる",
+        "reading": "なげる",
+        "meaning": "ném",
+        "page": 63
+      },
+      {
+        "word": "吸う",
+        "reading": "すう",
+        "meaning": "hít; hít vào; hút",
+        "page": 63
+      },
+      {
+        "word": "伝える",
+        "reading": "つたえる",
+        "meaning": "truyền; truyền đạt; truyền lại; dạy dỗ",
+        "page": 63
+      },
+      {
+        "word": "伝説",
+        "reading": "でんせつ",
+        "meaning": "Truyền thuyết",
+        "page": 63
+      },
+      {
+        "word": "曲がる",
+        "reading": "まがる",
+        "meaning": "Rẽ, uốn cong",
+        "page": 63
+      },
+      {
+        "word": "作曲",
+        "reading": "さっきょく",
+        "meaning": "Sáng tác nhạc",
+        "page": 63
+      },
+      {
+        "word": "戻る",
+        "reading": "もどる",
+        "meaning": "quay lại; trở lại",
+        "page": 63
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "きけん",
+        "answer": "危険"
+      },
+      {
+        "prompt": "あぶない",
+        "answer": "危ない"
+      },
+      {
+        "prompt": "しようきんし",
+        "answer": "使用禁止"
+      },
+      {
+        "prompt": "たちいりきんし",
+        "answer": "立ち入り禁止"
+      },
+      {
+        "prompt": "さわる",
+        "answer": "触る"
+      },
+      {
+        "prompt": "なげる",
+        "answer": "投げる"
+      },
+      {
+        "prompt": "すう",
+        "answer": "吸う"
+      },
+      {
+        "prompt": "つたえる",
+        "answer": "伝える"
+      },
+      {
+        "prompt": "でんせつ",
+        "answer": "伝説"
+      },
+      {
+        "prompt": "もどる",
+        "answer": "戻る"
+      },
+      {
+        "prompt": "さっきょく",
+        "answer": "作曲"
+      },
+      {
+        "prompt": "まがる",
+        "answer": "曲がる"
+      },
+      {
+        "prompt": "せき",
+        "answer": "席"
+      },
+      {
+        "prompt": "しゅっせきする",
+        "answer": "出席する"
+      },
+      {
+        "prompt": "しゅせき",
+        "answer": "主席"
+      },
+      {
+        "prompt": "にもつ",
+        "answer": "荷物"
+      }
+    ]
+  },
+  {
+    "number": 34,
+    "source": "Worksheet",
+    "ids": [
+      "b2-15-233",
+      "b1-32-09",
+      "ws-菓",
+      "b1-21-04",
+      "b1-22-06",
+      "ws-磨",
+      "b2-12-191",
+      "b1-24-12",
+      "b1-14-14",
+      "b1-18-12",
+      "b1-28-14"
+    ],
+    "pages": [
+      68
+    ],
+    "words": [
+      {
+        "word": "番組",
+        "reading": "ばんぐみ",
+        "meaning": "chương trình tivi; kênh",
+        "page": 69
+      },
+      {
+        "word": "組み立てる",
+        "reading": "くみたてる",
+        "meaning": "Lắp ráp",
+        "page": 69
+      },
+      {
+        "word": "歯",
+        "reading": "は",
+        "meaning": "răng",
+        "page": 69
+      },
+      {
+        "word": "歯医者",
+        "reading": "はいしゃ",
+        "meaning": "nha sĩ",
+        "page": 69
+      },
+      {
+        "word": "お菓子",
+        "reading": "おかし",
+        "meaning": "bánh kẹo",
+        "page": 69
+      },
+      {
+        "word": "洋菓子",
+        "reading": "ようがし",
+        "meaning": "Bánh ngọt kiểu Tây",
+        "page": 69
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "meaning": "ngọt, ngọt ngào",
+        "page": 69
+      },
+      {
+        "word": "苦い",
+        "reading": "にがい",
+        "meaning": "đắng",
+        "page": 69
+      },
+      {
+        "word": "苦しい",
+        "reading": "くるしい",
+        "meaning": "đau khổ; khó khăn",
+        "page": 69
+      },
+      {
+        "word": "苦手",
+        "reading": "にがて",
+        "meaning": "kém; yếu",
+        "page": 69
+      },
+      {
+        "word": "磨く",
+        "reading": "みがく",
+        "meaning": "Đánh bóng, chải",
+        "page": 69
+      },
+      {
+        "word": "浴びる",
+        "reading": "あびる",
+        "meaning": "DỤC rơi vào; ngập chìm",
+        "page": 69
+      },
+      {
+        "word": "踊る",
+        "reading": "おどる",
+        "meaning": "nhảy; nhảy múa",
+        "page": 69
+      },
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "meaning": "câu hỏi",
+        "page": 69
+      },
+      {
+        "word": "回す",
+        "reading": "まわす",
+        "meaning": "Xoay",
+        "page": 69
+      },
+      {
+        "word": "次",
+        "reading": "つぎ",
+        "meaning": "sau đây; tiếp đến; kế đến",
+        "page": 69
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "おかし",
+        "answer": "お菓子"
+      },
+      {
+        "prompt": "ようがし",
+        "answer": "洋菓子"
+      },
+      {
+        "prompt": "あまい",
+        "answer": "甘い"
+      },
+      {
+        "prompt": "にがい",
+        "answer": "苦い"
+      },
+      {
+        "prompt": "くるしい",
+        "answer": "苦しい"
+      },
+      {
+        "prompt": "にがて",
+        "answer": "苦手"
+      },
+      {
+        "prompt": "ばんぐみ",
+        "answer": "番組"
+      },
+      {
+        "prompt": "くみたてる",
+        "answer": "組み立てる"
+      },
+      {
+        "prompt": "は",
+        "answer": "歯"
+      },
+      {
+        "prompt": "はいしゃ",
+        "answer": "歯医者"
+      },
+      {
+        "prompt": "しつもん",
+        "answer": "質問"
+      },
+      {
+        "prompt": "まわす",
+        "answer": "回す"
+      },
+      {
+        "prompt": "つぎ",
+        "answer": "次"
+      },
+      {
+        "prompt": "みがく",
+        "answer": "磨く"
+      },
+      {
+        "prompt": "あびる",
+        "answer": "浴びる"
+      },
+      {
+        "prompt": "おどる",
+        "answer": "踊る"
+      }
+    ]
+  }
+]

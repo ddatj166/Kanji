@@ -249,7 +249,7 @@ export const KanjiModal: React.FC<KanjiModalProps> = ({
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-100 bg-white">
           <div className="flex items-center gap-2 text-xs text-slate-500 flex-wrap">
             <span className="font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-lg">
-              {kanji.book === 1 ? 'Quyển 1' : kanji.book === 2 ? 'Quyển 2' : 'Tự thêm'} · Bài {kanji.lesson}
+              {kanji.book === 1 ? 'Quyển 1' : kanji.book === 2 ? 'Quyển 2' : kanji.book === 4 ? 'Phiếu luyện' : 'Tự thêm'} · Bài {kanji.lesson}
             </span>
             {kanji.jlpt && (
               <span className="font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">

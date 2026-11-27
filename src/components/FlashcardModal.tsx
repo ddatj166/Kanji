@@ -52,7 +52,7 @@ export const FlashcardModal: React.FC<FlashcardModalProps> = ({
     return () => {
       dialog.removeEventListener('click', handleLightDismissFallback);
     };
-  }, [isOpen, kanjiList.length]);
+  }, [isOpen, kanjiList.length, cards.length]);
 
   useEffect(() => {
     if (isOpen && kanjiList.length > 0) {
@@ -166,7 +166,7 @@ export const FlashcardModal: React.FC<FlashcardModalProps> = ({
                   <>
                     <div className="w-full flex items-center justify-between text-xs text-slate-400">
                       <span>
-                        {current.book === 1 ? 'Q1' : current.book === 2 ? 'Q2' : 'Tự thêm'} • Bài {current.lesson}
+                        {current.book === 1 ? 'Q1' : current.book === 2 ? 'Q2' : current.book === 4 ? 'Phiếu' : 'Tự thêm'} • Bài {current.lesson}
                       </span>
                       <span>
                         {current.strokes} nét {current.jlpt ? `• ${current.jlpt}` : ''}

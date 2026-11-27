@@ -13,7 +13,7 @@ export interface KanjiMnemonic {
 
 export interface KanjiEntry {
   id: string;
-  book: number; // 1: Book 1, 2: Book 2, 3: Custom
+  book: number; // 1: Book 1, 2: Book 2, 3: Custom, 4: Worksheet
   lesson: number;
   number: number;
   kanji: string;
@@ -30,4 +30,4 @@ export interface KanjiEntry {
   isModified?: boolean;
 }
 
-export type BookFilter = 'all' | 'book1' | 'book2' | 'custom' | 'bookmarked';
+export type BookFilter = 'all' | 'custom' | 'bookmarked' | 'lessons';
