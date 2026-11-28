@@ -9,7 +9,6 @@ interface KanjiCardProps {
   kanji: KanjiEntry;
   isBookmarked: boolean;
   lessonStyle?: boolean;
-  lessonGloss?: string;
   lessonNumbers?: number[];
   onToggleBookmark: (id: string, e: React.MouseEvent) => void;
   onClick: () => void;
@@ -23,7 +22,6 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
   onClick,
   viewMode,
   lessonStyle,
-  lessonGloss,
   lessonNumbers,
 }) => {
   const handleAudio = (e: React.MouseEvent) => {
@@ -38,6 +36,7 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
       ? `Q2 · B${kanji.lesson}`
       : kanji.book === 4 ? `Phiếu · B${kanji.lesson}` : `Tự thêm · B${kanji.lesson}`;
 
+  const meaning = kanji.meaning_vi?.trim() || 'Chưa có nghĩa tiếng Việt';
   const readings = [
       ...(kanji.onyomi || []),
       ...(kanji.kunyomi || []),
@@ -54,7 +53,7 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
           <span className="study-row-kanji" lang="ja">{kanji.kanji}</span>
           <span className="study-row-definition">
             <strong>{kanji.han_viet}</strong>
-            <span>{kanji.meaning_vi || kanji.meaning_en}</span>
+            <span>{meaning}</span>
             {readings && <small lang="ja">{readings}</small>}
             {lessonLabel && <small>{lessonLabel}</small>}
           </span>
@@ -79,7 +78,7 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
       <button className="study-glyph-main" onClick={onClick}>
         <span lang="ja">{kanji.kanji}</span>
         <strong>{kanji.han_viet}</strong>
-        <small>{(lessonGloss ?? (kanji.meaning_vi || kanji.meaning_en)) || readings}</small>
+        <small>{meaning}</small>
         {lessonLabel && <em className="study-glyph-lesson">{lessonLabel}</em>}
       </button>
       <button className="study-star" aria-label={(isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + kanji.kanji}
@@ -128,7 +127,7 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
           {kanji.han_viet || '---'}
         </h3>
         <p className="text-[11px] text-slate-500 truncate mt-0.5">
-          {kanji.meaning_vi || kanji.meaning_en || '---'}
+          {meaning}
         </p>
       </div>
     </div>

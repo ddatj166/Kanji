@@ -42,7 +42,7 @@ export async function GET(request: Request) {
   return NextResponse.json({
     kanji: firstChar,
     han_viet: hv.han_viet || '',
-    meaning_vi: hv.meaning_vi ? hv.meaning_vi.split('/')[0].trim() : '',
+    meaning_vi: hv.meaning_vi || '',
     meaning_en: meta.meanings ? meta.meanings.slice(0, 3).join(', ') : '',
     onyomi: meta.readings_on || [],
     kunyomi: meta.readings_kun || [],

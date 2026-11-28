@@ -3,7 +3,6 @@ import re
 import json
 import time
 import requests
-from bs4 import BeautifulSoup
 
 BASE_URL = "https://m.lophoctiengnhat.com"
 IMG_BASE_URL = "https://lophoctiengnhat.com"
@@ -22,6 +21,9 @@ with open('/home/dattruong/Documents/JPNKanji/data/kanji_meta.json', 'r', encodi
 
 with open('/home/dattruong/Documents/JPNKanji/data/han_viet_map.json', 'r', encoding='utf-8') as f:
     han_viet_map = json.load(f)
+
+# The source navigation mislabels two sections whose examples and artwork identify the glyph.
+NAV_CORRECTIONS = {(12, 10): "央", (29, 12): "束"}
 
 # Lesson list
 with open('/home/dattruong/Documents/JPNKanji/scripts/web_sample.html', 'r', encoding='utf-8') as f:
@@ -143,17 +145,11 @@ for lesson_num in sorted(lesson_map.keys()):
         if not char and examples:
             char = examples[0]["word"][0]
 
+        char = NAV_CORRECTIONS.get((lesson_num, idx + 1), char)
+
         # Metadata
         meta = kanji_meta.get(char, {})
-        hv_info = han_viet_map.get(char, {})
-        han_viet = hv_info.get("han_viet", "")
-        meaning_vi = ""
-        
-        # If no meaning_vi from hv_info or if it's too long, use example 1 meaning
-        if examples and len(examples[0]["word"]) == 1 and examples[0]["meaning"]:
-            meaning_vi = examples[0]["meaning"]
-        elif hv_info.get("meaning_vi"):
-            meaning_vi = hv_info["meaning_vi"].split('/')[0].strip()
+        hv_info = han_viet_map[char]
 
         kanji_entry = {
             "id": f"b1-{lesson_num:02d}-{idx+1:02d}",
@@ -161,12 +157,12 @@ for lesson_num in sorted(lesson_map.keys()):
             "lesson": lesson_num,
             "number": (lesson_num - 1) * 16 + (idx + 1),
             "kanji": char,
-            "han_viet": han_viet,
-            "meaning_vi": meaning_vi,
+            "han_viet": hv_info["han_viet"],
+            "meaning_vi": hv_info["meaning_vi"],
             "meaning_en": ", ".join(meta.get("meanings", [])[:3]),
             "onyomi": meta.get("readings_on", []),
             "kunyomi": meta.get("readings_kun", []),
-            "strokes": meta.get("strokes", 0),
+            "strokes": meta.get("strokes", 3 if char == "々" else 0),
             "jlpt": f"N{meta.get('jlpt_new', 5)}" if meta.get("jlpt_new") else ("N5" if lesson_num <= 16 else "N4"),
             "mnemonic": {
                 "image_url": local_img_path,

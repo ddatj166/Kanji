@@ -1,0 +1,42 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bản mẫu giao diện Kanji</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8f3;color:#302d27;font:15px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #973d2e;outline-offset:3px}.wrap{max-width:1100px;margin:auto;padding-inline:clamp(16px,4vw,36px)}header{background:#fffdf9;border-bottom:1px solid #e7decd}.head{display:flex;gap:18px;align-items:center;padding-block:14px}.brand{display:flex;gap:9px;align-items:center;font-weight:750;white-space:nowrap}.seal,.primary{background:#973d2e;color:white;border:0;border-radius:8px;padding:8px 13px}.seal{font:bold 22px Georgia;padding:5px 9px}.head input{min-width:0;flex:1;padding:10px 13px;border:1px solid #ded4c2;border-radius:8px;background:#faf7ef}.nav{display:flex;gap:22px;overflow:auto;white-space:nowrap}.nav button{border:0;border-bottom:3px solid transparent;padding:13px 2px;background:none;color:#5c5549;font-weight:650}.nav button[aria-current=true]{color:#973d2e;border-color:#973d2e}.hero{margin-top:26px;display:flex;align-items:center;justify-content:space-between;gap:16px;background-color:#f6efdf;background-image:linear-gradient(90deg,transparent 96%,#ded1ba55 96%),linear-gradient(transparent 96%,#ded1ba55 96%);background-size:24px 24px;border:1px solid #ded3bf;border-radius:18px;padding:clamp(20px,5vw,48px)}h1{font:600 clamp(28px,5vw,54px)/1.1 Georgia,serif;margin:0 0 10px;letter-spacing:-.035em}.hero p{color:#635744;margin:0 0 18px}.hero img{object-fit:contain;width:clamp(84px,18vw,182px);aspect-ratio:1.1;background:white;border:1px solid #d7cbb7;padding:8px;border-radius:5px;transform:rotate(2deg);box-shadow:4px 5px 0 #d9ccb7}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ded3bf;margin:22px 0 14px;padding-bottom:10px}.bar h2{margin:0;font-size:17px}.bar select,.secondary{background:#fffdf8;border:1px solid #ded4c2;padding:7px 10px;border-radius:7px;color:#4d463c}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,45%),1fr));gap:12px}.card{border:1px solid #ded8cc;border-radius:12px;padding:16px;position:relative;background:white;color:#302d27;text-align:left}.card:hover{border-color:#973d2e}.glyph{font:44px/1.2 'Noto Serif CJK JP',serif;display:block;margin-bottom:10px}.card strong{display:block;color:#893c30;font-size:12px;letter-spacing:.06em}.card small{color:#59605c;font-size:13px}.star{position:absolute;top:11px;right:13px;color:#996422}.note{font-size:13px;color:#655941;margin:20px 0}.empty{padding:28px 20px;border:1px dashed #ded4c2;border-radius:10px;color:#655941}.lesson-select{margin-bottom:12px}.lesson-select select{padding:6px;background:#fffaf0;border:1px solid #d8cbb4;border-radius:6px}dialog{max-width:min(440px,90vw);border:1px solid #ded3bf;border-radius:12px;padding:24px}dialog::backdrop{background:#302d2770}.brand-text{display:inline}@media(max-width:580px){.head{gap:8px}.brand-text{display:none}.nav{gap:14px}.nav button{font-size:13px}.hero{margin-top:16px}.hero p{font-size:13px}.card{padding:12px}.glyph{font-size:37px}}
+</style>
+<header><div class="wrap head"><div class="brand"><span class="seal" lang="ja">漢</span><span class="brand-text">Kanji Look &amp; Learn</span></div><input id="search" aria-label="Tìm Kanji" placeholder="Tìm Kanji, Hán Việt, nghĩa…"><button class="primary" onclick="show('Thêm từ','Vị trí mở biểu mẫu thêm Kanji trong giao diện đề xuất.')">+ Thêm từ</button></div>
+<nav class="wrap nav" aria-label="Các tab"><button data-id="all">Tất cả</button><button data-id="lessons">Học theo bài</button><button data-id="custom">Tự thêm</button><button data-id="saved">Đã lưu</button></nav></header>
+<main class="wrap"><div id="view"></div><p class="note">Bản mẫu duyệt giao diện với dữ liệu minh họa.</p></main>
+<dialog id="detail"><h2 id="detail-title"></h2><p id="detail-text"></p><form method="dialog"><button class="secondary">Đóng</button></form></dialog>
+<script>
+const cards=[
+ ['日','NHẬT','ngày, mặt trời','N5'],['月','NGUYỆT','mặt trăng','N5'],['山','SƠN','núi','N5'],['川','XUYÊN','sông','N5'],
+ ['机','CƠ','bàn học','N2'],['箱','TƯƠNG','hộp','N3'],['波','BA','sóng','N2'],['触','XÚC','chạm','N2']
+];
+const views={
+all:{title:'Thư viện Kanji',desc:'Tra chữ theo Hán Việt, nghĩa hoặc cấp độ JLPT.',art:'机',heading:'Danh sách Kanji',items:cards},
+lessons:{title:'Đồ dùng và sắp xếp',desc:'Bài 30 · 13 chữ Kanji · 15 mục luyện đọc',art:'隅',heading:'Chữ Kanji trong bài',items:[cards[4],cards[5]]},
+custom:{title:'Kanji tự thêm',desc:'Các chữ Kanji bạn đã thêm vào bộ sưu tập.',art:'波',heading:'Bộ sưu tập của bạn',items:[cards[6],cards[7]]},
+saved:{title:'Kanji đã lưu',desc:'Mở lại những chữ đã đánh dấu để ôn tập.',art:'箱',heading:'Danh sách đã lưu',items:[cards[2],cards[4],cards[5]]}
+};
+const search=document.getElementById('search');
+let active='all';
+const accents=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+function show(title,text){document.getElementById('detail-title').textContent=title;document.getElementById('detail-text').textContent=text;document.getElementById('detail').showModal();}
+function render(){
+ const {title,desc,art,heading,items}=views[active];
+ const page=document.getElementById('view');
+ page.innerHTML=`<section class="hero"><div>${active==='lessons'?'<div class="lesson-select"><select aria-label="Tài liệu"><option>Minna no Nihongo II</option></select> <select aria-label="Bài học"><option>Bài 30</option></select></div>':''}<h1>${title}</h1><p>${desc}</p>${active==='saved'||active==='lessons'?'<button class="primary" id="review">Ôn '+(active==='saved'?'chữ đã lưu':'bài này')+'</button>':''}</div><img alt="" src="../../public/images/worksheets/${art}.png"></section>
+ <div class="bar"><h2>${heading}</h2><select id="level" aria-label="Cấp độ JLPT"><option value="">Mọi cấp độ JLPT</option><option>N5</option><option>N3</option><option>N2</option></select></div><div class="grid" id="cards"></div>`;
+ const review=document.getElementById('review');if(review)review.onclick=()=>show('Ôn tập','Vị trí mở flashcard từ danh sách đang xem.');
+ const level=document.getElementById('level');
+ function fill(){
+ const grid=document.getElementById('cards');grid.replaceChildren();
+ for(const [glyph,han,meaning,jlpt] of items){
+ if((level.value&&jlpt!==level.value)||!accents([glyph,han,meaning].join(' ')).includes(accents(search.value.trim())))continue;
+ const card=document.createElement('button');card.className='card';card.innerHTML=`<span class="glyph" lang="ja">${glyph}</span><strong>${han}</strong><small>${meaning}</small>${active==='saved'?'<span class="star" aria-hidden="true">★</span>':''}`;card.onclick=()=>show(glyph,han+' · '+meaning+' · '+jlpt);grid.append(card);
+ }
+ if(!grid.children.length)grid.innerHTML='<div class="empty">Không tìm thấy chữ phù hợp.</div>';
+ }
+ search.oninput=fill;level.onchange=fill;fill();
+}
+document.querySelectorAll('[data-id]').forEach(button=>{button.onclick=()=>{active=button.dataset.id;search.value='';document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-current',String(b===button)));render();};});document.querySelector('[data-id=all]').click();
+</script></html>

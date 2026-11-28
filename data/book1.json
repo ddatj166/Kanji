@@ -6,7 +6,7 @@
     "number": 1,
     "kanji": "一",
     "han_viet": "NHẤT",
-    "meaning_vi": "1, số 1",
+    "meaning_vi": "một",
     "meaning_en": "One, One Radical (no.1)",
     "onyomi": [
       "いち",
@@ -76,8 +76,8 @@
     "lesson": 1,
     "number": 2,
     "kanji": "二",
-    "han_viet": "NHÌ",
-    "meaning_vi": "2, số 2",
+    "han_viet": "NHỊ",
+    "meaning_vi": "hai",
     "meaning_en": "Two, Two Radical (no. 7)",
     "onyomi": [
       "に",
@@ -144,7 +144,7 @@
     "number": 3,
     "kanji": "三",
     "han_viet": "TAM",
-    "meaning_vi": "3, số 3",
+    "meaning_vi": "ba",
     "meaning_en": "Three",
     "onyomi": [
       "さん",
@@ -211,7 +211,7 @@
     "number": 4,
     "kanji": "四",
     "han_viet": "TỨ",
-    "meaning_vi": "4, số 4",
+    "meaning_vi": "bốn",
     "meaning_en": "Four",
     "onyomi": [
       "し"
@@ -278,7 +278,7 @@
     "number": 5,
     "kanji": "五",
     "han_viet": "NGŨ",
-    "meaning_vi": "5, số 5",
+    "meaning_vi": "năm",
     "meaning_en": "Five",
     "onyomi": [
       "ご"
@@ -343,7 +343,7 @@
     "number": 6,
     "kanji": "六",
     "han_viet": "LỤC",
-    "meaning_vi": "6, số 6",
+    "meaning_vi": "sáu",
     "meaning_en": "Six",
     "onyomi": [
       "ろく",
@@ -411,7 +411,7 @@
     "number": 7,
     "kanji": "七",
     "han_viet": "THẤT",
-    "meaning_vi": "7, số 7",
+    "meaning_vi": "bảy",
     "meaning_en": "Seven",
     "onyomi": [
       "しち"
@@ -477,7 +477,7 @@
     "number": 8,
     "kanji": "八",
     "han_viet": "BÁT",
-    "meaning_vi": "8, số 8",
+    "meaning_vi": "tám",
     "meaning_en": "Eight, Eight Radical (no. 12)",
     "onyomi": [
       "はち"
@@ -549,7 +549,7 @@
     "number": 9,
     "kanji": "九",
     "han_viet": "CỬU",
-    "meaning_vi": "9, số 9",
+    "meaning_vi": "chín",
     "meaning_en": "Nine",
     "onyomi": [
       "きゅう",
@@ -615,7 +615,7 @@
     "number": 10,
     "kanji": "十",
     "han_viet": "THẬP",
-    "meaning_vi": "10, số 10",
+    "meaning_vi": "mười",
     "meaning_en": "Ten",
     "onyomi": [
       "じゅう",
@@ -681,8 +681,8 @@
     "lesson": 1,
     "number": 11,
     "kanji": "百",
-    "han_viet": "VẦU / BÁCH",
-    "meaning_vi": "100",
+    "han_viet": "BÁCH",
+    "meaning_vi": "một trăm",
     "meaning_en": "Hundred",
     "onyomi": [
       "ひゃく",
@@ -747,7 +747,7 @@
     "number": 12,
     "kanji": "千",
     "han_viet": "THIÊN",
-    "meaning_vi": "1000",
+    "meaning_vi": "một nghìn",
     "meaning_en": "Thousand",
     "onyomi": [
       "せん"
@@ -811,7 +811,7 @@
     "number": 13,
     "kanji": "万",
     "han_viet": "VẠN",
-    "meaning_vi": "dùng trong 万俟[Mo4 qi2]",
+    "meaning_vi": "mười nghìn, một vạn",
     "meaning_en": "Ten Thousand, 10,000",
     "onyomi": [
       "まん",
@@ -871,7 +871,7 @@
     "number": 14,
     "kanji": "円",
     "han_viet": "VIÊN",
-    "meaning_vi": "hình tròn, đồng Yên",
+    "meaning_vi": "hình tròn, đồng yên",
     "meaning_en": "Circle, Yen, Round",
     "onyomi": [
       "えん"
@@ -934,7 +934,7 @@
     "number": 15,
     "kanji": "口",
     "han_viet": "KHẨU",
-    "meaning_vi": "miệng",
+    "meaning_vi": "miệng, cửa ra vào",
     "meaning_en": "Mouth",
     "onyomi": [
       "こう",
@@ -999,7 +999,7 @@
     "number": 16,
     "kanji": "目",
     "han_viet": "MỤC",
-    "meaning_vi": "mắt",
+    "meaning_vi": "mắt, thứ tự",
     "meaning_en": "Eye, Class, Look",
     "onyomi": [
       "もく",
@@ -1061,7 +1061,7 @@
     "number": 17,
     "kanji": "日",
     "han_viet": "NHẬT",
-    "meaning_vi": "viết tắt của 日本[Ri4 ben3], Nhật Bản",
+    "meaning_vi": "ngày, mặt trời",
     "meaning_en": "Day, Sun, Japan",
     "onyomi": [
       "にち",
@@ -1128,7 +1128,7 @@
     "number": 18,
     "kanji": "月",
     "han_viet": "NGUYỆT",
-    "meaning_vi": "mặt trăng",
+    "meaning_vi": "mặt trăng, tháng",
     "meaning_en": "Month, Moon",
     "onyomi": [
       "げつ",
@@ -1193,7 +1193,7 @@
     "number": 19,
     "kanji": "火",
     "han_viet": "HOẢ",
-    "meaning_vi": "họ [Huo3]",
+    "meaning_vi": "lửa",
     "meaning_en": "Fire",
     "onyomi": [
       "か"
@@ -1258,8 +1258,8 @@
     "lesson": 2,
     "number": 20,
     "kanji": "水",
-    "han_viet": "HÉO / THUỶ",
-    "meaning_vi": "họ [Shui3]",
+    "han_viet": "THỦY",
+    "meaning_vi": "nước",
     "meaning_en": "Water",
     "onyomi": [
       "すい"
@@ -1324,7 +1324,7 @@
     "number": 21,
     "kanji": "木",
     "han_viet": "MỘC",
-    "meaning_vi": "họ [Mu4]",
+    "meaning_vi": "cây, gỗ",
     "meaning_en": "Tree, Wood",
     "onyomi": [
       "ぼく",
@@ -1390,7 +1390,7 @@
     "number": 22,
     "kanji": "金",
     "han_viet": "KIM",
-    "meaning_vi": "họ [Jin1]",
+    "meaning_vi": "vàng, kim loại, tiền",
     "meaning_en": "Gold",
     "onyomi": [
       "きん",
@@ -1458,7 +1458,7 @@
     "number": 23,
     "kanji": "土",
     "han_viet": "THỔ",
-    "meaning_vi": "nhóm dân tộc Thổ",
+    "meaning_vi": "đất",
     "meaning_en": "Soil, Earth, Ground",
     "onyomi": [
       "ど",
@@ -1585,7 +1585,7 @@
     "number": 25,
     "kanji": "本",
     "han_viet": "BẢN",
-    "meaning_vi": "quyển sách",
+    "meaning_vi": "sách, gốc",
     "meaning_en": "Book, Present, Main",
     "onyomi": [
       "ほん"
@@ -1711,7 +1711,7 @@
     "number": 27,
     "kanji": "今",
     "han_viet": "KIM",
-    "meaning_vi": "bây giờ",
+    "meaning_vi": "bây giờ, hiện tại",
     "meaning_en": "Now",
     "onyomi": [
       "こん",
@@ -1776,7 +1776,7 @@
     "number": 28,
     "kanji": "寺",
     "han_viet": "TỰ",
-    "meaning_vi": "ngôi chùa",
+    "meaning_vi": "chùa",
     "meaning_en": "Buddhist Temple",
     "onyomi": [
       "じ"
@@ -1824,8 +1824,8 @@
     "lesson": 2,
     "number": 29,
     "kanji": "時",
-    "han_viet": "THÌ",
-    "meaning_vi": "biến thể cũ của 時|时[shi2]",
+    "han_viet": "THỜI",
+    "meaning_vi": "thời gian, giờ",
     "meaning_en": "Time, Hour",
     "onyomi": [
       "じ"
@@ -1890,7 +1890,7 @@
     "number": 30,
     "kanji": "半",
     "han_viet": "BÁN",
-    "meaning_vi": "một nửa",
+    "meaning_vi": "một nửa, rưỡi",
     "meaning_en": "Half, Middle, Odd Number",
     "onyomi": [
       "はん"
@@ -1949,7 +1949,7 @@
     "number": 31,
     "kanji": "刀",
     "han_viet": "ĐAO",
-    "meaning_vi": "con dao",
+    "meaning_vi": "dao, kiếm",
     "meaning_en": "Sword, Saber, Knife",
     "onyomi": [
       "とう"
@@ -1989,7 +1989,7 @@
     "number": 32,
     "kanji": "分",
     "han_viet": "PHÂN",
-    "meaning_vi": "chia; tách",
+    "meaning_vi": "chia, phần, phút",
     "meaning_en": "Part, Minute Of Time, Segment",
     "onyomi": [
       "ぶん",
@@ -2059,7 +2059,7 @@
     "number": 33,
     "kanji": "上",
     "han_viet": "THƯỢNG",
-    "meaning_vi": "ở trên, phía trên",
+    "meaning_vi": "trên, lên",
     "meaning_en": "Above, Up",
     "onyomi": [
       "じょう",
@@ -2134,7 +2134,7 @@
     "number": 34,
     "kanji": "下",
     "han_viet": "HẠ",
-    "meaning_vi": "bên dưới, phía dưới",
+    "meaning_vi": "dưới, xuống",
     "meaning_en": "Below, Down, Descend",
     "onyomi": [
       "か",
@@ -2210,7 +2210,7 @@
     "number": 35,
     "kanji": "中",
     "han_viet": "TRUNG",
-    "meaning_vi": "ở giữa, bên trong",
+    "meaning_vi": "bên trong, ở giữa",
     "meaning_en": "In, Inside, Middle",
     "onyomi": [
       "ちゅう"
@@ -2276,7 +2276,7 @@
     "number": 36,
     "kanji": "外",
     "han_viet": "NGOẠI",
-    "meaning_vi": "ở ngoài, bên ngoài",
+    "meaning_vi": "bên ngoài",
     "meaning_en": "Outside",
     "onyomi": [
       "がい",
@@ -2400,7 +2400,7 @@
     "number": 38,
     "kanji": "工",
     "han_viet": "CÔNG",
-    "meaning_vi": "công việc",
+    "meaning_vi": "nghề thủ công, công việc",
     "meaning_en": "Craft, Construction, Katakana E Radical (no. 48)",
     "onyomi": [
       "こう",
@@ -2519,7 +2519,7 @@
     "number": 40,
     "kanji": "前",
     "han_viet": "TIỀN",
-    "meaning_vi": "trước, phía trước",
+    "meaning_vi": "phía trước, trước đây",
     "meaning_en": "In Front, Before",
     "onyomi": [
       "ぜん"
@@ -2579,7 +2579,7 @@
     "number": 41,
     "kanji": "後",
     "han_viet": "HẬU",
-    "meaning_vi": "họ [Hou4]",
+    "meaning_vi": "phía sau, sau đó",
     "meaning_en": "Behind, Back, Later",
     "onyomi": [
       "ご",
@@ -2648,7 +2648,7 @@
     "number": 42,
     "kanji": "午",
     "han_viet": "NGỌ",
-    "meaning_vi": "buổi trưa, giờ Ngọ",
+    "meaning_vi": "buổi trưa",
     "meaning_en": "Noon, Sign Of The Horse, 11am-1pm",
     "onyomi": [
       "ご"
@@ -2692,7 +2692,7 @@
     "number": 43,
     "kanji": "門",
     "han_viet": "MÔN",
-    "meaning_vi": "cánh cổng",
+    "meaning_vi": "cổng",
     "meaning_en": "Gate, Counter For Cannons",
     "onyomi": [
       "もん"
@@ -2752,7 +2752,7 @@
     "number": 44,
     "kanji": "間",
     "han_viet": "GIAN",
-    "meaning_vi": "ở giữa",
+    "meaning_vi": "khoảng cách, khoảng thời gian",
     "meaning_en": "Interval, Space",
     "onyomi": [
       "かん",
@@ -2818,8 +2818,8 @@
     "lesson": 3,
     "number": 45,
     "kanji": "東",
-    "han_viet": "HỐC / ĐÔNG",
-    "meaning_vi": "hướng đông, phía đông",
+    "han_viet": "ĐÔNG",
+    "meaning_vi": "phía đông",
     "meaning_en": "East",
     "onyomi": [
       "とう"
@@ -2883,7 +2883,7 @@
     "number": 46,
     "kanji": "西",
     "han_viet": "TÂY",
-    "meaning_vi": "hướng tây, phía tây",
+    "meaning_vi": "phía tây",
     "meaning_en": "West, Spain",
     "onyomi": [
       "せい",
@@ -2949,7 +2949,7 @@
     "number": 47,
     "kanji": "南",
     "han_viet": "NAM",
-    "meaning_vi": "hướng nam, phía nam",
+    "meaning_vi": "phía nam",
     "meaning_en": "South",
     "onyomi": [
       "なん",
@@ -3009,7 +3009,7 @@
     "number": 48,
     "kanji": "北",
     "han_viet": "BẮC",
-    "meaning_vi": "hướng bắc, phía bắc",
+    "meaning_vi": "phía bắc",
     "meaning_en": "North",
     "onyomi": [
       "ほく"
@@ -3068,7 +3068,7 @@
     "number": 49,
     "kanji": "田",
     "han_viet": "ĐIỀN",
-    "meaning_vi": "họ [Tian2]",
+    "meaning_vi": "ruộng lúa",
     "meaning_en": "Rice Field, Rice Paddy",
     "onyomi": [
       "でん"
@@ -3127,7 +3127,7 @@
     "number": 50,
     "kanji": "力",
     "han_viet": "LỰC",
-    "meaning_vi": "lực; sức lực; khả năng",
+    "meaning_vi": "sức lực, năng lực",
     "meaning_en": "Power, Strength, Strong",
     "onyomi": [
       "りょく",
@@ -3193,7 +3193,7 @@
     "number": 51,
     "kanji": "男",
     "han_viet": "NAM",
-    "meaning_vi": "nam",
+    "meaning_vi": "nam giới",
     "meaning_en": "Male",
     "onyomi": [
       "だん",
@@ -3243,8 +3243,8 @@
     "lesson": 4,
     "number": 52,
     "kanji": "女",
-    "han_viet": "NỮA",
-    "meaning_vi": "nữ",
+    "han_viet": "NỮ",
+    "meaning_vi": "nữ giới",
     "meaning_en": "Woman, Female",
     "onyomi": [
       "じょ",
@@ -3310,8 +3310,8 @@
     "lesson": 4,
     "number": 53,
     "kanji": "子",
-    "han_viet": "TÍ",
-    "meaning_vi": "con trai",
+    "han_viet": "TỬ",
+    "meaning_vi": "con, trẻ em",
     "meaning_en": "Child, Sign Of The Rat, 11pm-1am",
     "onyomi": [
       "し",
@@ -3374,7 +3374,7 @@
     "number": 54,
     "kanji": "学",
     "han_viet": "HỌC",
-    "meaning_vi": "học",
+    "meaning_vi": "học, học tập",
     "meaning_en": "Study, Learning, Science",
     "onyomi": [
       "がく"
@@ -3438,7 +3438,7 @@
     "number": 55,
     "kanji": "生",
     "han_viet": "SINH",
-    "meaning_vi": "được sinh",
+    "meaning_vi": "sống, sinh ra",
     "meaning_en": "Life, Genuine, Birth",
     "onyomi": [
       "せい",
@@ -3520,7 +3520,7 @@
     "number": 56,
     "kanji": "先",
     "han_viet": "TIÊN",
-    "meaning_vi": "trước; đầu tiên; sớm hơn",
+    "meaning_vi": "trước, phía trước",
     "meaning_en": "Before, Ahead, Previous",
     "onyomi": [
       "せん"
@@ -3580,7 +3580,7 @@
     "number": 57,
     "kanji": "何",
     "han_viet": "HÀ",
-    "meaning_vi": "cái gì",
+    "meaning_vi": "cái gì, bao nhiêu",
     "meaning_en": "What",
     "onyomi": [
       "か"
@@ -3642,7 +3642,7 @@
     "number": 58,
     "kanji": "父",
     "han_viet": "PHỤ",
-    "meaning_vi": "cha (tôi)",
+    "meaning_vi": "cha",
     "meaning_en": "Father",
     "onyomi": [
       "ふ"
@@ -3701,7 +3701,7 @@
     "number": 59,
     "kanji": "母",
     "han_viet": "MẪU",
-    "meaning_vi": "mẹ (tôi)",
+    "meaning_vi": "mẹ",
     "meaning_en": "Mother",
     "onyomi": [
       "ぼ"
@@ -3765,8 +3765,8 @@
     "lesson": 4,
     "number": 60,
     "kanji": "年",
-    "han_viet": "NÊN",
-    "meaning_vi": "họ [Nian2]",
+    "han_viet": "NIÊN",
+    "meaning_vi": "năm",
     "meaning_en": "Year, Counter For Years",
     "onyomi": [
       "ねん"
@@ -3830,7 +3830,7 @@
     "number": 61,
     "kanji": "去",
     "han_viet": "KHỨ",
-    "meaning_vi": "đi",
+    "meaning_vi": "rời đi, đã qua",
     "meaning_en": "Gone, Past, Quit",
     "onyomi": [
       "きょ",
@@ -3881,7 +3881,7 @@
     "number": 62,
     "kanji": "毎",
     "han_viet": "MỖI",
-    "meaning_vi": "mỗi (mỗi ngày, mỗi tháng)",
+    "meaning_vi": "mỗi",
     "meaning_en": "Every",
     "onyomi": [
       "まい"
@@ -4063,7 +4063,7 @@
     "number": 65,
     "kanji": "見",
     "han_viet": "KIẾN",
-    "meaning_vi": "thấy",
+    "meaning_vi": "nhìn, thấy",
     "meaning_en": "See, Hopes, Chances",
     "onyomi": [
       "けん"
@@ -4128,8 +4128,8 @@
     "lesson": 5,
     "number": 66,
     "kanji": "行",
-    "han_viet": "HÀNG",
-    "meaning_vi": "hàng",
+    "han_viet": "HÀNH, HÀNG",
+    "meaning_vi": "đi, thực hiện",
     "meaning_en": "Going, Journey, Carry Out",
     "onyomi": [
       "こう",
@@ -4197,7 +4197,7 @@
     "number": 67,
     "kanji": "米",
     "han_viet": "MỄ",
-    "meaning_vi": "gạo",
+    "meaning_vi": "gạo, nước Mỹ",
     "meaning_en": "Rice, Usa, Metre",
     "onyomi": [
       "べい",
@@ -4259,7 +4259,7 @@
     "number": 68,
     "kanji": "来",
     "han_viet": "LAI",
-    "meaning_vi": "đến",
+    "meaning_vi": "đến, sắp tới",
     "meaning_en": "Come, Due, Next",
     "onyomi": [
       "らい",
@@ -4445,7 +4445,7 @@
     "number": 71,
     "kanji": "飲",
     "han_viet": "ẨM",
-    "meaning_vi": "biến thể cũ của 飲|饮[yin3]",
+    "meaning_vi": "uống",
     "meaning_en": "Drink, Smoke, Take",
     "onyomi": [
       "いん",
@@ -4506,7 +4506,7 @@
     "number": 72,
     "kanji": "会",
     "han_viet": "HỘI",
-    "meaning_vi": "có thể; có kỹ năng; biết cách",
+    "meaning_vi": "gặp gỡ, hội",
     "meaning_en": "Meeting, Meet, Party",
     "onyomi": [
       "かい",
@@ -4622,7 +4622,7 @@
     "number": 74,
     "kanji": "聞",
     "han_viet": "VĂN",
-    "meaning_vi": "họ [Wen2]",
+    "meaning_vi": "nghe, hỏi",
     "meaning_en": "Hear, Ask, Listen",
     "onyomi": [
       "ぶん",
@@ -4673,7 +4673,7 @@
     "number": 75,
     "kanji": "言",
     "han_viet": "NGÔN",
-    "meaning_vi": "từ",
+    "meaning_vi": "nói, lời nói",
     "meaning_en": "Say, Word",
     "onyomi": [
       "げん",
@@ -4739,7 +4739,7 @@
     "number": 76,
     "kanji": "話",
     "han_viet": "THOẠI",
-    "meaning_vi": "phương ngữ",
+    "meaning_vi": "nói chuyện, câu chuyện",
     "meaning_en": "Tale, Talk",
     "onyomi": [
       "わ"
@@ -4804,7 +4804,7 @@
     "number": 77,
     "kanji": "立",
     "han_viet": "LẬP",
-    "meaning_vi": "họ [Li4]",
+    "meaning_vi": "đứng, dựng lên",
     "meaning_en": "Stand Up, Rise, Set Up",
     "onyomi": [
       "りつ",
@@ -4869,7 +4869,7 @@
     "number": 78,
     "kanji": "待",
     "han_viet": "ĐÃI",
-    "meaning_vi": "ở lại",
+    "meaning_vi": "chờ đợi",
     "meaning_en": "Wait, Depend On",
     "onyomi": [
       "たい"
@@ -4924,7 +4924,7 @@
     "number": 79,
     "kanji": "周",
     "han_viet": "CHU",
-    "meaning_vi": "họ [Zhou1]",
+    "meaning_vi": "xung quanh, vòng quanh",
     "meaning_en": "Circumference, Circuit, Lap",
     "onyomi": [
       "しゅう"
@@ -4973,7 +4973,7 @@
     "number": 80,
     "kanji": "週",
     "han_viet": "CHU",
-    "meaning_vi": "họ [Zhou1]",
+    "meaning_vi": "tuần",
     "meaning_en": "Week",
     "onyomi": [
       "しゅう"
@@ -5030,7 +5030,7 @@
     "number": 81,
     "kanji": "大",
     "han_viet": "ĐẠI",
-    "meaning_vi": "to; lớn; vĩ đại",
+    "meaning_vi": "to, lớn",
     "meaning_en": "Large, Big",
     "onyomi": [
       "だい",
@@ -5097,7 +5097,7 @@
     "number": 82,
     "kanji": "小",
     "han_viet": "TIỂU",
-    "meaning_vi": "nhỏ",
+    "meaning_vi": "nhỏ, bé",
     "meaning_en": "Little, Small",
     "onyomi": [
       "しょう"
@@ -5159,7 +5159,7 @@
     "number": 83,
     "kanji": "高",
     "han_viet": "CAO",
-    "meaning_vi": "họ [Gao1]",
+    "meaning_vi": "cao, đắt",
     "meaning_en": "Tall, High, Expensive",
     "onyomi": [
       "こう"
@@ -5227,7 +5227,7 @@
     "number": 84,
     "kanji": "安",
     "han_viet": "AN",
-    "meaning_vi": "họ [An1]",
+    "meaning_vi": "rẻ, yên ổn",
     "meaning_en": "Relax, Cheap, Low",
     "onyomi": [
       "あん"
@@ -5294,7 +5294,7 @@
     "number": 85,
     "kanji": "新",
     "han_viet": "TÂN",
-    "meaning_vi": "viết tắt của Tân Cương 新疆[Xin1jiang1]",
+    "meaning_vi": "mới",
     "meaning_en": "New",
     "onyomi": [
       "しん"
@@ -5356,7 +5356,7 @@
     "number": 86,
     "kanji": "古",
     "han_viet": "CỔ",
-    "meaning_vi": "họ [Gu3]",
+    "meaning_vi": "cũ, cổ xưa",
     "meaning_en": "Old",
     "onyomi": [
       "こ"
@@ -5417,7 +5417,7 @@
     "number": 87,
     "kanji": "元",
     "han_viet": "NGUYÊN",
-    "meaning_vi": "họ [Yuan2]",
+    "meaning_vi": "nguồn gốc, ban đầu",
     "meaning_en": "Beginning, Former Time, Origin",
     "onyomi": [
       "げん",
@@ -5477,7 +5477,7 @@
     "number": 88,
     "kanji": "気",
     "han_viet": "KHÍ",
-    "meaning_vi": "tinh thần, không khí",
+    "meaning_vi": "không khí, tinh thần",
     "meaning_en": "Spirit, Mind, Air",
     "onyomi": [
       "き",
@@ -5663,7 +5663,7 @@
     "number": 91,
     "kanji": "広",
     "han_viet": "QUẢNG",
-    "meaning_vi": "rộng, rộng rãi",
+    "meaning_vi": "rộng",
     "meaning_en": "Wide, Broad, Spacious",
     "onyomi": [
       "こう"
@@ -5801,7 +5801,7 @@
     "number": 93,
     "kanji": "長",
     "han_viet": "TRƯỜNG",
-    "meaning_vi": "chiều dài",
+    "meaning_vi": "dài, người đứng đầu",
     "meaning_en": "Long, Leader, Superior",
     "onyomi": [
       "ちょう"
@@ -5866,7 +5866,7 @@
     "number": 94,
     "kanji": "明",
     "han_viet": "MINH",
-    "meaning_vi": "Triều Minh (1368-1644)",
+    "meaning_vi": "sáng, rõ ràng",
     "meaning_en": "Bright, Light",
     "onyomi": [
       "めい",
@@ -5940,8 +5940,8 @@
     "lesson": 6,
     "number": 95,
     "kanji": "好",
-    "han_viet": "HÁO",
-    "meaning_vi": "tốt",
+    "han_viet": "HẢO, HIẾU",
+    "meaning_vi": "thích, ưa",
     "meaning_en": "Fond, Pleasing, Like Something",
     "onyomi": [
       "こう"
@@ -6052,7 +6052,7 @@
     "number": 97,
     "kanji": "入",
     "han_viet": "NHẬP",
-    "meaning_vi": "đi vào",
+    "meaning_vi": "vào, đưa vào",
     "meaning_en": "Enter, Insert",
     "onyomi": [
       "にゅう",
@@ -6122,7 +6122,7 @@
     "number": 98,
     "kanji": "出",
     "han_viet": "XUẤT",
-    "meaning_vi": "đi ra; đi ra ngoài",
+    "meaning_vi": "ra, đưa ra",
     "meaning_en": "Exit, Leave, Go Out",
     "onyomi": [
       "しゅつ",
@@ -6192,7 +6192,7 @@
     "number": 99,
     "kanji": "市",
     "han_viet": "THỊ",
-    "meaning_vi": "chợ",
+    "meaning_vi": "thành phố, chợ",
     "meaning_en": "Market, City, Town",
     "onyomi": [
       "し"
@@ -6256,7 +6256,7 @@
     "number": 100,
     "kanji": "町",
     "han_viet": "ĐINH",
-    "meaning_vi": "thị trấn, con phố",
+    "meaning_vi": "thị trấn, khu phố",
     "meaning_en": "Town, Village, Block",
     "onyomi": [
       "ちょう"
@@ -6310,7 +6310,7 @@
     "number": 101,
     "kanji": "村",
     "han_viet": "THÔN",
-    "meaning_vi": "làng, làng mạc, thôn xã",
+    "meaning_vi": "làng",
     "meaning_en": "Village, Town",
     "onyomi": [
       "そん"
@@ -6487,7 +6487,7 @@
     "number": 104,
     "kanji": "車",
     "han_viet": "XA",
-    "meaning_vi": "xe, xe cộ",
+    "meaning_vi": "xe",
     "meaning_en": "Car",
     "onyomi": [
       "しゃ"
@@ -6546,7 +6546,7 @@
     "number": 105,
     "kanji": "馬",
     "han_viet": "MÃ",
-    "meaning_vi": "con ngựa",
+    "meaning_vi": "ngựa",
     "meaning_en": "Horse",
     "onyomi": [
       "ば"
@@ -6607,7 +6607,7 @@
     "number": 106,
     "kanji": "駅",
     "han_viet": "DỊCH",
-    "meaning_vi": "ga, nhà ga",
+    "meaning_vi": "nhà ga",
     "meaning_en": "Station",
     "onyomi": [
       "えき"
@@ -6649,7 +6649,7 @@
     "number": 107,
     "kanji": "社",
     "han_viet": "XÃ",
-    "meaning_vi": "(dạng kết hợp) xã hội; tổ chức; cơ quan",
+    "meaning_vi": "công ty, đền Thần đạo",
     "meaning_en": "Company, Firm, Office",
     "onyomi": [
       "しゃ"
@@ -6712,8 +6712,8 @@
     "lesson": 7,
     "number": 108,
     "kanji": "校",
-    "han_viet": "ĐẮNG / HIỆU",
-    "meaning_vi": "kiểm tra; đối chiếu; đọc thử",
+    "han_viet": "HIỆU",
+    "meaning_vi": "trường học",
     "meaning_en": "Exam, School, Printing",
     "onyomi": [
       "こう",
@@ -6771,7 +6771,7 @@
     "number": 109,
     "kanji": "店",
     "han_viet": "ĐIẾM",
-    "meaning_vi": "cửa hàng, tiệm",
+    "meaning_vi": "cửa hàng",
     "meaning_en": "Store, Shop",
     "onyomi": [
       "てん"
@@ -6885,7 +6885,7 @@
     "number": 111,
     "kanji": "病",
     "han_viet": "BỆNH",
-    "meaning_vi": "bệnh",
+    "meaning_vi": "bệnh, ốm",
     "meaning_en": "Ill, Sick",
     "onyomi": [
       "びょう",
@@ -6947,7 +6947,7 @@
     "number": 112,
     "kanji": "院",
     "han_viet": "VIỆN",
-    "meaning_vi": "sân",
+    "meaning_vi": "viện, cơ sở y tế hoặc giáo dục",
     "meaning_en": "Inst., Institution, Temple",
     "onyomi": [
       "いん"
@@ -7004,7 +7004,7 @@
     "number": 113,
     "kanji": "休",
     "han_viet": "HƯU",
-    "meaning_vi": "họ [Xiu1]",
+    "meaning_vi": "nghỉ ngơi",
     "meaning_en": "Rest, Day Off, Retire",
     "onyomi": [
       "きゅう"
@@ -7065,7 +7065,7 @@
     "number": 114,
     "kanji": "走",
     "han_viet": "TẨU",
-    "meaning_vi": "đi",
+    "meaning_vi": "chạy",
     "meaning_en": "Run",
     "onyomi": [
       "そう"
@@ -7124,7 +7124,7 @@
     "number": 115,
     "kanji": "起",
     "han_viet": "KHỞI",
-    "meaning_vi": "dậy",
+    "meaning_vi": "thức dậy, khởi đầu",
     "meaning_en": "Rouse, Wake Up, Get Up",
     "onyomi": [
       "き"
@@ -7186,8 +7186,8 @@
     "lesson": 8,
     "number": 116,
     "kanji": "貝",
-    "han_viet": "BUỔI",
-    "meaning_vi": "sò",
+    "han_viet": "BỐI",
+    "meaning_vi": "sò, ốc",
     "meaning_en": "Shellfish",
     "onyomi": [
       "ばい"
@@ -7285,7 +7285,7 @@
     "number": 118,
     "kanji": "売",
     "han_viet": "MẠI",
-    "meaning_vi": "bán, bán hàng",
+    "meaning_vi": "bán",
     "meaning_en": "Sell",
     "onyomi": [
       "ばい"
@@ -7407,7 +7407,7 @@
     "number": 120,
     "kanji": "書",
     "han_viet": "THƯ",
-    "meaning_vi": "viết tắt của 書經|书经[Shu1 jing1]",
+    "meaning_vi": "viết, sách",
     "meaning_en": "Write",
     "onyomi": [
       "しょ"
@@ -7468,7 +7468,7 @@
     "number": 121,
     "kanji": "帰",
     "han_viet": "QUY",
-    "meaning_vi": "về, trở về",
+    "meaning_vi": "trở về",
     "meaning_en": "Homecoming, Arrive At, Lead To",
     "onyomi": [
       "き"
@@ -7530,7 +7530,7 @@
     "number": 122,
     "kanji": "勉",
     "han_viet": "MIỄN",
-    "meaning_vi": "khích lệ",
+    "meaning_vi": "cố gắng, gắng sức",
     "meaning_en": "Exertion, Endeavour, Encourage",
     "onyomi": [
       "べん"
@@ -7608,7 +7608,7 @@
     "number": 124,
     "kanji": "虫",
     "han_viet": "TRÙNG",
-    "meaning_vi": "côn trùng",
+    "meaning_vi": "sâu bọ, côn trùng",
     "meaning_en": "Insect, Bug, Temper",
     "onyomi": [
       "ちゅう",
@@ -7652,8 +7652,8 @@
     "lesson": 8,
     "number": 125,
     "kanji": "強",
-    "han_viet": "CÀNG",
-    "meaning_vi": "họ [Qiang2]",
+    "han_viet": "CƯỜNG",
+    "meaning_vi": "mạnh",
     "meaning_en": "Strong",
     "onyomi": [
       "きょう",
@@ -7722,7 +7722,7 @@
     "number": 126,
     "kanji": "持",
     "han_viet": "TRÌ",
-    "meaning_vi": "cầm",
+    "meaning_vi": "cầm, mang, có",
     "meaning_en": "Hold, Have",
     "onyomi": [
       "じ"
@@ -7788,7 +7788,7 @@
     "number": 127,
     "kanji": "名",
     "han_viet": "DANH",
-    "meaning_vi": "tên",
+    "meaning_vi": "tên, danh tiếng",
     "meaning_en": "Name, Noted, Distinguished",
     "onyomi": [
       "めい",
@@ -7849,7 +7849,7 @@
     "number": 128,
     "kanji": "語",
     "han_viet": "NGỮ",
-    "meaning_vi": "phương ngữ",
+    "meaning_vi": "ngôn ngữ, từ ngữ",
     "meaning_en": "Word, Speech, Language",
     "onyomi": [
       "ご"
@@ -8148,7 +8148,7 @@
     "number": 133,
     "kanji": "朝",
     "han_viet": "TRIỀU",
-    "meaning_vi": "sáng, buổi sáng",
+    "meaning_vi": "buổi sáng, triều đại",
     "meaning_en": "Morning, Dynasty, Regime",
     "onyomi": [
       "ちょう"
@@ -8212,7 +8212,7 @@
     "number": 134,
     "kanji": "昼",
     "han_viet": "TRÚ",
-    "meaning_vi": "trưa, buổi trưa",
+    "meaning_vi": "ban ngày, buổi trưa",
     "meaning_en": "Daytime, Noon",
     "onyomi": [
       "ちゅう"
@@ -8266,7 +8266,7 @@
     "number": 135,
     "kanji": "夕",
     "han_viet": "TỊCH",
-    "meaning_vi": "chạng vạng",
+    "meaning_vi": "chiều tối",
     "meaning_en": "Evening",
     "onyomi": [
       "せき"
@@ -8325,7 +8325,7 @@
     "number": 136,
     "kanji": "方",
     "han_viet": "PHƯƠNG",
-    "meaning_vi": "họ [Fang1]",
+    "meaning_vi": "phương hướng, cách làm",
     "meaning_en": "Direction, Person, Alternative",
     "onyomi": [
       "ほう"
@@ -8391,7 +8391,7 @@
     "number": 137,
     "kanji": "晩",
     "han_viet": "VÃN",
-    "meaning_vi": "buổi tối, ban đêm",
+    "meaning_vi": "buổi tối",
     "meaning_en": "Nightfall, Night",
     "onyomi": [
       "ばん"
@@ -8443,7 +8443,7 @@
     "number": 138,
     "kanji": "夜",
     "han_viet": "DẠ",
-    "meaning_vi": "tối, buổi tối, đêm",
+    "meaning_vi": "đêm",
     "meaning_en": "Night, Evening",
     "onyomi": [
       "や"
@@ -8503,7 +8503,7 @@
     "number": 139,
     "kanji": "心",
     "han_viet": "TÂM",
-    "meaning_vi": "con tim, tấm lòng",
+    "meaning_vi": "trái tim, tâm trí",
     "meaning_en": "Heart, Mind, Spirit",
     "onyomi": [
       "しん"
@@ -8563,7 +8563,7 @@
     "number": 140,
     "kanji": "手",
     "han_viet": "THỦ",
-    "meaning_vi": "tay, bàn tay",
+    "meaning_vi": "bàn tay",
     "meaning_en": "Hand",
     "onyomi": [
       "しゅ",
@@ -8631,7 +8631,7 @@
     "number": 141,
     "kanji": "足",
     "han_viet": "TÚC",
-    "meaning_vi": "chân",
+    "meaning_vi": "chân, đủ",
     "meaning_en": "Leg, Foot, Be Sufficient",
     "onyomi": [
       "そく"
@@ -8698,7 +8698,7 @@
     "number": 142,
     "kanji": "体",
     "han_viet": "THỂ",
-    "meaning_vi": "thân thể, cơ thể",
+    "meaning_vi": "cơ thể",
     "meaning_en": "Body, Substance, Object",
     "onyomi": [
       "たい",
@@ -8764,7 +8764,7 @@
     "number": 143,
     "kanji": "首",
     "han_viet": "THỦ",
-    "meaning_vi": "cổ",
+    "meaning_vi": "cổ, người đứng đầu",
     "meaning_en": "Neck, Counter For Songs And Poems",
     "onyomi": [
       "しゅ"
@@ -8823,7 +8823,7 @@
     "number": 144,
     "kanji": "道",
     "han_viet": "ĐẠO",
-    "meaning_vi": "đường đi, con đường",
+    "meaning_vi": "con đường",
     "meaning_en": "Road-way, Street, District",
     "onyomi": [
       "どう",
@@ -8889,7 +8889,7 @@
     "number": 145,
     "kanji": "山",
     "han_viet": "SƠN",
-    "meaning_vi": "ngọn núi, núi",
+    "meaning_vi": "núi",
     "meaning_en": "Mountain",
     "onyomi": [
       "さん",
@@ -9013,7 +9013,7 @@
     "number": 147,
     "kanji": "林",
     "han_viet": "LÂM",
-    "meaning_vi": "rừng",
+    "meaning_vi": "rừng cây",
     "meaning_en": "Grove, Forest",
     "onyomi": [
       "りん"
@@ -9076,7 +9076,7 @@
     "lesson": 10,
     "number": 148,
     "kanji": "森",
-    "han_viet": "CHÙM",
+    "han_viet": "SÂM",
     "meaning_vi": "rừng rậm",
     "meaning_en": "Forest, Woods",
     "onyomi": [
@@ -9116,7 +9116,7 @@
     "number": 149,
     "kanji": "空",
     "han_viet": "KHÔNG",
-    "meaning_vi": "bầu trời",
+    "meaning_vi": "bầu trời, trống rỗng",
     "meaning_en": "Empty, Sky, Void",
     "onyomi": [
       "くう"
@@ -9251,7 +9251,7 @@
     "number": 151,
     "kanji": "化",
     "han_viet": "HOÁ",
-    "meaning_vi": "biến thể của 花[hua1]",
+    "meaning_vi": "biến đổi",
     "meaning_en": "Change, Take The Form Of, Influence",
     "onyomi": [
       "か",
@@ -9379,7 +9379,7 @@
     "number": 153,
     "kanji": "天",
     "han_viet": "THIÊN",
-    "meaning_vi": "ngày",
+    "meaning_vi": "trời",
     "meaning_en": "Heavens, Sky, Imperial",
     "onyomi": [
       "てん"
@@ -9445,7 +9445,7 @@
     "number": 154,
     "kanji": "赤",
     "han_viet": "XÍCH",
-    "meaning_vi": "đỏ",
+    "meaning_vi": "màu đỏ",
     "meaning_en": "Red",
     "onyomi": [
       "せき",
@@ -9514,7 +9514,7 @@
     "number": 155,
     "kanji": "青",
     "han_viet": "THANH",
-    "meaning_vi": "viết tắt của 青海[Qing1 hai3], tỉnh Thanh Hải",
+    "meaning_vi": "màu xanh lam, xanh lục",
     "meaning_en": "Blue, Green",
     "onyomi": [
       "せい",
@@ -9576,7 +9576,7 @@
     "number": 156,
     "kanji": "白",
     "han_viet": "BẠCH",
-    "meaning_vi": "họ [Bai2]",
+    "meaning_vi": "màu trắng",
     "meaning_en": "White",
     "onyomi": [
       "はく",
@@ -9890,7 +9890,7 @@
     "number": 161,
     "kanji": "料",
     "han_viet": "LIỆU",
-    "meaning_vi": "vật liệu",
+    "meaning_vi": "nguyên liệu, chi phí",
     "meaning_en": "Fee, Materials",
     "onyomi": [
       "りょう"
@@ -9952,7 +9952,7 @@
     "number": 162,
     "kanji": "理",
     "han_viet": "LÍ",
-    "meaning_vi": "kết cấu",
+    "meaning_vi": "lẽ phải, nguyên lý",
     "meaning_en": "Logic, Arrangement, Reason",
     "onyomi": [
       "り"
@@ -10016,7 +10016,7 @@
     "number": 163,
     "kanji": "反",
     "han_viet": "PHẢN",
-    "meaning_vi": "ngược",
+    "meaning_vi": "ngược lại, phản đối",
     "meaning_en": "Anti-",
     "onyomi": [
       "はん",
@@ -10205,7 +10205,7 @@
     "number": 166,
     "kanji": "豚",
     "han_viet": "ĐỒN",
-    "meaning_vi": "heo",
+    "meaning_vi": "lợn, thịt lợn",
     "meaning_en": "Pork, Pig",
     "onyomi": [
       "とん"
@@ -10429,8 +10429,8 @@
     "lesson": 11,
     "number": 170,
     "kanji": "予",
-    "han_viet": "NHỪ",
-    "meaning_vi": "(cổ) tôi",
+    "han_viet": "DƯ, DỰ",
+    "meaning_vi": "trước, dự tính trước",
     "meaning_en": "Beforehand, Previous, Myself",
     "onyomi": [
       "よ",
@@ -10495,7 +10495,7 @@
     "number": 171,
     "kanji": "野",
     "han_viet": "DÃ",
-    "meaning_vi": "biến thể cũ của 野[ye3]",
+    "meaning_vi": "cánh đồng, hoang dã",
     "meaning_en": "Plains, Field, Rustic",
     "onyomi": [
       "や",
@@ -10610,7 +10610,7 @@
     "number": 173,
     "kanji": "切",
     "han_viet": "THIẾT",
-    "meaning_vi": "cắt; thái; khắc",
+    "meaning_vi": "cắt",
     "meaning_en": "Cut, Cutoff, Be Sharp",
     "onyomi": [
       "せつ",
@@ -10684,7 +10684,7 @@
     "number": 174,
     "kanji": "作",
     "han_viet": "TÁC",
-    "meaning_vi": "(hình thức kết hợp) công nhân",
+    "meaning_vi": "làm, tạo ra",
     "meaning_en": "Make, Production, Prepare",
     "onyomi": [
       "さく",
@@ -10750,7 +10750,7 @@
     "lesson": 11,
     "number": 175,
     "kanji": "未",
-    "han_viet": "MÙI",
+    "han_viet": "VỊ",
     "meaning_vi": "chưa",
     "meaning_en": "Un-, Not Yet, Hitherto",
     "onyomi": [
@@ -10813,7 +10813,7 @@
     "number": 176,
     "kanji": "味",
     "han_viet": "VỊ",
-    "meaning_vi": "vị, mùi vị",
+    "meaning_vi": "mùi vị",
     "meaning_en": "Flavor, Taste",
     "onyomi": [
       "み"
@@ -10945,7 +10945,7 @@
     "number": 178,
     "kanji": "楽",
     "han_viet": "LẠC, NHẠC",
-    "meaning_vi": "vui vẻ, âm nhạc",
+    "meaning_vi": "âm nhạc, vui vẻ, thoải mái",
     "meaning_en": "Music, Comfort, Ease",
     "onyomi": [
       "がく",
@@ -11008,7 +11008,7 @@
     "number": 179,
     "kanji": "歌",
     "han_viet": "CA",
-    "meaning_vi": "bài hát",
+    "meaning_vi": "bài hát, hát",
     "meaning_en": "Song, Sing",
     "onyomi": [
       "か"
@@ -11068,7 +11068,7 @@
     "number": 180,
     "kanji": "自",
     "han_viet": "TỰ",
-    "meaning_vi": "(dạng kết hợp) tự; bản thân",
+    "meaning_vi": "bản thân, tự mình",
     "meaning_en": "Oneself",
     "onyomi": [
       "じ",
@@ -11135,7 +11135,7 @@
     "number": 181,
     "kanji": "転",
     "han_viet": "CHUYỂN",
-    "meaning_vi": "chuyển động, xoay",
+    "meaning_vi": "xoay, ngã, chuyển đổi",
     "meaning_en": "Revolve, Turn Around, Change",
     "onyomi": [
       "てん"
@@ -11273,7 +11273,7 @@
     "number": 183,
     "kanji": "写",
     "han_viet": "TẢ",
-    "meaning_vi": "viết",
+    "meaning_vi": "sao chép, chụp ảnh",
     "meaning_en": "Copy, Be Photographed, Describe",
     "onyomi": [
       "しゃ",
@@ -11336,7 +11336,7 @@
     "number": 184,
     "kanji": "真",
     "han_viet": "CHÂN",
-    "meaning_vi": "thật",
+    "meaning_vi": "thật, chân thực",
     "meaning_en": "True, Reality, Buddhist Sect",
     "onyomi": [
       "しん"
@@ -11396,8 +11396,8 @@
     "lesson": 12,
     "number": 185,
     "kanji": "台",
-    "han_viet": "THAI",
-    "meaning_vi": "Đài Loan (viết tắt)",
+    "han_viet": "ĐÀI, THAI",
+    "meaning_vi": "bệ đỡ, đơn vị đếm máy móc và xe cộ",
     "meaning_en": "Pedestal, A Stand, Counter For Machines And Vehicles",
     "onyomi": [
       "だい",
@@ -11457,18 +11457,16 @@
     "book": 1,
     "lesson": 12,
     "number": 186,
-    "kanji": "英",
-    "han_viet": "ANH",
-    "meaning_vi": "Anh (nước)",
-    "meaning_en": "England, English, Hero",
+    "kanji": "央",
+    "han_viet": "ƯƠNG",
+    "meaning_vi": "chính giữa, trung tâm",
+    "meaning_en": "Center, Middle",
     "onyomi": [
-      "えい"
+      "おう"
     ],
-    "kunyomi": [
-      "はなぶさ"
-    ],
-    "strokes": 8,
-    "jlpt": "N4",
+    "kunyomi": [],
+    "strokes": 5,
+    "jlpt": "N2",
     "mnemonic": {
       "image_url": "/images/book1/b1_12_10.png",
       "story": "Người đó đóng vai chính."
@@ -11498,7 +11496,7 @@
     "number": 187,
     "kanji": "映",
     "han_viet": "ÁNH",
-    "meaning_vi": "phản chiếu (ánh sáng)",
+    "meaning_vi": "phản chiếu, chiếu phim",
     "meaning_en": "Reflect, Reflection, Projection",
     "onyomi": [
       "えい"
@@ -11565,7 +11563,7 @@
     "number": 188,
     "kanji": "画",
     "han_viet": "HOẠ",
-    "meaning_vi": "vẽ; tô tranh",
+    "meaning_vi": "bức tranh, nét vẽ",
     "meaning_en": "Brush-stroke, Picture",
     "onyomi": [
       "が",
@@ -11631,7 +11629,7 @@
     "number": 189,
     "kanji": "羊",
     "han_viet": "DƯƠNG",
-    "meaning_vi": "con cừu",
+    "meaning_vi": "cừu",
     "meaning_en": "Sheep",
     "onyomi": [
       "よう"
@@ -11675,7 +11673,7 @@
     "number": 190,
     "kanji": "洋",
     "han_viet": "DƯƠNG",
-    "meaning_vi": "đại dương",
+    "meaning_vi": "đại dương, phương Tây",
     "meaning_en": "Ocean, Sea, Foreign",
     "onyomi": [
       "よう"
@@ -11737,7 +11735,7 @@
     "number": 191,
     "kanji": "服",
     "han_viet": "PHỤC",
-    "meaning_vi": "trang phục, quần áo",
+    "meaning_vi": "quần áo, tuân theo",
     "meaning_en": "Clothing, Admit, Obey",
     "onyomi": [
       "ふく"
@@ -11799,7 +11797,7 @@
     "number": 192,
     "kanji": "着",
     "han_viet": "TRỨ",
-    "meaning_vi": "(cờ) nước đi",
+    "meaning_vi": "mặc, đến nơi",
     "meaning_en": "Don, Arrive, Wear",
     "onyomi": [
       "ちゃく",
@@ -11869,7 +11867,7 @@
     "number": 193,
     "kanji": "家",
     "han_viet": "GIA",
-    "meaning_vi": "nhà",
+    "meaning_vi": "nhà, gia đình",
     "meaning_en": "House, Home, Family",
     "onyomi": [
       "か",
@@ -11935,7 +11933,7 @@
     "lesson": 13,
     "number": 194,
     "kanji": "矢",
-    "han_viet": "NGAO / THỈ",
+    "han_viet": "THỈ",
     "meaning_vi": "mũi tên",
     "meaning_en": "Dart, Arrow",
     "onyomi": [
@@ -11975,7 +11973,7 @@
     "number": 195,
     "kanji": "族",
     "han_viet": "TỘC",
-    "meaning_vi": "chủng tộc",
+    "meaning_vi": "dòng họ, bộ tộc",
     "meaning_en": "Tribe, Family",
     "onyomi": [
       "ぞく"
@@ -12022,7 +12020,7 @@
     "number": 196,
     "kanji": "親",
     "han_viet": "THÂN",
-    "meaning_vi": "ba mẹ, song thân",
+    "meaning_vi": "cha mẹ, thân thiết",
     "meaning_en": "Parent, Intimacy, Relative",
     "onyomi": [
       "しん"
@@ -12089,7 +12087,7 @@
     "number": 197,
     "kanji": "兄",
     "han_viet": "HUYNH",
-    "meaning_vi": "anh trai (tôi)",
+    "meaning_vi": "anh trai",
     "meaning_en": "Elder Brother, Big Brother",
     "onyomi": [
       "けい",
@@ -12133,8 +12131,8 @@
     "lesson": 13,
     "number": 198,
     "kanji": "姉",
-    "han_viet": "CHỊ",
-    "meaning_vi": "chị (tôi)",
+    "han_viet": "TỶ",
+    "meaning_vi": "chị gái",
     "meaning_en": "Elder Sister",
     "onyomi": [
       "し"
@@ -12179,7 +12177,7 @@
     "number": 199,
     "kanji": "弟",
     "han_viet": "ĐỆ",
-    "meaning_vi": "em trai (tôi)",
+    "meaning_vi": "em trai",
     "meaning_en": "Younger Brother, Faithful Service To Elders",
     "onyomi": [
       "てい",
@@ -12225,7 +12223,7 @@
     "number": 200,
     "kanji": "妹",
     "han_viet": "MUỘI",
-    "meaning_vi": "em gái (tôi)",
+    "meaning_vi": "em gái",
     "meaning_en": "Younger Sister",
     "onyomi": [
       "まい"
@@ -12259,7 +12257,7 @@
     "number": 201,
     "kanji": "私",
     "han_viet": "TƯ",
-    "meaning_vi": "tôi",
+    "meaning_vi": "tôi, riêng tư",
     "meaning_en": "Private, I, Me",
     "onyomi": [
       "し"
@@ -12304,7 +12302,7 @@
     "number": 202,
     "kanji": "夫",
     "han_viet": "PHU",
-    "meaning_vi": "chồng tôi",
+    "meaning_vi": "chồng",
     "meaning_en": "Husband, Man",
     "onyomi": [
       "ふ",
@@ -12366,7 +12364,7 @@
     "number": 203,
     "kanji": "妻",
     "han_viet": "THÊ",
-    "meaning_vi": "vợ tôi",
+    "meaning_vi": "vợ",
     "meaning_en": "Wife, Spouse",
     "onyomi": [
       "さい"
@@ -12409,8 +12407,8 @@
     "lesson": 13,
     "number": 204,
     "kanji": "主",
-    "han_viet": "CHÚA",
-    "meaning_vi": "chủ",
+    "han_viet": "CHỦ",
+    "meaning_vi": "chủ, chính yếu",
     "meaning_en": "Lord, Chief, Master",
     "onyomi": [
       "しゅ",
@@ -12478,7 +12476,7 @@
     "number": 205,
     "kanji": "住",
     "han_viet": "TRÚ",
-    "meaning_vi": "sống",
+    "meaning_vi": "ở, cư trú",
     "meaning_en": "Dwell, Reside, Live",
     "onyomi": [
       "じゅう",
@@ -12536,7 +12534,7 @@
     "number": 206,
     "kanji": "糸",
     "han_viet": "MỊCH, TY",
-    "meaning_vi": "chỉ, sợi chỉ",
+    "meaning_vi": "sợi chỉ",
     "meaning_en": "Thread",
     "onyomi": [
       "し"
@@ -12580,7 +12578,7 @@
     "number": 207,
     "kanji": "氏",
     "han_viet": "THỊ",
-    "meaning_vi": "tên thị tộc",
+    "meaning_vi": "họ, dòng họ",
     "meaning_en": "Family Name, Surname, Clan",
     "onyomi": [
       "し"
@@ -12699,7 +12697,7 @@
     "number": 209,
     "kanji": "教",
     "han_viet": "GIÁO",
-    "meaning_vi": "họ [Jiao4]",
+    "meaning_vi": "dạy, chỉ bảo",
     "meaning_en": "Teach, Faith, Doctrine",
     "onyomi": [
       "きょう"
@@ -12769,7 +12767,7 @@
     "number": 210,
     "kanji": "室",
     "han_viet": "THẤT",
-    "meaning_vi": "họ [Shi4]",
+    "meaning_vi": "phòng",
     "meaning_en": "Room, Apartment, Chamber",
     "onyomi": [
       "しつ"
@@ -12884,7 +12882,7 @@
     "number": 212,
     "kanji": "習",
     "han_viet": "TẬP",
-    "meaning_vi": "họ [Xi2]",
+    "meaning_vi": "học, luyện tập",
     "meaning_en": "Learn",
     "onyomi": [
       "しゅう",
@@ -12950,7 +12948,7 @@
     "number": 213,
     "kanji": "漢",
     "han_viet": "HÁN",
-    "meaning_vi": "dân tộc Hán",
+    "meaning_vi": "người Hán, chữ Hán",
     "meaning_en": "Sino-, China",
     "onyomi": [
       "かん"
@@ -12992,7 +12990,7 @@
     "number": 214,
     "kanji": "字",
     "han_viet": "TỰ",
-    "meaning_vi": "chữ",
+    "meaning_vi": "chữ viết",
     "meaning_en": "Character, Letter, Word",
     "onyomi": [
       "じ"
@@ -13058,7 +13056,7 @@
     "number": 215,
     "kanji": "式",
     "han_viet": "THỨC",
-    "meaning_vi": "loại",
+    "meaning_vi": "nghi thức, kiểu, công thức",
     "meaning_en": "Style, Ceremony, Rite",
     "onyomi": [
       "しき"
@@ -13110,7 +13108,7 @@
     "number": 216,
     "kanji": "試",
     "han_viet": "THÍ",
-    "meaning_vi": "thử",
+    "meaning_vi": "thử, thi",
     "meaning_en": "Test, Try, Attempt",
     "onyomi": [
       "し"
@@ -13165,7 +13163,7 @@
     "number": 217,
     "kanji": "験",
     "han_viet": "NGHIỆM",
-    "meaning_vi": "thử nghiệm, kỳ thi",
+    "meaning_vi": "kiểm nghiệm, trải nghiệm",
     "meaning_en": "Verification, Effect, Testing",
     "onyomi": [
       "けん",
@@ -13218,7 +13216,7 @@
     "number": 218,
     "kanji": "宿",
     "han_viet": "TÚC",
-    "meaning_vi": "biến thể cũ của 宿[su4]",
+    "meaning_vi": "chỗ trọ, trọ lại",
     "meaning_en": "Inn, Lodging, Relay Station",
     "onyomi": [
       "しゅく"
@@ -13274,7 +13272,7 @@
     "number": 219,
     "kanji": "題",
     "han_viet": "ĐỀ",
-    "meaning_vi": "chủ đề, đề bài",
+    "meaning_vi": "đề bài, chủ đề",
     "meaning_en": "Topic, Subject",
     "onyomi": [
       "だい"
@@ -13336,7 +13334,7 @@
     "number": 220,
     "kanji": "文",
     "han_viet": "VĂN",
-    "meaning_vi": "họ [Wen2]",
+    "meaning_vi": "câu văn, văn chương",
     "meaning_en": "Sentence, Literature, Style",
     "onyomi": [
       "ぶん",
@@ -13402,7 +13400,7 @@
     "number": 221,
     "kanji": "英",
     "han_viet": "ANH",
-    "meaning_vi": "Anh (nước)",
+    "meaning_vi": "nước Anh, tiếng Anh, tài giỏi",
     "meaning_en": "England, English, Hero",
     "onyomi": [
       "えい"
@@ -13456,7 +13454,7 @@
     "number": 222,
     "kanji": "質",
     "han_viet": "CHẤT",
-    "meaning_vi": "tính cách",
+    "meaning_vi": "chất lượng, bản chất, chất vấn",
     "meaning_en": "Substance, Quality, Matter",
     "onyomi": [
       "しつ",
@@ -13586,7 +13584,7 @@
     "number": 224,
     "kanji": "説",
     "han_viet": "THUYẾT",
-    "meaning_vi": "thuyết phục",
+    "meaning_vi": "giải thích, học thuyết",
     "meaning_en": "Opinion, Theory, Explanation",
     "onyomi": [
       "せつ",
@@ -13776,7 +13774,7 @@
     "number": 227,
     "kanji": "者",
     "han_viet": "GIẢ",
-    "meaning_vi": "người (học giả, tác giả)",
+    "meaning_vi": "người",
     "meaning_en": "Someone, Person",
     "onyomi": [
       "しゃ"
@@ -13840,7 +13838,7 @@
     "number": 228,
     "kanji": "暑",
     "han_viet": "THỬ",
-    "meaning_vi": "nóng, oi bức",
+    "meaning_vi": "nóng bức",
     "meaning_en": "Sultry, Hot, Summer Heat",
     "onyomi": [
       "しょ"
@@ -13889,7 +13887,7 @@
     "number": 229,
     "kanji": "寒",
     "han_viet": "HÀN",
-    "meaning_vi": "lạnh",
+    "meaning_vi": "lạnh, rét",
     "meaning_en": "Cold",
     "onyomi": [
       "かん"
@@ -13938,7 +13936,7 @@
     "number": 230,
     "kanji": "重",
     "han_viet": "TRỌNG",
-    "meaning_vi": "lặp lại",
+    "meaning_vi": "nặng, chồng lên nhau",
     "meaning_en": "Heavy, Important, Esteem",
     "onyomi": [
       "じゅう",
@@ -14004,7 +14002,7 @@
     "number": 231,
     "kanji": "軽",
     "han_viet": "KHINH",
-    "meaning_vi": "nhẹ, nhẹ nhàng",
+    "meaning_vi": "nhẹ",
     "meaning_en": "Lightly, Trifling, Unimportant",
     "onyomi": [
       "けい",
@@ -14066,7 +14064,7 @@
     "lesson": 15,
     "number": 232,
     "kanji": "低",
-    "han_viet": "ĐÂY",
+    "han_viet": "ĐÊ",
     "meaning_vi": "thấp",
     "meaning_en": "Lower, Short, Humble",
     "onyomi": [
@@ -14123,7 +14121,7 @@
     "number": 233,
     "kanji": "弱",
     "han_viet": "NHƯỢC",
-    "meaning_vi": "yếu; yếu ớt",
+    "meaning_vi": "yếu",
     "meaning_en": "Weak, Frail",
     "onyomi": [
       "じゃく"
@@ -14253,7 +14251,7 @@
     "number": 235,
     "kanji": "暗",
     "han_viet": "ÁM",
-    "meaning_vi": "biến thể của 暗[an4]",
+    "meaning_vi": "tối, thiếu ánh sáng",
     "meaning_en": "Darkness, Disappear, Shade",
     "onyomi": [
       "あん"
@@ -14304,7 +14302,7 @@
     "number": 236,
     "kanji": "太",
     "han_viet": "THÁI",
-    "meaning_vi": "cao nhất",
+    "meaning_vi": "to, mập",
     "meaning_en": "Plump, Thick, Big Around",
     "onyomi": [
       "たい",
@@ -14545,7 +14543,7 @@
     "number": 240,
     "kanji": "風",
     "han_viet": "PHONG",
-    "meaning_vi": "gió",
+    "meaning_vi": "gió, phong cách",
     "meaning_en": "Wind, Air, Style",
     "onyomi": [
       "ふう",
@@ -14612,7 +14610,7 @@
     "number": 241,
     "kanji": "運",
     "han_viet": "VẬN",
-    "meaning_vi": "di chuyển",
+    "meaning_vi": "vận chuyển, vận may",
     "meaning_en": "Carry, Luck, Destiny",
     "onyomi": [
       "うん"
@@ -14676,7 +14674,7 @@
     "number": 242,
     "kanji": "動",
     "han_viet": "ĐỘNG",
-    "meaning_vi": "(cái gì đó) di chuyển",
+    "meaning_vi": "di chuyển, chuyển động",
     "meaning_en": "Move, Motion, Change",
     "onyomi": [
       "どう"
@@ -14741,7 +14739,7 @@
     "number": 243,
     "kanji": "止",
     "han_viet": "CHỈ",
-    "meaning_vi": "dừng",
+    "meaning_vi": "dừng lại",
     "meaning_en": "Stop, Halt",
     "onyomi": [
       "し"
@@ -14818,7 +14816,7 @@
     "number": 244,
     "kanji": "歩",
     "han_viet": "BỘ",
-    "meaning_vi": "đi bộ, bước đi",
+    "meaning_vi": "đi bộ, bước chân",
     "meaning_en": "Walk, Counter For Steps",
     "onyomi": [
       "ほ",
@@ -14885,7 +14883,7 @@
     "number": 245,
     "kanji": "使",
     "han_viet": "SỨ",
-    "meaning_vi": "khiến",
+    "meaning_vi": "sử dụng, sai khiến",
     "meaning_en": "Use, Send On A Mission, Order",
     "onyomi": [
       "し"
@@ -14947,7 +14945,7 @@
     "number": 246,
     "kanji": "送",
     "han_viet": "TỐNG",
-    "meaning_vi": "gửi; giao; truyền",
+    "meaning_vi": "gửi, tiễn",
     "meaning_en": "Escort, Send",
     "onyomi": [
       "そう"
@@ -15011,7 +15009,7 @@
     "number": 247,
     "kanji": "洗",
     "han_viet": "TẨY",
-    "meaning_vi": "rửa; tắm",
+    "meaning_vi": "rửa, giặt",
     "meaning_en": "Wash, Inquire Into, Probe",
     "onyomi": [
       "せん"
@@ -15065,7 +15063,7 @@
     "number": 248,
     "kanji": "急",
     "han_viet": "CẤP",
-    "meaning_vi": "khẩn cấp",
+    "meaning_vi": "gấp, đột ngột",
     "meaning_en": "Hurry, Emergency, Sudden",
     "onyomi": [
       "きゅう"
@@ -15131,7 +15129,7 @@
     "number": 249,
     "kanji": "開",
     "han_viet": "KHAI",
-    "meaning_vi": "mở (ngoại động từ hoặc nội động từ)",
+    "meaning_vi": "mở",
     "meaning_en": "Open, Unfold, Unseal",
     "onyomi": [
       "かい"
@@ -15258,7 +15256,7 @@
     "number": 251,
     "kanji": "押",
     "han_viet": "ÁP",
-    "meaning_vi": "cầm cố",
+    "meaning_vi": "đẩy, ấn",
     "meaning_en": "Push, Stop, Check",
     "onyomi": [
       "おう"
@@ -15311,7 +15309,7 @@
     "number": 252,
     "kanji": "引",
     "han_viet": "DẪN",
-    "meaning_vi": "kéo (ví dụ: dây cung)",
+    "meaning_vi": "kéo, rút",
     "meaning_en": "Pull, Tug, Jerk",
     "onyomi": [
       "いん"
@@ -15379,7 +15377,7 @@
     "number": 253,
     "kanji": "思",
     "han_viet": "TƯ",
-    "meaning_vi": "suy nghĩ",
+    "meaning_vi": "nghĩ, nhớ",
     "meaning_en": "Think",
     "onyomi": [
       "し"
@@ -15505,7 +15503,7 @@
     "number": 255,
     "kanji": "考",
     "han_viet": "KHẢO",
-    "meaning_vi": "đánh",
+    "meaning_vi": "suy nghĩ, cân nhắc",
     "meaning_en": "Consider, Think Over",
     "onyomi": [
       "こう"
@@ -15564,8 +15562,8 @@
     "lesson": 16,
     "number": 256,
     "kanji": "死",
-    "han_viet": "PHƠI / TỬ",
-    "meaning_vi": "chết",
+    "han_viet": "TỬ",
+    "meaning_vi": "chết, cái chết",
     "meaning_en": "Death, Die",
     "onyomi": [
       "し"
@@ -15630,7 +15628,7 @@
     "number": 257,
     "kanji": "医",
     "han_viet": "Y",
-    "meaning_vi": "y học",
+    "meaning_vi": "y học, chữa bệnh, bác sĩ",
     "meaning_en": "Doctor, Medicine",
     "onyomi": [
       "い"
@@ -15821,7 +15819,7 @@
     "number": 260,
     "kanji": "石",
     "han_viet": "THẠCH",
-    "meaning_vi": "đá, hòn đá",
+    "meaning_vi": "đá",
     "meaning_en": "Stone",
     "onyomi": [
       "せき",
@@ -15876,8 +15874,8 @@
     "lesson": 17,
     "number": 261,
     "kanji": "研",
-    "han_viet": "KHĂN / NGHIÊN",
-    "meaning_vi": "nghiền",
+    "han_viet": "NGHIÊN",
+    "meaning_vi": "mài, nghiên cứu",
     "meaning_en": "Polish, Study Of, Sharpen",
     "onyomi": [
       "けん"
@@ -15931,7 +15929,7 @@
     "number": 262,
     "kanji": "究",
     "han_viet": "CỨU",
-    "meaning_vi": "rốt cuộc",
+    "meaning_vi": "nghiên cứu, tìm hiểu đến cùng",
     "meaning_en": "Research, Study",
     "onyomi": [
       "きゅう",
@@ -15991,7 +15989,7 @@
     "number": 263,
     "kanji": "留",
     "han_viet": "LƯU",
-    "meaning_vi": "biến thể cũ của 留[liu2]",
+    "meaning_vi": "giữ lại, ở lại",
     "meaning_en": "Detain, Fasten, Halt",
     "onyomi": [
       "りゅう",
@@ -16050,7 +16048,7 @@
     "number": 264,
     "kanji": "有",
     "han_viet": "HỮU",
-    "meaning_vi": "có; có (gì đó)",
+    "meaning_vi": "có, sở hữu",
     "meaning_en": "Possess, Have, Exist",
     "onyomi": [
       "ゆう",
@@ -16115,7 +16113,7 @@
     "number": 265,
     "kanji": "産",
     "han_viet": "SẢN",
-    "meaning_vi": "biến thể Nhật Bản của 產|产",
+    "meaning_vi": "sinh ra, sản xuất",
     "meaning_en": "Products, Bear, Give Birth",
     "onyomi": [
       "さん"
@@ -16182,7 +16180,7 @@
     "number": 266,
     "kanji": "業",
     "han_viet": "NGHIỆP",
-    "meaning_vi": "họ [Ye4]",
+    "meaning_vi": "nghề nghiệp, công việc",
     "meaning_en": "Business, Vocation, Arts",
     "onyomi": [
       "ぎょう",
@@ -16360,7 +16358,7 @@
     "number": 269,
     "kanji": "員",
     "han_viet": "VIÊN",
-    "meaning_vi": "(hình thức kết hợp) người tham gia một lĩnh vực hoạt động nhất định",
+    "meaning_vi": "thành viên, nhân viên",
     "meaning_en": "Employee, Member, Number",
     "onyomi": [
       "いん"
@@ -16422,7 +16420,7 @@
     "number": 270,
     "kanji": "士",
     "han_viet": "SĨ",
-    "meaning_vi": "họ [Shi4]",
+    "meaning_vi": "người có chuyên môn, võ sĩ",
     "meaning_en": "Gentleman, Scholar, Samurai",
     "onyomi": [
       "し"
@@ -16486,7 +16484,7 @@
     "number": 271,
     "kanji": "仕",
     "han_viet": "SĨ",
-    "meaning_vi": "làm quan",
+    "meaning_vi": "làm việc, phục vụ",
     "meaning_en": "Attend, Doing, Official",
     "onyomi": [
       "し",
@@ -16546,7 +16544,7 @@
     "number": 272,
     "kanji": "事",
     "han_viet": "SỰ",
-    "meaning_vi": "điều, chuyện, việc",
+    "meaning_vi": "việc, sự việc",
     "meaning_en": "Matter, Thing, Fact",
     "onyomi": [
       "じ",
@@ -16613,7 +16611,7 @@
     "number": 273,
     "kanji": "図",
     "han_viet": "ĐỒ",
-    "meaning_vi": "bản đồ, hình vẽ",
+    "meaning_vi": "hình vẽ, sơ đồ, bản đồ",
     "meaning_en": "Map, Drawing, Plan",
     "onyomi": [
       "ず",
@@ -16674,7 +16672,7 @@
     "number": 274,
     "kanji": "官",
     "han_viet": "QUAN",
-    "meaning_vi": "họ [Guan1]",
+    "meaning_vi": "quan chức, cơ quan nhà nước",
     "meaning_en": "Bureaucrat, The Government, Organ",
     "onyomi": [
       "かん"
@@ -16731,7 +16729,7 @@
     "number": 275,
     "kanji": "館",
     "han_viet": "QUÁN",
-    "meaning_vi": "biến thể của 館|馆[guan3]",
+    "meaning_vi": "tòa nhà, hội quán",
     "meaning_en": "Building, Mansion, Large Building",
     "onyomi": [
       "かん"
@@ -16851,7 +16849,7 @@
     "number": 277,
     "kanji": "借",
     "han_viet": "TÁ",
-    "meaning_vi": "mượn",
+    "meaning_vi": "mượn, thuê",
     "meaning_en": "Borrow, Rent",
     "onyomi": [
       "しゃく"
@@ -16900,7 +16898,7 @@
     "number": 278,
     "kanji": "代",
     "han_viet": "ĐẠI",
-    "meaning_vi": "thay thế",
+    "meaning_vi": "thay thế, thời đại, tiền phải trả",
     "meaning_en": "Substitute, Change, Convert",
     "onyomi": [
       "だい",
@@ -17024,7 +17022,7 @@
     "number": 280,
     "kanji": "地",
     "han_viet": "ĐỊA",
-    "meaning_vi": "trợ từ kết cấu: dùng trước động từ hoặc tính từ, liên kết với trạng ngữ bổ nghĩa đứng trước",
+    "meaning_vi": "đất, vùng đất",
     "meaning_en": "Ground, Earth",
     "onyomi": [
       "ち",
@@ -17087,7 +17085,7 @@
     "number": 281,
     "kanji": "世",
     "han_viet": "THẾ",
-    "meaning_vi": "họ [Shi4]",
+    "meaning_vi": "thế giới, thế hệ",
     "meaning_en": "Generation, World, Society",
     "onyomi": [
       "せい",
@@ -17153,7 +17151,7 @@
     "number": 282,
     "kanji": "界",
     "han_viet": "GIỚI",
-    "meaning_vi": "(hình thức kết hợp) ranh giới; biên giới",
+    "meaning_vi": "ranh giới, thế giới",
     "meaning_en": "World, Boundary",
     "onyomi": [
       "かい"
@@ -17205,7 +17203,7 @@
     "number": 283,
     "kanji": "度",
     "han_viet": "ĐỘ",
-    "meaning_vi": "vượt qua",
+    "meaning_vi": "mức độ, số lần",
     "meaning_en": "Degrees, Occurrence, Time",
     "onyomi": [
       "ど",
@@ -17272,7 +17270,7 @@
     "number": 284,
     "kanji": "回",
     "han_viet": "HỒI",
-    "meaning_vi": "xoay vòng",
+    "meaning_vi": "lần, vòng, quay",
     "meaning_en": "-times, Round, Game",
     "onyomi": [
       "かい",
@@ -17345,7 +17343,7 @@
     "number": 285,
     "kanji": "用",
     "han_viet": "DỤNG",
-    "meaning_vi": "sử dụng",
+    "meaning_vi": "dùng, công dụng, việc cần làm",
     "meaning_en": "Utilize, Business, Service",
     "onyomi": [
       "よう"
@@ -17409,7 +17407,7 @@
     "number": 286,
     "kanji": "民",
     "han_viet": "DÂN",
-    "meaning_vi": "họ [Min2]",
+    "meaning_vi": "người dân",
     "meaning_en": "People, Nation, Subjects",
     "onyomi": [
       "みん"
@@ -17473,7 +17471,7 @@
     "number": 287,
     "kanji": "注",
     "han_viet": "CHÚ",
-    "meaning_vi": "tiêm",
+    "meaning_vi": "rót, dồn sự chú ý, chú thích",
     "meaning_en": "Pour, Irrigate, Shed (tears)",
     "onyomi": [
       "ちゅう"
@@ -17534,7 +17532,7 @@
     "number": 288,
     "kanji": "意",
     "han_viet": "Ý",
-    "meaning_vi": "Ý; tiếng Ý (viết tắt của 意大利[Yi4 da4 li4])",
+    "meaning_vi": "ý nghĩ, ý định",
     "meaning_en": "Idea, Mind, Heart",
     "onyomi": [
       "い"
@@ -17596,7 +17594,7 @@
     "number": 289,
     "kanji": "頭",
     "han_viet": "ĐẦU",
-    "meaning_vi": "đầu, đầu tóc, phần đầu",
+    "meaning_vi": "đầu",
     "meaning_en": "Head, Counter For Large Animals",
     "onyomi": [
       "とう",
@@ -17665,7 +17663,7 @@
     "number": 290,
     "kanji": "顔",
     "han_viet": "NHAN",
-    "meaning_vi": "mặt, khuôn mặt",
+    "meaning_vi": "khuôn mặt",
     "meaning_en": "Face, Expression",
     "onyomi": [
       "がん"
@@ -17714,7 +17712,7 @@
     "number": 291,
     "kanji": "声",
     "han_viet": "THANH",
-    "meaning_vi": "tiếng; giọng nói",
+    "meaning_vi": "tiếng, giọng nói",
     "meaning_en": "Voice",
     "onyomi": [
       "せい",
@@ -17831,8 +17829,8 @@
     "lesson": 19,
     "number": 293,
     "kanji": "別",
-    "han_viet": "BIẾT",
-    "meaning_vi": "họ [Bie2]",
+    "han_viet": "BIỆT",
+    "meaning_vi": "riêng, tách biệt",
     "meaning_en": "Separate, Branch Off, Diverge",
     "onyomi": [
       "べつ"
@@ -17897,7 +17895,7 @@
     "number": 294,
     "kanji": "竹",
     "han_viet": "TRÚC",
-    "meaning_vi": "tre, cây tre",
+    "meaning_vi": "tre",
     "meaning_en": "Bamboo",
     "onyomi": [
       "ちく"
@@ -17936,7 +17934,7 @@
     "number": 295,
     "kanji": "合",
     "han_viet": "HỢP",
-    "meaning_vi": "100 ml",
+    "meaning_vi": "hợp, vừa khớp, kết hợp",
     "meaning_en": "Fit, Suit, Join",
     "onyomi": [
       "ごう",
@@ -18010,7 +18008,7 @@
     "number": 296,
     "kanji": "答",
     "han_viet": "ĐÁP",
-    "meaning_vi": "hình thức gắn liền có nghĩa giống như từ tự do 答[da2], dùng trong 答應|答应[da1 ying5], 答理[da1 li5] vv",
+    "meaning_vi": "trả lời, đáp án",
     "meaning_en": "Solution, Answer",
     "onyomi": [
       "とう"
@@ -18065,7 +18063,7 @@
     "number": 297,
     "kanji": "正",
     "han_viet": "CHÍNH",
-    "meaning_vi": "tháng đầu tiên của năm âm lịch",
+    "meaning_vi": "đúng, ngay thẳng",
     "meaning_en": "Correct, Justice, Righteous",
     "onyomi": [
       "せい",
@@ -18133,7 +18131,7 @@
     "number": 298,
     "kanji": "同",
     "han_viet": "ĐỒNG",
-    "meaning_vi": "giống",
+    "meaning_vi": "giống nhau, cùng",
     "meaning_en": "Same, Agree, Equal",
     "onyomi": [
       "どう"
@@ -18191,8 +18189,8 @@
     "lesson": 19,
     "number": 299,
     "kanji": "計",
-    "han_viet": "KỂ",
-    "meaning_vi": "họ [Ji4]",
+    "han_viet": "KẾ",
+    "meaning_vi": "tính toán, đo, lập kế hoạch",
     "meaning_en": "Plot, Plan, Scheme",
     "onyomi": [
       "けい"
@@ -18257,7 +18255,7 @@
     "number": 300,
     "kanji": "京",
     "han_viet": "KINH",
-    "meaning_vi": "họ [Jing1]",
+    "meaning_vi": "kinh đô",
     "meaning_en": "Capital, 10**16",
     "onyomi": [
       "きょう",
@@ -18308,7 +18306,7 @@
     "number": 301,
     "kanji": "集",
     "han_viet": "TẬP",
-    "meaning_vi": "tập hợp",
+    "meaning_vi": "tập hợp, thu thập",
     "meaning_en": "Gather, Meet, Congregate",
     "onyomi": [
       "しゅう"
@@ -18369,7 +18367,7 @@
     "number": 302,
     "kanji": "不",
     "han_viet": "BẤT",
-    "meaning_vi": "không; không phải",
+    "meaning_vi": "không, chẳng",
     "meaning_en": "Negative, Non-, Bad",
     "onyomi": [
       "ふ",
@@ -18432,7 +18430,7 @@
     "number": 303,
     "kanji": "便",
     "han_viet": "TIỆN",
-    "meaning_vi": "đơn giản",
+    "meaning_vi": "thuận tiện, thư từ, chuyến xe",
     "meaning_en": "Convenience, Facility, Excrement",
     "onyomi": [
       "べん",
@@ -18502,7 +18500,7 @@
     "number": 304,
     "kanji": "以",
     "han_viet": "DĨ",
-    "meaning_vi": "lấy làm mốc (trở lên, trở xuống)",
+    "meaning_vi": "dùng, lấy làm mốc",
     "meaning_en": "By Means Of, Because, In View Of",
     "onyomi": [
       "い"
@@ -18561,7 +18559,7 @@
     "number": 305,
     "kanji": "場",
     "han_viet": "TRƯỜNG",
-    "meaning_vi": "sân phơi",
+    "meaning_vi": "nơi, chỗ",
     "meaning_en": "Location, Place",
     "onyomi": [
       "じょう",
@@ -18626,7 +18624,7 @@
     "number": 306,
     "kanji": "戸",
     "han_viet": "HỘ",
-    "meaning_vi": "cửa",
+    "meaning_vi": "cửa, hộ gia đình",
     "meaning_en": "Door, Counter For Houses, Door Radical (no. 63)",
     "onyomi": [
       "こ"
@@ -18684,8 +18682,8 @@
     "lesson": 20,
     "number": 307,
     "kanji": "所",
-    "han_viet": "SỠ",
-    "meaning_vi": "thực ra",
+    "han_viet": "SỞ",
+    "meaning_vi": "nơi, chỗ",
     "meaning_en": "Place, Extent",
     "onyomi": [
       "しょ"
@@ -18747,7 +18745,7 @@
     "number": 308,
     "kanji": "屋",
     "han_viet": "ỐC",
-    "meaning_vi": "(hình thức kết hợp) nhà",
+    "meaning_vi": "nhà, cửa hàng",
     "meaning_en": "Roof, House, Shop",
     "onyomi": [
       "おく"
@@ -18811,7 +18809,7 @@
     "number": 309,
     "kanji": "堂",
     "han_viet": "ĐƯỜNG",
-    "meaning_vi": "(chính) sảnh",
+    "meaning_vi": "gian nhà lớn, hội trường",
     "meaning_en": "Public Chamber, Hall",
     "onyomi": [
       "どう"
@@ -18858,7 +18856,7 @@
     "number": 310,
     "kanji": "都",
     "han_viet": "ĐÔ",
-    "meaning_vi": "họ [Du1]",
+    "meaning_vi": "thủ đô, đô thị",
     "meaning_en": "Metropolis, Capital, All",
     "onyomi": [
       "と",
@@ -18918,7 +18916,7 @@
     "number": 311,
     "kanji": "県",
     "han_viet": "HUYỆN",
-    "meaning_vi": "tỉnh (của Nhật)",
+    "meaning_vi": "tỉnh",
     "meaning_en": "Prefecture",
     "onyomi": [
       "けん"
@@ -18967,7 +18965,7 @@
     "number": 312,
     "kanji": "区",
     "han_viet": "KHU",
-    "meaning_vi": "họ [Ou1]",
+    "meaning_vi": "khu vực, quận",
     "meaning_en": "Ward, District",
     "onyomi": [
       "く",
@@ -19075,7 +19073,7 @@
     "number": 314,
     "kanji": "発",
     "han_viet": "PHÁT",
-    "meaning_vi": "xuất phát, phát âm",
+    "meaning_vi": "xuất phát, phát ra",
     "meaning_en": "Departure, Discharge, Publish",
     "onyomi": [
       "はつ",
@@ -19144,7 +19142,7 @@
     "number": 315,
     "kanji": "建",
     "han_viet": "KIẾN",
-    "meaning_vi": "thiết lập",
+    "meaning_vi": "xây dựng",
     "meaning_en": "Build",
     "onyomi": [
       "けん",
@@ -19212,7 +19210,7 @@
     "number": 316,
     "kanji": "物",
     "han_viet": "VẬT",
-    "meaning_vi": "đồ vật, vật",
+    "meaning_vi": "vật, đồ vật",
     "meaning_en": "Thing, Object, Matter",
     "onyomi": [
       "ぶつ",
@@ -19283,7 +19281,7 @@
     "number": 317,
     "kanji": "品",
     "han_viet": "PHẨM",
-    "meaning_vi": "(hình thức kết hợp) hàng hóa; sản phẩm; hàng",
+    "meaning_vi": "hàng hóa, phẩm chất",
     "meaning_en": "Goods, Refinement, Dignity",
     "onyomi": [
       "ひん",
@@ -19348,7 +19346,7 @@
     "number": 318,
     "kanji": "旅",
     "han_viet": "LỮ",
-    "meaning_vi": "chuyến đi",
+    "meaning_vi": "chuyến đi, du lịch",
     "meaning_en": "Trip, Travel",
     "onyomi": [
       "りょ"
@@ -19402,7 +19400,7 @@
     "number": 319,
     "kanji": "通",
     "han_viet": "THÔNG",
-    "meaning_vi": "đi qua",
+    "meaning_vi": "đi qua, thông suốt",
     "meaning_en": "Traffic, Pass Through, Avenue",
     "onyomi": [
       "つう",
@@ -19474,7 +19472,7 @@
     "number": 320,
     "kanji": "進",
     "han_viet": "TIẾN",
-    "meaning_vi": "tiến lên",
+    "meaning_vi": "tiến lên, tiến bộ",
     "meaning_en": "Advance, Proceed, Progress",
     "onyomi": [
       "しん"
@@ -19534,7 +19532,7 @@
     "number": 321,
     "kanji": "丸",
     "han_viet": "HOÀN",
-    "meaning_vi": "quả cầu",
+    "meaning_vi": "tròn, viên",
     "meaning_en": "Round, Full (month), Perfection",
     "onyomi": [
       "がん"
@@ -19580,7 +19578,7 @@
     "number": 322,
     "kanji": "熱",
     "han_viet": "NHIỆT",
-    "meaning_vi": "hâm nóng",
+    "meaning_vi": "nóng, nhiệt, sốt",
     "meaning_en": "Heat, Temperature, Fever",
     "onyomi": [
       "ねつ"
@@ -19643,8 +19641,8 @@
     "lesson": 21,
     "number": 323,
     "kanji": "冷",
-    "han_viet": "LẠNH",
-    "meaning_vi": "họ [Leng3]",
+    "han_viet": "LÃNH",
+    "meaning_vi": "lạnh, nguội",
     "meaning_en": "Cool, Cold (beer, Person), Chill",
     "onyomi": [
       "れい"
@@ -19714,8 +19712,8 @@
     "lesson": 21,
     "number": 324,
     "kanji": "甘",
-    "han_viet": "BẢ / CAM",
-    "meaning_vi": "họ [Gan1]",
+    "han_viet": "CAM",
+    "meaning_vi": "ngọt, nuông chiều",
     "meaning_en": "Sweet, Coax, Pamper",
     "onyomi": [
       "かん"
@@ -19762,7 +19760,7 @@
     "number": 325,
     "kanji": "汚",
     "han_viet": "Ô",
-    "meaning_vi": "biến thể của 污[wu1]",
+    "meaning_vi": "bẩn, làm bẩn",
     "meaning_en": "Dirty, Pollute, Disgrace",
     "onyomi": [
       "お"
@@ -19826,7 +19824,7 @@
     "number": 326,
     "kanji": "果",
     "han_viet": "QUẢ",
-    "meaning_vi": "trái cây",
+    "meaning_vi": "quả, kết quả",
     "meaning_en": "Fruit, Reward, Carry Out",
     "onyomi": [
       "か"
@@ -19885,7 +19883,7 @@
     "number": 327,
     "kanji": "卵",
     "han_viet": "NOÃN",
-    "meaning_vi": "trứng; quả trứng",
+    "meaning_vi": "trứng",
     "meaning_en": "Egg, Ovum, Spawn",
     "onyomi": [
       "らん"
@@ -19929,7 +19927,7 @@
     "number": 328,
     "kanji": "皿",
     "han_viet": "MÃNH",
-    "meaning_vi": "(hình vị hạn chế) đĩa; đồ chứa; vật chứa nông",
+    "meaning_vi": "đĩa",
     "meaning_en": "Dish, A Helping, Plate",
     "onyomi": [
       "べい"
@@ -20092,7 +20090,7 @@
     "number": 331,
     "kanji": "付",
     "han_viet": "PHÓ",
-    "meaning_vi": "họ [Fu4]",
+    "meaning_vi": "gắn, đính kèm",
     "meaning_en": "Adhere, Attach, Refer To",
     "onyomi": [
       "ふ"
@@ -20170,7 +20168,7 @@
     "number": 332,
     "kanji": "片",
     "han_viet": "PHIẾN",
-    "meaning_vi": "đĩa",
+    "meaning_vi": "một bên, một mảnh",
     "meaning_en": "One-sided, Leaf, Sheet",
     "onyomi": [
       "へん"
@@ -20293,7 +20291,7 @@
     "number": 334,
     "kanji": "消",
     "han_viet": "TIÊU",
-    "meaning_vi": "giảm bớt; lắng xuống",
+    "meaning_vi": "tắt, xóa, biến mất",
     "meaning_en": "Extinguish, Blow Out, Turn Off",
     "onyomi": [
       "しょう"
@@ -20348,7 +20346,7 @@
     "number": 335,
     "kanji": "固",
     "han_viet": "CỐ",
-    "meaning_vi": "cứng",
+    "meaning_vi": "cứng, chắc",
     "meaning_en": "Harden, Set, Clot",
     "onyomi": [
       "こ"
@@ -20405,7 +20403,7 @@
     "number": 336,
     "kanji": "個",
     "han_viet": "CÁ",
-    "meaning_vi": "dùng trong 自個兒|自个儿[zi4 ge3 r5]",
+    "meaning_vi": "cá thể, cái (đơn vị đếm)",
     "meaning_en": "Individual, Counter For Articles",
     "onyomi": [
       "こ",
@@ -20463,7 +20461,7 @@
     "number": 337,
     "kanji": "笑",
     "han_viet": "TIẾU",
-    "meaning_vi": "cười, mỉm cười",
+    "meaning_vi": "cười",
     "meaning_en": "Laugh",
     "onyomi": [
       "しょう"
@@ -20518,7 +20516,7 @@
     "number": 338,
     "kanji": "泣",
     "han_viet": "KHẮP",
-    "meaning_vi": "khóc nức nở",
+    "meaning_vi": "khóc",
     "meaning_en": "Cry, Weep, Moan",
     "onyomi": [
       "きゅう"
@@ -20567,7 +20565,7 @@
     "number": 339,
     "kanji": "怒",
     "han_viet": "NỘ",
-    "meaning_vi": "tức giận",
+    "meaning_vi": "giận dữ",
     "meaning_en": "Angry, Be Offended",
     "onyomi": [
       "ど",
@@ -20608,7 +20606,7 @@
     "number": 340,
     "kanji": "幸",
     "han_viet": "HÃNH",
-    "meaning_vi": "được tin cậy",
+    "meaning_vi": "hạnh phúc, may mắn",
     "meaning_en": "Happiness, Blessing, Fortune",
     "onyomi": [
       "こう"
@@ -20664,7 +20662,7 @@
     "number": 341,
     "kanji": "悲",
     "han_viet": "BI",
-    "meaning_vi": "buồn",
+    "meaning_vi": "buồn, đau buồn",
     "meaning_en": "Grieve, Sad, Deplore",
     "onyomi": [
       "ひ"
@@ -20714,7 +20712,7 @@
     "number": 342,
     "kanji": "苦",
     "han_viet": "KHỔ",
-    "meaning_vi": "đắng",
+    "meaning_vi": "đắng, đau khổ",
     "meaning_en": "Suffering, Trial, Worry",
     "onyomi": [
       "く"
@@ -20840,7 +20838,7 @@
     "number": 344,
     "kanji": "恥",
     "han_viet": "SỈ",
-    "meaning_vi": "xấu hổ, ngượng",
+    "meaning_vi": "xấu hổ",
     "meaning_en": "Shame, Dishonor",
     "onyomi": [
       "ち"
@@ -20897,7 +20895,7 @@
     "number": 345,
     "kanji": "配",
     "han_viet": "PHỐI",
-    "meaning_vi": "kết hợp",
+    "meaning_vi": "phân phát, sắp xếp",
     "meaning_en": "Distribute, Spouse, Exile",
     "onyomi": [
       "はい"
@@ -20956,7 +20954,7 @@
     "number": 346,
     "kanji": "困",
     "han_viet": "KHỐN",
-    "meaning_vi": "bẫy",
+    "meaning_vi": "gặp khó khăn, lúng túng",
     "meaning_en": "Quandary, Become Distressed, Annoyed",
     "onyomi": [
       "こん"
@@ -21000,7 +20998,7 @@
     "number": 347,
     "kanji": "辛",
     "han_viet": "TÂN",
-    "meaning_vi": "họ [Xin1]",
+    "meaning_vi": "cay, khổ cực",
     "meaning_en": "Spicy, Bitter, Hot",
     "onyomi": [
       "しん"
@@ -21057,7 +21055,7 @@
     "number": 348,
     "kanji": "眠",
     "han_viet": "MIÊN",
-    "meaning_vi": "ngủ",
+    "meaning_vi": "ngủ, buồn ngủ",
     "meaning_en": "Sleep, Die, Sleepy",
     "onyomi": [
       "みん"
@@ -21111,8 +21109,8 @@
     "lesson": 22,
     "number": 349,
     "kanji": "残",
-    "han_viet": "ĐÊM / TÀN",
-    "meaning_vi": "phá hủy",
+    "han_viet": "TÀN",
+    "meaning_vi": "còn lại, sót lại",
     "meaning_en": "Remainder, Leftover, Balance",
     "onyomi": [
       "ざん",
@@ -21175,7 +21173,7 @@
     "number": 350,
     "kanji": "念",
     "han_viet": "NIỆM",
-    "meaning_vi": "biến thể của 念[nian4], đọc to",
+    "meaning_vi": "ý nghĩ, tâm niệm",
     "meaning_en": "Wish, Sense, Idea",
     "onyomi": [
       "ねん"
@@ -21237,7 +21235,7 @@
     "number": 351,
     "kanji": "感",
     "han_viet": "CẢM",
-    "meaning_vi": "cảm thấy",
+    "meaning_vi": "cảm thấy, cảm giác",
     "meaning_en": "Emotion, Feeling, Sensation",
     "onyomi": [
       "かん"
@@ -21294,7 +21292,7 @@
     "number": 352,
     "kanji": "情",
     "han_viet": "TÌNH",
-    "meaning_vi": "(hình thức kết hợp) tình cảm; cảm xúc; tình; đam mê",
+    "meaning_vi": "tình cảm, cảm xúc",
     "meaning_en": "Feelings, Emotion, Passion",
     "onyomi": [
       "じょう",
@@ -21359,7 +21357,7 @@
     "number": 353,
     "kanji": "覚",
     "han_viet": "GIÁC",
-    "meaning_vi": "nhớ, cảm giác",
+    "meaning_vi": "ghi nhớ, nhận biết, tỉnh giấc",
     "meaning_en": "Memorize, Learn, Remember",
     "onyomi": [
       "かく"
@@ -21532,7 +21530,7 @@
     "number": 356,
     "kanji": "定",
     "han_viet": "ĐỊNH",
-    "meaning_vi": "cố định; đặt; làm cho xác định",
+    "meaning_vi": "ấn định, cố định",
     "meaning_en": "Determine, Fix, Establish",
     "onyomi": [
       "てい",
@@ -21599,7 +21597,7 @@
     "number": 357,
     "kanji": "比",
     "han_viet": "TỈ",
-    "meaning_vi": "Bỉ",
+    "meaning_vi": "so sánh, tỉ lệ",
     "meaning_en": "Compare, Race, Ratio",
     "onyomi": [
       "ひ"
@@ -21648,7 +21646,7 @@
     "number": 358,
     "kanji": "受",
     "han_viet": "THỤ",
-    "meaning_vi": "nhận",
+    "meaning_vi": "nhận, chịu",
     "meaning_en": "Accept, Undergo, Answer (phone)",
     "onyomi": [
       "じゅ"
@@ -21709,7 +21707,7 @@
     "number": 359,
     "kanji": "授",
     "han_viet": "THỤ",
-    "meaning_vi": "(hình thức ràng buộc) trao; đưa",
+    "meaning_vi": "trao, truyền dạy",
     "meaning_en": "Impart, Instruct, Grant",
     "onyomi": [
       "じゅ"
@@ -21764,7 +21762,7 @@
     "number": 360,
     "kanji": "徒",
     "han_viet": "ĐỒ",
-    "meaning_vi": "họ [Tu2]",
+    "meaning_vi": "học trò, đi bộ",
     "meaning_en": "On Foot, Junior, Emptiness",
     "onyomi": [
       "と"
@@ -21863,8 +21861,8 @@
     "lesson": 23,
     "number": 362,
     "kanji": "復",
-    "han_viet": "HẠ",
-    "meaning_vi": "đi rồi quay lại",
+    "han_viet": "PHỤC",
+    "meaning_vi": "trở lại, khôi phục, lặp lại",
     "meaning_en": "Restore, Return To, Revert",
     "onyomi": [
       "ふく"
@@ -21923,7 +21921,7 @@
     "number": 363,
     "kanji": "表",
     "han_viet": "BIỂU",
-    "meaning_vi": "bề phải; mặt ngoài",
+    "meaning_vi": "mặt ngoài, bảng, biểu thị",
     "meaning_en": "Surface, Table, Chart",
     "onyomi": [
       "ひょう"
@@ -21986,7 +21984,7 @@
     "number": 364,
     "kanji": "卒",
     "han_viet": "TỐT",
-    "meaning_vi": "biến thể của 卒[zu2]",
+    "meaning_vi": "tốt nghiệp, binh lính",
     "meaning_en": "Graduate, Soldier, Private",
     "onyomi": [
       "そつ",
@@ -22045,7 +22043,7 @@
     "number": 365,
     "kanji": "違",
     "han_viet": "VI",
-    "meaning_vi": "không tuân theo",
+    "meaning_vi": "khác, sai",
     "meaning_en": "Difference, Differ",
     "onyomi": [
       "い"
@@ -22109,7 +22107,7 @@
     "number": 366,
     "kanji": "役",
     "han_viet": "DỊCH",
-    "meaning_vi": "lao động cưỡng bức",
+    "meaning_vi": "vai trò, nhiệm vụ",
     "meaning_en": "Duty, War, Campaign",
     "onyomi": [
       "やく",
@@ -22167,7 +22165,7 @@
     "number": 367,
     "kanji": "皆",
     "han_viet": "GIAI",
-    "meaning_vi": "tất cả",
+    "meaning_vi": "tất cả, mọi người",
     "meaning_en": "All, Everything",
     "onyomi": [
       "かい"
@@ -22217,7 +22215,7 @@
     "number": 368,
     "kanji": "彼",
     "han_viet": "BỈ",
-    "meaning_vi": "anh ấy, bạn trai",
+    "meaning_vi": "anh ấy, người kia",
     "meaning_en": "He, That, The",
     "onyomi": [
       "ひ"
@@ -22268,7 +22266,7 @@
     "number": 369,
     "kanji": "全",
     "han_viet": "TOÀN",
-    "meaning_vi": "họ [Quan2]",
+    "meaning_vi": "toàn bộ",
     "meaning_en": "Whole, Entire, All",
     "onyomi": [
       "ぜん"
@@ -22333,7 +22331,7 @@
     "number": 370,
     "kanji": "部",
     "han_viet": "BỘ",
-    "meaning_vi": "bộ",
+    "meaning_vi": "phần, bộ phận",
     "meaning_en": "Section, Bureau, Dept",
     "onyomi": [
       "ぶ"
@@ -22392,7 +22390,7 @@
     "number": 371,
     "kanji": "必",
     "han_viet": "TẤT",
-    "meaning_vi": "nhất định",
+    "meaning_vi": "nhất định, tất yếu",
     "meaning_en": "Invariably, Certain, Inevitable",
     "onyomi": [
       "ひつ"
@@ -22446,7 +22444,7 @@
     "number": 372,
     "kanji": "要",
     "han_viet": "YẾU",
-    "meaning_vi": "(hình thức kết hợp) yêu cầu; ép buộc",
+    "meaning_vi": "cần, thiết yếu, điểm chính",
     "meaning_en": "Need, Main Point, Essence",
     "onyomi": [
       "よう"
@@ -22511,7 +22509,7 @@
     "number": 373,
     "kanji": "荷",
     "han_viet": "HÀ",
-    "meaning_vi": "hành lý, đồ đạc",
+    "meaning_vi": "hành lý, hàng mang theo",
     "meaning_en": "Baggage, Shoulder-pole Load, Bear (a Burden)",
     "onyomi": [
       "か"
@@ -22560,7 +22558,7 @@
     "number": 374,
     "kanji": "由",
     "han_viet": "DO",
-    "meaning_vi": "theo",
+    "meaning_vi": "lý do, nguồn gốc",
     "meaning_en": "Wherefore, A Reason",
     "onyomi": [
       "ゆ",
@@ -22617,7 +22615,7 @@
     "number": 375,
     "kanji": "届",
     "han_viet": "GIỚI",
-    "meaning_vi": "gửi đến, chuyển đến",
+    "meaning_vi": "đến nơi, chuyển đến",
     "meaning_en": "Deliver, Reach, Arrive",
     "onyomi": [
       "かい"
@@ -22668,7 +22666,7 @@
     "number": 376,
     "kanji": "利",
     "han_viet": "LỢI",
-    "meaning_vi": "họ [Li4]",
+    "meaning_vi": "lợi ích, có lợi",
     "meaning_en": "Profit, Advantage, Benefit",
     "onyomi": [
       "り"
@@ -22726,8 +22724,8 @@
     "lesson": 24,
     "number": 377,
     "kanji": "払",
-    "han_viet": "CHÀNG",
-    "meaning_vi": "lấy",
+    "han_viet": "PHẤT",
+    "meaning_vi": "trả tiền, phủi đi",
     "meaning_en": "Pay, Clear Out, Prune",
     "onyomi": [
       "ふつ",
@@ -22780,7 +22778,7 @@
     "number": 378,
     "kanji": "濯",
     "han_viet": "TRẠC",
-    "meaning_vi": "giặt giũ",
+    "meaning_vi": "giặt, rửa",
     "meaning_en": "Laundry, Wash, Pour On",
     "onyomi": [
       "たく"
@@ -22878,7 +22876,7 @@
     "number": 380,
     "kanji": "踊",
     "han_viet": "DŨNG",
-    "meaning_vi": "nhảy múa, khiêu vũ",
+    "meaning_vi": "nhảy múa",
     "meaning_en": "Jump, Dance, Leap",
     "onyomi": [
       "よう"
@@ -22922,7 +22920,7 @@
     "number": 381,
     "kanji": "活",
     "han_viet": "HOẠT",
-    "meaning_vi": "sống",
+    "meaning_vi": "sống, hoạt động",
     "meaning_en": "Lively, Resuscitation, Being Helped",
     "onyomi": [
       "かつ"
@@ -22988,7 +22986,7 @@
     "number": 382,
     "kanji": "末",
     "han_viet": "MẠT",
-    "meaning_vi": "đầu mút",
+    "meaning_vi": "cuối, ngọn",
     "meaning_en": "End, Close, Tip",
     "onyomi": [
       "まつ",
@@ -23095,7 +23093,7 @@
     "number": 384,
     "kanji": "祭",
     "han_viet": "TẾ",
-    "meaning_vi": "họ [Zhai4]",
+    "meaning_vi": "lễ hội, lễ cúng",
     "meaning_en": "Ritual, Offer Prayers, Celebrate",
     "onyomi": [
       "さい"
@@ -23146,7 +23144,7 @@
     "number": 385,
     "kanji": "平",
     "han_viet": "BÌNH",
-    "meaning_vi": "họ [Ping2]",
+    "meaning_vi": "bằng phẳng, bình yên",
     "meaning_en": "Even, Flat, Peace",
     "onyomi": [
       "へい",
@@ -23215,7 +23213,7 @@
     "number": 386,
     "kanji": "和",
     "han_viet": "HOÀ",
-    "meaning_vi": "biến thể cũ của 和[he2]",
+    "meaning_vi": "hòa hợp, kiểu Nhật",
     "meaning_en": "Harmony, Japanese Style, Peace",
     "onyomi": [
       "わ",
@@ -23353,7 +23351,7 @@
     "number": 388,
     "kanji": "争",
     "han_viet": "TRANH",
-    "meaning_vi": "cố gắng giành",
+    "meaning_vi": "tranh giành, tranh chấp",
     "meaning_en": "Contend, Dispute, Argue",
     "onyomi": [
       "そう"
@@ -23403,7 +23401,7 @@
     "number": 389,
     "kanji": "政",
     "han_viet": "CHÍNH",
-    "meaning_vi": "thuộc về chính trị",
+    "meaning_vi": "chính trị, chính quyền",
     "meaning_en": "Politics, Government",
     "onyomi": [
       "せい",
@@ -23469,7 +23467,7 @@
     "number": 390,
     "kanji": "治",
     "han_viet": "TRỊ",
-    "meaning_vi": "quản lý",
+    "meaning_vi": "cai trị, chữa bệnh",
     "meaning_en": "Reign, Be At Peace, Calm Down",
     "onyomi": [
       "じ",
@@ -23532,7 +23530,7 @@
     "number": 391,
     "kanji": "経",
     "han_viet": "KINH",
-    "meaning_vi": "trải qua, kinh tế",
+    "meaning_vi": "trải qua, kinh sách, kinh tuyến",
     "meaning_en": "Sutra, Longitude, Pass Thru",
     "onyomi": [
       "けい",
@@ -23602,7 +23600,7 @@
     "number": 392,
     "kanji": "済",
     "han_viet": "TẾ",
-    "meaning_vi": "hoàn tất, kinh tế",
+    "meaning_vi": "hoàn tất, thanh toán, cứu giúp",
     "meaning_en": "Settle (debt, Etc.), Relieve (burden), Finish",
     "onyomi": [
       "さい",
@@ -23671,7 +23669,7 @@
     "number": 393,
     "kanji": "法",
     "han_viet": "PHÁP",
-    "meaning_vi": "biến thể của 法[fa3]",
+    "meaning_vi": "luật, phương pháp",
     "meaning_en": "Method, Law, Rule",
     "onyomi": [
       "ほう",
@@ -23738,7 +23736,7 @@
     "number": 394,
     "kanji": "律",
     "han_viet": "LUẬT",
-    "meaning_vi": "họ [Lu:4]",
+    "meaning_vi": "luật lệ, nhịp điệu",
     "meaning_en": "Rhythm, Law, Regulation",
     "onyomi": [
       "りつ",
@@ -23792,7 +23790,7 @@
     "number": 395,
     "kanji": "際",
     "han_viet": "TẾ",
-    "meaning_vi": "quốc tế, dịp",
+    "meaning_vi": "dịp, ranh giới, mép",
     "meaning_en": "Occasion, Side, Edge",
     "onyomi": [
       "さい"
@@ -23852,7 +23850,7 @@
     "number": 396,
     "kanji": "関",
     "han_viet": "QUAN",
-    "meaning_vi": "quan hệ, liên quan",
+    "meaning_vi": "liên quan, cửa ải",
     "meaning_en": "Connection, Barrier, Gateway",
     "onyomi": [
       "かん"
@@ -23920,7 +23918,7 @@
     "number": 397,
     "kanji": "係",
     "han_viet": "HỆ",
-    "meaning_vi": "kết nối",
+    "meaning_vi": "mối liên hệ, người phụ trách",
     "meaning_en": "Person In Charge, Connection, Duty",
     "onyomi": [
       "けい"
@@ -23982,7 +23980,7 @@
     "number": 398,
     "kanji": "義",
     "han_viet": "NGHĨA",
-    "meaning_vi": "họ [Yi4]",
+    "meaning_vi": "lẽ phải, ý nghĩa",
     "meaning_en": "Righteousness, Justice, Morality",
     "onyomi": [
       "ぎ"
@@ -24044,7 +24042,7 @@
     "number": 399,
     "kanji": "議",
     "han_viet": "NGHỊ",
-    "meaning_vi": "bình luận",
+    "meaning_vi": "bàn bạc, thảo luận",
     "meaning_en": "Deliberation, Consultation, Debate",
     "onyomi": [
       "ぎ"
@@ -24096,7 +24094,7 @@
     "number": 400,
     "kanji": "党",
     "han_viet": "ĐẢNG",
-    "meaning_vi": "đảng phái, chính đảng",
+    "meaning_vi": "đảng, phe phái",
     "meaning_en": "Party, Faction, Clique",
     "onyomi": [
       "とう"
@@ -24141,7 +24139,7 @@
     "number": 401,
     "kanji": "遊",
     "han_viet": "DU",
-    "meaning_vi": "họ [You2]",
+    "meaning_vi": "vui chơi",
     "meaning_en": "Play",
     "onyomi": [
       "ゆう",
@@ -24187,7 +24185,7 @@
     "number": 402,
     "kanji": "泳",
     "han_viet": "VỊNH",
-    "meaning_vi": "bơi, bơi lội",
+    "meaning_vi": "bơi",
     "meaning_en": "Swim",
     "onyomi": [
       "えい"
@@ -24277,7 +24275,7 @@
     "number": 404,
     "kanji": "暖",
     "han_viet": "NOÃN",
-    "meaning_vi": "ấm áp",
+    "meaning_vi": "ấm áp, sưởi ấm",
     "meaning_en": "Warmth",
     "onyomi": [
       "だん",
@@ -24335,7 +24333,7 @@
     "number": 405,
     "kanji": "涼",
     "han_viet": "LƯƠNG",
-    "meaning_vi": "năm nước Lương trong Thập lục quốc, cụ thể là: Tiền Lương 前涼|前凉 (314-376), Hậu Lương 後涼|后凉 (386-403), Bắc Lương 北涼|北凉 (398-439), Nam Lương 南涼|南凉[Nan2 Liang2] (397-414), Tây Lương 西涼|西凉 (400-421)",
+    "meaning_vi": "mát mẻ",
     "meaning_en": "Refreshing, Nice And Cool",
     "onyomi": [
       "りょう"
@@ -24384,7 +24382,7 @@
     "number": 406,
     "kanji": "静",
     "han_viet": "TĨNH",
-    "meaning_vi": "yên tĩnh, thanh bình",
+    "meaning_vi": "yên tĩnh",
     "meaning_en": "Quiet",
     "onyomi": [
       "せい",
@@ -24442,7 +24440,7 @@
     "number": 407,
     "kanji": "公",
     "han_viet": "CÔNG",
-    "meaning_vi": "công cộng",
+    "meaning_vi": "công cộng, việc chung",
     "meaning_en": "Public, Prince, Official",
     "onyomi": [
       "こう",
@@ -24501,8 +24499,8 @@
     "lesson": 26,
     "number": 408,
     "kanji": "園",
-    "han_viet": "VƯỜN",
-    "meaning_vi": "họ [Yuan2]",
+    "han_viet": "VIÊN",
+    "meaning_vi": "vườn, công viên",
     "meaning_en": "Park, Garden, Yard",
     "onyomi": [
       "えん"
@@ -24561,7 +24559,7 @@
     "number": 409,
     "kanji": "込",
     "han_viet": "NHẬP",
-    "meaning_vi": "đông đúc, bao gồm",
+    "meaning_vi": "đông đúc, vào trong",
     "meaning_en": "Crowded, Mixture, In Bulk",
     "onyomi": [],
     "kunyomi": [
@@ -24622,7 +24620,7 @@
     "number": 410,
     "kanji": "連",
     "han_viet": "LIÊN",
-    "meaning_vi": "họ [Lian2]",
+    "meaning_vi": "liên tiếp, dẫn theo",
     "meaning_en": "Take Along, Lead, Join",
     "onyomi": [
       "れん"
@@ -24731,7 +24729,7 @@
     "number": 412,
     "kanji": "側",
     "han_viet": "TRẮC",
-    "meaning_vi": "một bên",
+    "meaning_vi": "bên, phía",
     "meaning_en": "Side, Lean, Oppose",
     "onyomi": [
       "そく"
@@ -24846,7 +24844,7 @@
     "number": 414,
     "kanji": "景",
     "han_viet": "CẢNH",
-    "meaning_vi": "họ [Jing3]",
+    "meaning_vi": "phong cảnh",
     "meaning_en": "Scenery, View",
     "onyomi": [
       "けい"
@@ -24972,7 +24970,7 @@
     "number": 416,
     "kanji": "形",
     "han_viet": "HÌNH",
-    "meaning_vi": "hình dáng; kiểu",
+    "meaning_vi": "hình dáng",
     "meaning_en": "Shape, Form, Style",
     "onyomi": [
       "けい",
@@ -25040,7 +25038,7 @@
     "number": 417,
     "kanji": "吉",
     "han_viet": "CÁT",
-    "meaning_vi": "vận may",
+    "meaning_vi": "tốt lành, may mắn",
     "meaning_en": "Good Luck, Joy, Congratulations",
     "onyomi": [
       "きち",
@@ -25100,7 +25098,7 @@
     "number": 418,
     "kanji": "結",
     "han_viet": "KẾT",
-    "meaning_vi": "(cây) ra (quả hoặc hạt)",
+    "meaning_vi": "buộc, kết nối, kết thành",
     "meaning_en": "Tie, Bind, Contract",
     "onyomi": [
       "けつ",
@@ -25229,7 +25227,7 @@
     "number": 420,
     "kanji": "共",
     "han_viet": "CỘNG",
-    "meaning_vi": "chung",
+    "meaning_vi": "cùng nhau, chung",
     "meaning_en": "Together, Both, Neither",
     "onyomi": [
       "きょう"
@@ -25290,7 +25288,7 @@
     "number": 421,
     "kanji": "供",
     "han_viet": "CUNG",
-    "meaning_vi": "cung cấp; cung ứng",
+    "meaning_vi": "cung cấp, dâng, đi cùng",
     "meaning_en": "Submit, Offer, Present",
     "onyomi": [
       "きょう",
@@ -25409,7 +25407,7 @@
     "number": 423,
     "kanji": "若",
     "han_viet": "NHƯỢC",
-    "meaning_vi": "dường như",
+    "meaning_vi": "trẻ, trẻ tuổi",
     "meaning_en": "Young, If, Perhaps",
     "onyomi": [
       "じゃく",
@@ -25470,7 +25468,7 @@
     "number": 424,
     "kanji": "老",
     "han_viet": "LÃO",
-    "meaning_vi": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+    "meaning_vi": "già, tuổi già",
     "meaning_en": "Old Man, Old Age, Grow Old",
     "onyomi": [
       "ろう"
@@ -25624,7 +25622,7 @@
     "number": 427,
     "kanji": "奥",
     "han_viet": "ÁO",
-    "meaning_vi": "bên trong",
+    "meaning_vi": "phía sâu bên trong",
     "meaning_en": "Heart, Interior",
     "onyomi": [
       "おう"
@@ -25675,7 +25673,7 @@
     "number": 428,
     "kanji": "将",
     "han_viet": "TƯỚNG",
-    "meaning_vi": "sẽ",
+    "meaning_vi": "tướng chỉ huy, sắp",
     "meaning_en": "Leader, Commander, General",
     "onyomi": [
       "しょう",
@@ -25724,7 +25722,7 @@
     "number": 429,
     "kanji": "祖",
     "han_viet": "TỔ",
-    "meaning_vi": "họ [Zu3]",
+    "meaning_vi": "tổ tiên",
     "meaning_en": "Ancestor, Pioneer, Founder",
     "onyomi": [
       "そ"
@@ -25786,7 +25784,7 @@
     "number": 430,
     "kanji": "育",
     "han_viet": "DỤC",
-    "meaning_vi": "sinh con",
+    "meaning_vi": "nuôi dạy, lớn lên",
     "meaning_en": "Bring Up, Grow Up, Raise",
     "onyomi": [
       "いく"
@@ -25848,7 +25846,7 @@
     "number": 431,
     "kanji": "性",
     "han_viet": "TÍNH",
-    "meaning_vi": "bản chất",
+    "meaning_vi": "giới tính, bản tính",
     "meaning_en": "Sex, Gender, Nature",
     "onyomi": [
       "せい",
@@ -25913,7 +25911,7 @@
     "number": 432,
     "kanji": "招",
     "han_viet": "CHIÊU",
-    "meaning_vi": "tuyển dụng",
+    "meaning_vi": "mời, vẫy gọi",
     "meaning_en": "Beckon, Invite, Summon",
     "onyomi": [
       "しょう"
@@ -25957,7 +25955,7 @@
     "number": 433,
     "kanji": "取",
     "han_viet": "THỦ",
-    "meaning_vi": "lấy",
+    "meaning_vi": "lấy, cầm",
     "meaning_en": "Take, Fetch, Take Up",
     "onyomi": [
       "しゅ"
@@ -26020,7 +26018,7 @@
     "number": 434,
     "kanji": "最",
     "han_viet": "TỐI",
-    "meaning_vi": "biến thể của 最[zui4]",
+    "meaning_vi": "nhất, cao nhất",
     "meaning_en": "Utmost, Most, Extreme",
     "onyomi": [
       "さい",
@@ -26086,7 +26084,7 @@
     "number": 435,
     "kanji": "初",
     "han_viet": "SƠ",
-    "meaning_vi": "lúc đầu",
+    "meaning_vi": "ban đầu, lần đầu",
     "meaning_en": "First Time, Beginning",
     "onyomi": [
       "しょ"
@@ -26155,8 +26153,8 @@
     "lesson": 28,
     "number": 436,
     "kanji": "番",
-    "han_viet": "DẺO / PHEN",
-    "meaning_vi": "họ [Pan1]",
+    "han_viet": "PHIÊN",
+    "meaning_vi": "số thứ tự, lượt",
     "meaning_en": "Turn, Number In A Series",
     "onyomi": [
       "ばん"
@@ -26220,7 +26218,7 @@
     "number": 437,
     "kanji": "歳",
     "han_viet": "TUẾ",
-    "meaning_vi": "biến thể tiếng Nhật của 歲|岁",
+    "meaning_vi": "tuổi",
     "meaning_en": "Year-end, Age, Occasion",
     "onyomi": [
       "さい",
@@ -26282,7 +26280,7 @@
     "number": 438,
     "kanji": "枚",
     "han_viet": "MAI",
-    "meaning_vi": "họ [Mei2]",
+    "meaning_vi": "tờ, tấm (đơn vị đếm vật mỏng và phẳng)",
     "meaning_en": "Sheet Of..., Counter For Flat Thin Objects Or Sheets",
     "onyomi": [
       "まい",
@@ -26320,7 +26318,7 @@
     "number": 439,
     "kanji": "冊",
     "han_viet": "SÁCH",
-    "meaning_vi": "sách",
+    "meaning_vi": "quyển, tập (đếm sách)",
     "meaning_en": "Tome, Counter For Books, Volume",
     "onyomi": [
       "さつ",
@@ -26370,7 +26368,7 @@
     "number": 440,
     "kanji": "億",
     "han_viet": "ỨC",
-    "meaning_vi": "100 triệu",
+    "meaning_vi": "một trăm triệu",
     "meaning_en": "Hundred Million, 10**8",
     "onyomi": [
       "おく"
@@ -26407,7 +26405,7 @@
     "number": 441,
     "kanji": "点",
     "han_viet": "ĐIỂM",
-    "meaning_vi": "điểm",
+    "meaning_vi": "điểm, dấu chấm",
     "meaning_en": "Spot, Point, Mark",
     "onyomi": [
       "てん"
@@ -26477,7 +26475,7 @@
     "number": 442,
     "kanji": "階",
     "han_viet": "GIAI",
-    "meaning_vi": "biến thể của 階|阶[jie1]",
+    "meaning_vi": "tầng, bậc thang",
     "meaning_en": "Storey, Stair, Counter For Storeys Of A Building",
     "onyomi": [
       "かい"
@@ -26521,7 +26519,7 @@
     "number": 443,
     "kanji": "段",
     "han_viet": "ĐOẠN",
-    "meaning_vi": "họ [Duan4]",
+    "meaning_vi": "bậc, giai đoạn",
     "meaning_en": "Grade, Steps, Stairs",
     "onyomi": [
       "だん",
@@ -26579,7 +26577,7 @@
     "number": 444,
     "kanji": "号",
     "han_viet": "HIỆU",
-    "meaning_vi": "gầm",
+    "meaning_vi": "số hiệu, ký hiệu",
     "meaning_en": "Nickname, Number, Item",
     "onyomi": [
       "ごう"
@@ -26639,7 +26637,7 @@
     "number": 445,
     "kanji": "倍",
     "han_viet": "BỘI",
-    "meaning_vi": "(hai, ba, v.v.) lần",
+    "meaning_vi": "gấp đôi, gấp nhiều lần",
     "meaning_en": "Double, Twice, Times",
     "onyomi": [
       "ばい"
@@ -26686,7 +26684,7 @@
     "number": 446,
     "kanji": "次",
     "han_viet": "THỨ",
-    "meaning_vi": "sau đây; tiếp đến; kế đến",
+    "meaning_vi": "tiếp theo, thứ tự",
     "meaning_en": "Next, Order, Sequence",
     "onyomi": [
       "じ",
@@ -26752,7 +26750,7 @@
     "number": 447,
     "kanji": "々",
     "han_viet": "ĐỒNG",
-    "meaning_vi": "dấu lặp chữ Hán",
+    "meaning_vi": "dấu lặp lại chữ Hán ngay trước đó",
     "meaning_en": "",
     "onyomi": [],
     "kunyomi": [],
@@ -26807,7 +26805,7 @@
     "number": 448,
     "kanji": "他",
     "han_viet": "THA",
-    "meaning_vi": "anh ấy; ông ấy (dùng cho bất kỳ giới tính nào khi giới tính không được biết hoặc không quan trọng)",
+    "meaning_vi": "khác, người khác",
     "meaning_en": "Other, Another, The Others",
     "onyomi": [
       "た"
@@ -26851,7 +26849,7 @@
     "number": 449,
     "kanji": "勝",
     "han_viet": "THẮNG",
-    "meaning_vi": "chiến thắng",
+    "meaning_vi": "thắng, chiến thắng",
     "meaning_en": "Victory, Win, Prevail",
     "onyomi": [
       "しょう"
@@ -26914,7 +26912,7 @@
     "number": 450,
     "kanji": "負",
     "han_viet": "PHỤ",
-    "meaning_vi": "mang",
+    "meaning_vi": "thua, gánh vác, số âm",
     "meaning_en": "Defeat, Negative, -",
     "onyomi": [
       "ふ"
@@ -27025,7 +27023,7 @@
     "number": 452,
     "kanji": "成",
     "han_viet": "THÀNH",
-    "meaning_vi": "họ [Cheng2]",
+    "meaning_vi": "trở thành, thành công",
     "meaning_en": "Turn Into, Become, Get",
     "onyomi": [
       "せい",
@@ -27092,7 +27090,7 @@
     "number": 453,
     "kanji": "絶",
     "han_viet": "TUYỆT",
-    "meaning_vi": "cắt đứt",
+    "meaning_vi": "cắt đứt, chấm dứt",
     "meaning_en": "Discontinue, Sever, Cut Off",
     "onyomi": [
       "ぜつ"
@@ -27148,7 +27146,7 @@
     "number": 454,
     "kanji": "対",
     "han_viet": "ĐỐI",
-    "meaning_vi": "đối diện, phản đối",
+    "meaning_vi": "đối diện, đối lập, cặp",
     "meaning_en": "Vis-a-vis, Opposite, Even",
     "onyomi": [
       "たい",
@@ -27213,7 +27211,7 @@
     "number": 455,
     "kanji": "続",
     "han_viet": "TỤC",
-    "meaning_vi": "tiếp tục, liên tục",
+    "meaning_vi": "tiếp tục, nối tiếp",
     "meaning_en": "Continue, Series, Sequel",
     "onyomi": [
       "ぞく",
@@ -27282,7 +27280,7 @@
     "number": 456,
     "kanji": "辞",
     "han_viet": "TỪ",
-    "meaning_vi": "biến thể cũ của 辭|辞[ci2]",
+    "meaning_vi": "từ ngữ, từ chức, từ chối",
     "meaning_en": "Resign, Word, Term",
     "onyomi": [
       "じ"
@@ -27342,7 +27340,7 @@
     "number": 457,
     "kanji": "投",
     "han_viet": "ĐẦU",
-    "meaning_vi": "ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.)",
+    "meaning_vi": "ném, bỏ phiếu",
     "meaning_en": "Throw, Discard, Abandon",
     "onyomi": [
       "とう"
@@ -27392,7 +27390,7 @@
     "number": 458,
     "kanji": "選",
     "han_viet": "TUYỂN",
-    "meaning_vi": "chọn",
+    "meaning_vi": "chọn, bầu chọn",
     "meaning_en": "Elect, Select, Choose",
     "onyomi": [
       "せん"
@@ -27451,7 +27449,7 @@
     "number": 459,
     "kanji": "約",
     "han_viet": "ƯỚC",
-    "meaning_vi": "cân trong cân đĩa hoặc trên cân",
+    "meaning_vi": "hẹn, cam kết, khoảng chừng",
     "meaning_en": "Promise, Approximately, Shrink",
     "onyomi": [
       "やく"
@@ -27510,20 +27508,20 @@
     "book": 1,
     "lesson": 29,
     "number": 460,
-    "kanji": "速",
-    "han_viet": "TỐC",
-    "meaning_vi": "nhanh",
-    "meaning_en": "Quick, Fast",
+    "kanji": "束",
+    "han_viet": "THÚC",
+    "meaning_vi": "bó, buộc lại",
+    "meaning_en": "Bundle, Sheaf, Ream",
     "onyomi": [
       "そく"
     ],
     "kunyomi": [
-      "はや.い",
-      "はや-",
-      "はや.める",
-      "すみ.やか"
+      "たば",
+      "たば.ねる",
+      "つか",
+      "つか.ねる"
     ],
-    "strokes": 10,
+    "strokes": 7,
     "jlpt": "N3",
     "mnemonic": {
       "image_url": "/images/book1/b1_29_12.png",
@@ -27563,8 +27561,8 @@
     "lesson": 29,
     "number": 461,
     "kanji": "守",
-    "han_viet": "THÚ",
-    "meaning_vi": "canh gác",
+    "han_viet": "THỦ",
+    "meaning_vi": "bảo vệ, giữ gìn",
     "meaning_en": "Guard, Protect, Defend",
     "onyomi": [
       "しゅ",
@@ -27628,7 +27626,7 @@
     "number": 462,
     "kanji": "過",
     "han_viet": "QUÁ",
-    "meaning_vi": "họ [Guo1]",
+    "meaning_vi": "đi qua, vượt quá",
     "meaning_en": "Overdo, Exceed, Go Beyond",
     "onyomi": [
       "か"
@@ -27693,7 +27691,7 @@
     "number": 463,
     "kanji": "夢",
     "han_viet": "MỘNG",
-    "meaning_vi": "giấc mơ; ước mơ",
+    "meaning_vi": "giấc mơ, ước mơ",
     "meaning_en": "Dream, Vision, Illusion",
     "onyomi": [
       "む",
@@ -27745,7 +27743,7 @@
     "number": 464,
     "kanji": "的",
     "han_viet": "ĐÍCH",
-    "meaning_vi": "của; ~(hậu tố sở hữu)",
+    "meaning_vi": "đích, mục tiêu, mang tính",
     "meaning_en": "Bull's Eye, Mark, Target",
     "onyomi": [
       "てき"
@@ -27870,7 +27868,7 @@
     "number": 466,
     "kanji": "機",
     "han_viet": "CƠ",
-    "meaning_vi": "họ [Ji1]",
+    "meaning_vi": "máy móc, cơ hội",
     "meaning_en": "Loom, Mechanism, Machine",
     "onyomi": [
       "き"
@@ -27939,7 +27937,7 @@
     "number": 467,
     "kanji": "失",
     "han_viet": "THẤT",
-    "meaning_vi": "mất",
+    "meaning_vi": "mất, sai sót",
     "meaning_en": "Lose, Error, Fault",
     "onyomi": [
       "しつ"
@@ -27999,7 +27997,7 @@
     "number": 468,
     "kanji": "鉄",
     "han_viet": "THIẾT",
-    "meaning_vi": "sắt, thép",
+    "meaning_vi": "sắt",
     "meaning_en": "Iron",
     "onyomi": [
       "てつ"
@@ -28115,7 +28113,7 @@
     "number": 470,
     "kanji": "遅",
     "han_viet": "TRÌ",
-    "meaning_vi": "muộn, chậm trễ",
+    "meaning_vi": "chậm, muộn",
     "meaning_en": "Slow, Late, Back",
     "onyomi": [
       "ち"
@@ -28166,7 +28164,7 @@
     "number": 471,
     "kanji": "駐",
     "han_viet": "TRÚ",
-    "meaning_vi": "dừng",
+    "meaning_vi": "đỗ xe, đóng quân",
     "meaning_en": "Stop-over, Reside In, Resident",
     "onyomi": [
       "ちゅう"
@@ -28203,7 +28201,7 @@
     "number": 472,
     "kanji": "泊",
     "han_viet": "BẠC",
-    "meaning_vi": "thả neo",
+    "meaning_vi": "ở lại qua đêm",
     "meaning_en": "Overnight Stay, Put Up At, Ride At Anchor",
     "onyomi": [
       "はく"
@@ -28253,7 +28251,7 @@
     "number": 473,
     "kanji": "船",
     "han_viet": "THUYỀN",
-    "meaning_vi": "tàu; thuyền",
+    "meaning_vi": "tàu, thuyền",
     "meaning_en": "Ship, Boat",
     "onyomi": [
       "せん"
@@ -28318,7 +28316,7 @@
     "number": 474,
     "kanji": "座",
     "han_viet": "TOÀ",
-    "meaning_vi": "chỗ ngồi",
+    "meaning_vi": "ngồi, chỗ ngồi",
     "meaning_en": "Squat, Seat, Cushion",
     "onyomi": [
       "ざ"
@@ -28480,7 +28478,7 @@
     "number": 477,
     "kanji": "陸",
     "han_viet": "LỤC",
-    "meaning_vi": "họ [Lu4]",
+    "meaning_vi": "đất liền",
     "meaning_en": "Land, Six",
     "onyomi": [
       "りく",
@@ -28535,7 +28533,7 @@
     "number": 478,
     "kanji": "港",
     "han_viet": "CẢNG",
-    "meaning_vi": "Hồng Kông (viết tắt cho 香港[Xiang1gang3])",
+    "meaning_vi": "cảng",
     "meaning_en": "Harbor",
     "onyomi": [
       "こう"
@@ -28623,7 +28621,7 @@
     "number": 480,
     "kanji": "交",
     "han_viet": "GIAO",
-    "meaning_vi": "giao nộp; giao; trả (tiền); bàn giao",
+    "meaning_vi": "giao nhau, giao lưu",
     "meaning_en": "Mingle, Mixing, Association",
     "onyomi": [
       "こう"
@@ -28752,7 +28750,7 @@
     "number": 482,
     "kanji": "神",
     "han_viet": "THẦN",
-    "meaning_vi": "Thần",
+    "meaning_vi": "thần, thần linh",
     "meaning_en": "Gods, Mind, Soul",
     "onyomi": [
       "しん",
@@ -28814,7 +28812,7 @@
     "number": 483,
     "kanji": "様",
     "han_viet": "DẠNG",
-    "meaning_vi": "ngài, hình dạng",
+    "meaning_vi": "ngài (kính xưng), dáng vẻ",
     "meaning_en": "Esq., Way, Manner",
     "onyomi": [
       "よう",
@@ -28885,7 +28883,7 @@
     "number": 484,
     "kanji": "信",
     "han_viet": "TÍN",
-    "meaning_vi": "thư",
+    "meaning_vi": "tin tưởng, tín hiệu",
     "meaning_en": "Faith, Truth, Fidelity",
     "onyomi": [
       "しん"
@@ -28942,7 +28940,7 @@
     "number": 485,
     "kanji": "調",
     "han_viet": "ĐIỀU",
-    "meaning_vi": "điều chuyển",
+    "meaning_vi": "tra cứu, điều chỉnh, điệu",
     "meaning_en": "Tune, Tone, Meter",
     "onyomi": [
       "ちょう"
@@ -29051,7 +29049,7 @@
     "number": 487,
     "kanji": "相",
     "han_viet": "TƯƠNG",
-    "meaning_vi": "họ [Xiang1]",
+    "meaning_vi": "lẫn nhau, dáng vẻ",
     "meaning_en": "Inter-, Mutual, Together",
     "onyomi": [
       "そう",
@@ -29116,7 +29114,7 @@
     "number": 488,
     "kanji": "談",
     "han_viet": "ĐÀM",
-    "meaning_vi": "họ [Tan2]",
+    "meaning_vi": "nói chuyện, bàn bạc",
     "meaning_en": "Discuss, Talk",
     "onyomi": [
       "だん"
@@ -29172,8 +29170,8 @@
     "lesson": 31,
     "number": 489,
     "kanji": "案",
-    "han_viet": "DUYÊN / ÁN",
-    "meaning_vi": "(pháp lý) vụ việc",
+    "han_viet": "ÁN",
+    "meaning_vi": "đề xuất, kế hoạch, dự thảo",
     "meaning_en": "Plan, Suggestion, Draft",
     "onyomi": [
       "あん"
@@ -29297,7 +29295,7 @@
     "number": 491,
     "kanji": "君",
     "han_viet": "QUÂN",
-    "meaning_vi": "quân chủ",
+    "meaning_vi": "cậu, bạn, vua",
     "meaning_en": "Mister, You, Ruler",
     "onyomi": [
       "くん"
@@ -29337,7 +29335,7 @@
     "number": 492,
     "kanji": "達",
     "han_viet": "ĐẠT",
-    "meaning_vi": "họ [Da2]",
+    "meaning_vi": "đạt tới, hậu tố chỉ số nhiều",
     "meaning_en": "Accomplished, Reach, Arrive",
     "onyomi": [
       "たつ",
@@ -29527,7 +29525,7 @@
     "number": 495,
     "kanji": "降",
     "han_viet": "GIÁNG",
-    "meaning_vi": "rơi",
+    "meaning_vi": "xuống, rơi",
     "meaning_en": "Descend, Precipitate, Fall",
     "onyomi": [
       "こう",
@@ -29597,7 +29595,7 @@
     "number": 496,
     "kanji": "直",
     "han_viet": "TRỰC",
-    "meaning_vi": "sửa chữa, thẳng",
+    "meaning_vi": "thẳng, sửa lại",
     "meaning_en": "Straightaway, Honesty, Frankness",
     "onyomi": [
       "ちょく",
@@ -29668,7 +29666,7 @@
     "number": 497,
     "kanji": "危",
     "han_viet": "NGUY",
-    "meaning_vi": "họ [Wei1]",
+    "meaning_vi": "nguy hiểm",
     "meaning_en": "Dangerous, Fear, Uneasy",
     "onyomi": [
       "き"
@@ -29724,7 +29722,7 @@
     "number": 498,
     "kanji": "険",
     "han_viet": "HIỂM",
-    "meaning_vi": "nguy hiểm, hiểm trở",
+    "meaning_vi": "hiểm trở, nguy hiểm",
     "meaning_en": "Precipitous, Inaccessible Place, Impregnable Position",
     "onyomi": [
       "けん"
@@ -29773,7 +29771,7 @@
     "number": 499,
     "kanji": "拾",
     "han_viet": "THẬP",
-    "meaning_vi": "bước nhẹ nhàng lên",
+    "meaning_vi": "nhặt",
     "meaning_en": "Pick Up, Gather, Find",
     "onyomi": [
       "しゅう",
@@ -29808,7 +29806,7 @@
     "number": 500,
     "kanji": "捨",
     "han_viet": "XÁ",
-    "meaning_vi": "từ bỏ; ruồng bỏ",
+    "meaning_vi": "vứt bỏ",
     "meaning_en": "Discard, Throw Away, Abandon",
     "onyomi": [
       "しゃ"
@@ -29901,8 +29899,8 @@
     "lesson": 32,
     "number": 502,
     "kanji": "吸",
-    "han_viet": "CỘP",
-    "meaning_vi": "thở",
+    "han_viet": "HẤP",
+    "meaning_vi": "hút, hít vào",
     "meaning_en": "Suck, Imbibe, Inhale",
     "onyomi": [
       "きゅう"
@@ -29951,7 +29949,7 @@
     "number": 503,
     "kanji": "放",
     "han_viet": "PHÓNG",
-    "meaning_vi": "đặt",
+    "meaning_vi": "thả, buông ra",
     "meaning_en": "Set Free, Release, Fire",
     "onyomi": [
       "ほう"
@@ -30197,7 +30195,7 @@
     "number": 507,
     "kanji": "絵",
     "han_viet": "HỘI",
-    "meaning_vi": "bức tranh; tranh",
+    "meaning_vi": "tranh vẽ",
     "meaning_en": "Picture, Drawing, Painting",
     "onyomi": [
       "かい",
@@ -30260,7 +30258,7 @@
     "number": 508,
     "kanji": "横",
     "han_viet": "HOẠNH",
-    "meaning_vi": "bên cạnh; chiều ngang",
+    "meaning_vi": "chiều ngang, bên cạnh",
     "meaning_en": "Sideways, Side, Horizontal",
     "onyomi": [
       "おう"
@@ -30309,7 +30307,7 @@
     "number": 509,
     "kanji": "当",
     "han_viet": "ĐƯƠNG",
-    "meaning_vi": "(từ tượng thanh) đong",
+    "meaning_vi": "trúng, đúng, thích hợp",
     "meaning_en": "Hit, Right, Appropriate",
     "onyomi": [
       "とう"
@@ -30378,7 +30376,7 @@
     "number": 510,
     "kanji": "伝",
     "han_viet": "TRUYỀN",
-    "meaning_vi": "truyền đạt, giúp đỡ",
+    "meaning_vi": "truyền đạt, truyền lại",
     "meaning_en": "Transmit, Go Along, Walk Along",
     "onyomi": [
       "でん",
@@ -30447,8 +30445,8 @@
     "lesson": 32,
     "number": 511,
     "kanji": "細",
-    "han_viet": "TỚI",
-    "meaning_vi": "mỏng hoặc thon",
+    "han_viet": "TẾ",
+    "meaning_vi": "mảnh, nhỏ, chi tiết",
     "meaning_en": "Dainty, Get Thin, Taper",
     "onyomi": [
       "さい"
@@ -30515,7 +30513,7 @@
     "number": 512,
     "kanji": "無",
     "han_viet": "VÔ",
-    "meaning_vi": "không có",
+    "meaning_vi": "không, không có",
     "meaning_en": "Nothingness, None, Ain't",
     "onyomi": [
       "む",

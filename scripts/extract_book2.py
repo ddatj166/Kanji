@@ -13,100 +13,6 @@ with open('/home/dattruong/Documents/JPNKanji/data/kanji_meta.json', 'r', encodi
 with open('/home/dattruong/Documents/JPNKanji/data/han_viet_map.json', 'r', encoding='utf-8') as f:
     han_viet_map = json.load(f)
 
-SUPPLEMENTAL_HV = {
-    "円": ("VIÊN", "hình tròn, đồng Yên"),
-    "曜": ("DIỆU", "ngày trong tuần"),
-    "寺": ("TỰ", "ngôi chùa"),
-    "北": ("BẮC", "hướng bắc, phía bắc"),
-    "何": ("HÀ", "cái gì"),
-    "毎": ("MỖI", "mỗi (mỗi ngày, mỗi tháng)"),
-    "米": ("MỄ", "gạo, nước Mỹ"),
-    "食": ("THỰC", "ăn, thức ăn"),
-    "気": ("KHÍ", "tinh thần, không khí"),
-    "広": ("QUẢNG", "rộng, rộng rãi"),
-    "町": ("ĐINH", "thị trấn, con phố"),
-    "電": ("ĐIỆN", "điện"),
-    "駅": ("DỊCH", "ga, nhà ga"),
-    "売": ("MẠI", "bán, bán hàng"),
-    "読": ("ĐỘC", "đọc"),
-    "帰": ("QUY", "về, trở về"),
-    "春": ("XUÂN", "mùa xuân"),
-    "夏": ("HẠ", "mùa hè"),
-    "昼": ("TRÚ", "buổi trưa"),
-    "晩": ("VÃN", "buổi tối, ban đêm"),
-    "黒": ("HẮC", "màu đen"),
-    "犬": ("KHUYỂN", "con chó"),
-    "飯": ("PHẠN", "cơm, bữa ăn"),
-    "豚": ("ĐỒN", "con heo, lợn"),
-    "肉": ("NHỤC", "thịt"),
-    "菜": ("THÁI", "rau, món ăn"),
-    "楽": ("LẠC, NHẠC", "vui vẻ, âm nhạc"),
-    "転": ("CHUYỂN", "chuyển động, xoay"),
-    "乗": ("THỪA", "lên xe, cưỡi"),
-    "糸": ("MỊCH, TY", "chỉ, sợi chỉ"),
-    "験": ("NGHIỆM", "thử nghiệm, kỳ thi"),
-    "題": ("ĐỀ", "chủ đề, đề bài"),
-    "問": ("VẤN", "hỏi, vấn đề"),
-    "者": ("GIẢ", "người (học giả, tác giả)"),
-    "暑": ("THỬ", "nóng, oi bức"),
-    "軽": ("KHINH", "nhẹ, nhẹ nhàng"),
-    "悪": ("ÁC, Ố", "xấu, ác"),
-    "歩": ("BỘ", "đi bộ, bước đi"),
-    "薬": ("DƯỢC", "thuốc"),
-    "働": ("ĐỘNG", "làm việc, lao động"),
-    "図": ("ĐỒ", "bản đồ, hình vẽ"),
-    "貸": ("THẢI", "cho mượn, cho vay"),
-    "以": ("DĨ", "lấy làm mốc (trở lên, trở xuống)"),
-    "戸": ("HỘ", "cánh cửa, hộ gia đình"),
-    "県": ("HUYỆN", "tỉnh (của Nhật)"),
-    "発": ("PHÁT", "xuất phát, phát âm"),
-    "卵": ("NOÃN", "trứng, quả trứng"),
-    "酒": ("TỬU", "rượu"),
-    "塩": ("DIÊM", "muối"),
-    "焼": ("THIÊU", "nướng, đốt cháy"),
-    "笑": ("TIẾU", "cười, mỉm cười"),
-    "恥": ("SỈ", "xấu hổ, ngượng"),
-    "覚": ("GIÁC", "nhớ, cảm giác"),
-    "荷": ("HÀ", "hành lý, đồ đạc"),
-    "届": ("GIỚI", "gửi đến, chuyển đến"),
-    "濯": ("TRẠC", "giặt giũ"),
-    "寝": ("TẨM", "ngủ, nằm nghỉ"),
-    "踊": ("DŨNG", "nhảy múa, khiêu vũ"),
-    "宅": ("TRẠCH", "nhà ở"),
-    "戦": ("CHIẾN", "chiến đấu, chiến tranh"),
-    "経": ("KINH", "trải qua, kinh tế"),
-    "済": ("TẾ", "hoàn tất, kinh tế"),
-    "際": ("TẾ", "quốc tế, dịp"),
-    "関": ("QUAN", "quan hệ, liên quan"),
-    "党": ("ĐẢNG", "đảng phái, chính đảng"),
-    "泳": ("VỊNH", "bơi, bơi lội"),
-    "暖": ("NOÃN", "ấm áp"),
-    "静": ("TĨNH", "yên tĩnh, thanh bình"),
-    "込": ("NHẬP", "đông đúc, bao gồm"),
-    "婚": ("HÔN", "kết hôn, hôn nhân"),
-    "両": ("LƯỠNG", "cả hai, hai bên"),
-    "々": ("ĐỒNG", "dấu lặp chữ Hán"),
-    "賛": ("TÁN", "tán thành, khen ngợi"),
-    "対": ("ĐỐI", "đối diện, phản đối"),
-    "続": ("TỤC", "tiếp tục, liên tục"),
-    "夢": ("MỘNG", "giấc mơ, ước mơ"),
-    "鉄": ("THIẾT", "sắt, thép"),
-    "遅": ("TRÌ", "muộn, chậm trễ"),
-    "席": ("TỊCH", "chỗ ngồi, tham dự"),
-    "申": ("THÂN", "thưa, trình bày"),
-    "様": ("DẠNG", "ngài, hình dạng"),
-    "査": ("TRA", "điều tra, kiểm tra"),
-    "雪": ("TUYẾT", "tuyết"),
-    "直": ("TRỰC", "sửa chữa, thẳng"),
-    "険": ("HIỂM", "nguy hiểm, hiểm trở"),
-    "戻": ("LỆ", "quay lại, trả lại"),
-    "変": ("BIẾN", "thay đổi, kỳ lạ"),
-    "歯": ("XỈ", "răng"),
-    "髪": ("PHÁT", "tóc"),
-    "絵": ("HỘI", "bức tranh, hội họa"),
-    "伝": ("TRUYỀN", "truyền đạt, giúp đỡ"),
-}
-
 def clean_vietnamese(text):
     if not text:
         return ""
@@ -125,51 +31,8 @@ toc_entries = {}
 for m in re.finditer(r"(?:^|\n)\s*(\d+)\.\s*([一-龯])\s*([^\n]+?)\.{3,}\s*(\d+)", toc_text):
     num = int(m.group(1))
     char = m.group(2)
-    mid = m.group(3).strip()
     page_num = int(m.group(4))
-    parts = [p.strip() for p in re.split(r"\s{2,}", mid) if p.strip()]
-    if len(parts) == 1:
-        sub = parts[0].split()
-        hv = sub[0].upper()
-        mv = " ".join(sub[1:-1]) if len(sub) > 2 else parts[0]
-    else:
-        hv = parts[0].upper()
-        mv = parts[1]
-    toc_entries[num] = (char, hv, mv, page_num)
-
-# Update han_viet_map.json
-for char, (hv, mv) in SUPPLEMENTAL_HV.items():
-    han_viet_map[char] = {"han_viet": hv, "meaning_vi": mv}
-
-for num, (char, hv, mv, _) in toc_entries.items():
-    if char not in han_viet_map or not han_viet_map[char].get("han_viet"):
-        han_viet_map[char] = {"han_viet": hv, "meaning_vi": mv}
-
-with open('/home/dattruong/Documents/JPNKanji/data/han_viet_map.json', 'w', encoding='utf-8') as f:
-    json.dump(han_viet_map, f, ensure_ascii=False, indent=2)
-
-# Update book1.json
-with open('/home/dattruong/Documents/JPNKanji/data/book1.json', 'r', encoding='utf-8') as f:
-    b1 = json.load(f)
-
-for item in b1:
-    c = item["kanji"]
-    if c in SUPPLEMENTAL_HV:
-        hv, mv = SUPPLEMENTAL_HV[c]
-        if not item.get("han_viet"):
-            item["han_viet"] = hv
-        if not item.get("meaning_vi"):
-            item["meaning_vi"] = mv
-    elif c in han_viet_map:
-        if not item.get("han_viet"):
-            item["han_viet"] = han_viet_map[c].get("han_viet", "")
-        if not item.get("meaning_vi"):
-            item["meaning_vi"] = han_viet_map[c].get("meaning_vi", "").split("/")[0].strip()
-    if c == "々" and not item.get("strokes"):
-        item["strokes"] = 3
-
-with open('/home/dattruong/Documents/JPNKanji/data/book1.json', 'w', encoding='utf-8') as f:
-    json.dump(b1, f, ensure_ascii=False, indent=2)
+    toc_entries[num] = (char, page_num)
 
 # 2. Build continuous stream of Book 2 content pages (4..167)
 full_text = ""
@@ -181,22 +44,22 @@ for pno in range(4, 168):
 positions = []
 search_from = 0
 for num in range(1, 337):
-    char, hv, mv, page_num = toc_entries[num]
+    char, page_num = toc_entries[num]
     m = re.search(rf"(?:^|\n)\s*{num}\.\s*{char}", full_text[search_from:])
     if m:
         abs_pos = search_from + m.start()
-        positions.append((abs_pos, num, char, hv, mv, page_num))
+        positions.append((abs_pos, num, char, page_num))
         search_from = abs_pos + 5
 
 # Group numbers by expected PDF page to determine top/bottom image extraction
 page_groups = {}
-for _, num, char, hv, mv, page_num in positions:
+for _, num, char, page_num in positions:
     pno = page_num + 2
     page_groups.setdefault(pno, []).append(num)
 
 all_book2_kanji = []
 
-for idx, (start_pos, num, char, toc_hv, toc_mv, page_num) in enumerate(positions):
+for idx, (start_pos, num, char, page_num) in enumerate(positions):
     end_pos = positions[idx + 1][0] if idx + 1 < len(positions) else len(full_text)
     sec_text = full_text[start_pos:end_pos].strip()
 
@@ -321,8 +184,8 @@ for idx, (start_pos, num, char, toc_hv, toc_mv, page_num) in enumerate(positions
         "lesson": lesson_num,
         "number": num,
         "kanji": char,
-        "han_viet": toc_hv,
-        "meaning_vi": toc_mv,
+        "han_viet": han_viet_map[char]["han_viet"],
+        "meaning_vi": han_viet_map[char]["meaning_vi"],
         "meaning_en": ", ".join(meta.get("meanings", [])[:3]),
         "onyomi": on if on else meta.get("readings_on", []),
         "kunyomi": kun if kun else meta.get("readings_kun", []),
@@ -338,6 +201,9 @@ for idx, (start_pos, num, char, toc_hv, toc_mv, page_num) in enumerate(positions
 out_file = "/home/dattruong/Documents/JPNKanji/data/book2.json"
 with open(out_file, "w", encoding="utf-8") as f:
     json.dump(all_book2_kanji, f, ensure_ascii=False, indent=2)
+
+with open("/home/dattruong/Documents/JPNKanji/data/book1.json", encoding="utf-8") as f:
+    b1 = json.load(f)
 
 with open("/home/dattruong/Documents/JPNKanji/data/kanji_all.json", "w", encoding="utf-8") as f:
     json.dump(b1 + all_book2_kanji, f, ensure_ascii=False)

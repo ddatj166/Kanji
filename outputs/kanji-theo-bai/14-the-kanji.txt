@@ -1,0 +1,209 @@
+KANJI: 帽
+HÁN VIỆT: MẠO
+NGHĨA: mũ
+ON: ボウ, モウ
+KUN: ずきん, おおう
+NÉT: 12
+JLPT: N2
+MẸO NHỚ: Phác bằng nét đen trên nền trắng một người vừa kéo mũ len xuống sát mắt. Bên phải chữ 帽, khung trên là chóp mũ với hai đường gân ngang, còn 目 ở dưới là con mắt hé nhìn ra. Bên trái, giữ nguyên hình 巾 làm chiếc khăn có hai vạt buông cạnh má. Nhìn thấy mắt dưới chóp là nhớ ngay 帽 trong 帽子, chiếc mũ.
+VÍ DỤ:
+1. 帽子 | ぼうし | MẠO TỬ | mũ, nón
+2. 帽子屋 | ぼうしや | MẠO TỬ ỐC | cửa hàng bán mũ
+3. 脱帽 | だつぼう | THOÁT MẠO | bỏ mũ, ngả mũ thán phục
+4. 制帽 | せいぼう | CHẾ MẠO | mũ đồng phục
+5. 学生帽 | がくせいぼう | HỌC SINH MẠO | mũ đồng phục học sinh
+
+KANJI: 具
+HÁN VIỆT: CỤ
+NGHĨA: dụng cụ
+ON: グ
+KUN: そなえる, つぶさに
+NÉT: 8
+JLPT: N3
+MẸO NHỚ: Trên nền trắng, vẽ chiếc tủ đồ nghề bằng nét đen ngay trong chữ 具. Phần giống 目 là tủ có các ngăn xếp chồng. Nét ngang dài bên dưới làm mặt bàn, hai nét xòe ra là chân bàn. Thêm một chiếc cờ lê nhỏ nằm trong ngăn giữa. Muốn lấy dụng cụ, hãy mở ngăn tủ của chữ 具.
+VÍ DỤ:
+1. 道具 | どうぐ | ĐẠO CỤ | dụng cụ, đồ nghề
+2. 家具 | かぐ | GIA CỤ | đồ nội thất
+3. 文房具 | ぶんぼうぐ | VĂN PHÒNG CỤ | văn phòng phẩm
+4. 工具 | こうぐ | CÔNG CỤ | dụng cụ lao động, đồ nghề
+5. 具合 | ぐあい | CỤ HỢP | tình trạng, trạng thái
+
+KANJI: 波
+HÁN VIỆT: BA
+NGHĨA: sóng
+ON: ハ
+KUN: なみ
+NÉT: 8
+JLPT: N2
+MẸO NHỚ: Hãy nhìn 波 như một con sóng đang vỗ bờ. Trên nền trắng, vẽ ba giọt nước bằng đúng ba nét 氵 ở bên trái. Giữ nguyên 皮 bên phải, cho đầu nét gấp phía trên nhô ra như ngọn sóng và kéo một đường bọt mảnh theo nét xiên cuối đang xòe xuống. Bọt bắn thành ba giọt, thế là nhìn thấy sóng trong 波.
+VÍ DỤ:
+1. 波 | なみ | BA | sóng
+2. 波の音 | なみのおと | BA ÂM | tiếng sóng
+3. 津波 | つなみ | TÂN BA | sóng thần
+4. 電波 | でんぱ | ĐIỆN BA | sóng vô tuyến
+5. 波長 | はちょう | BA TRƯỜNG | bước sóng
+
+KANJI: 登
+HÁN VIỆT: ĐĂNG
+NGHĨA: leo lên
+ON: トウ, ト, ドウ, ショウ, チョウ
+KUN: のぼる, あがる
+NÉT: 12
+JLPT: N3
+MẸO NHỚ: Hình dung một người đang trèo lên chiếc bục cao. Phác chữ 登 bằng nét đen trên nền trắng. Giữ cụm 豆 ở dưới làm bục có mặt phẳng và chân đế. Biến hai cụm nét xòe phía trên thành hai đế giày có vạch chống trượt, một chân vừa nhấc lên khỏi bục. Đôi giày trèo lên bục nhắc ta đọc 登る là のぼる.
+VÍ DỤ:
+1. 登る | のぼる | ĐĂNG | leo, trèo lên
+2. 登山 | とざん | ĐĂNG SƠN | việc leo núi
+3. 登校 | とうこう | ĐĂNG HIỆU | việc đến trường
+4. 登録 | とうろく | ĐĂNG LỤC | đăng ký, ghi danh
+5. 登場 | とうじょう | ĐĂNG TRƯỜNG | sự xuất hiện, việc ra sân khấu
+
+KANJI: 願
+HÁN VIỆT: NGUYỆN
+NGHĨA: ước nguyện, cầu mong
+ON: ガン
+KUN: ねがう, ねがい
+NÉT: 19
+JLPT: N3
+MẸO NHỚ: Vẽ chữ 願 bằng nét đen trên nền trắng. Dưới mái dốc của 原 bên trái, biến khung 白 thành tờ giấy ghi điều ước, mấy nét nhỏ bên dưới thành dây treo. Ở bên phải, lấy khung lớn của 頁 làm gương mặt và thêm đôi mắt nhắm. Người ấy khẽ cúi đầu trước tờ giấy, thầm nguyện cho điều ước thành sự thật.
+VÍ DỤ:
+1. 願う | ねがう | NGUYỆN | mong ước, cầu mong
+2. 願い事 | ねがいごと | NGUYỆN SỰ | điều ước
+3. 願書 | がんしょ | NGUYỆN THƯ | đơn xin, đơn dự tuyển
+4. 願い | ねがい | NGUYỆN | điều mong ước
+5. 出願 | しゅつがん | XUẤT NGUYỆN | việc nộp đơn dự tuyển
+
+KANJI: 袋
+HÁN VIỆT: ĐẠI
+NGHĨA: túi
+ON: タイ, ダイ
+KUN: ふくろ
+NÉT: 11
+JLPT: N2
+MẸO NHỚ: Hãy tưởng tượng một bạn nhỏ cởi áo làm túi đựng đồ. Vẽ phần 代 phía trên như bàn tay đang xách quai. Bên dưới, giữ nguyên cổ và hai vạt của 衣, rồi thêm một nét cong mảnh nối hai vạt thành đáy túi. Nhìn chiếc áo treo lủng lẳng là nhớ 袋 nghĩa là túi.
+VÍ DỤ:
+1. 袋 | ふくろ | ĐẠI | cái túi
+2. 紙袋 | かみぶくろ | CHỈ ĐẠI | túi giấy
+3. 手袋 | てぶくろ | THỦ ĐẠI | găng tay
+4. 足袋 | たび | TÚC ĐẠI | tất truyền thống của Nhật có ngăn riêng cho ngón chân cái
+5. ごみ袋 | ごみぶくろ | ĐẠI | túi đựng rác
+
+KANJI: 落
+HÁN VIỆT: LẠC
+NGHĨA: rơi, rụng
+ON: ラク
+KUN: おちる, おち, おとす
+NÉT: 12
+JLPT: N3
+MẸO NHỚ: Vẽ một chiếc lá nhỏ mắc trên ngọn cỏ 艹 ở đầu chữ. Từ đó, cho mắt lần theo ba chấm nước 氵 bên trái như ba vị trí liên tiếp của một giọt sương đang rơi. Phía dưới bên phải, ô 口 của 各 làm chiếc cốc hứng giọt cuối cùng. Giọt nước rơi khỏi lá gợi chữ 落.
+VÍ DỤ:
+1. 落ちる | おちる | LẠC | rơi, rụng
+2. 落とす | おとす | LẠC | làm rơi
+3. 落ち葉 | おちば | LẠC DIỆP | lá rụng
+4. 落書き | らくがき | LẠC THƯ | chữ viết hoặc hình vẽ nguệch ngoạc
+5. 落下 | らっか | LẠC HẠ | sự rơi xuống
+
+KANJI: 隅
+HÁN VIỆT: NGUNG
+NGHĨA: góc
+ON: グウ
+KUN: すみ
+NÉT: 12
+JLPT: N2
+MẸO NHỚ: Hình dung một căn phòng nhìn từ trên xuống. Tô đậm nét đứng dài của 阝 bên trái làm bức tường. Ở phần 禺 bên phải, dùng khung vuông phía trên làm thùng đồ và nét gập phía dưới làm hai cạnh tường gặp nhau. Chiếc thùng được đẩy sát vào góc ấy. Nhớ vị trí của thùng là nhớ 隅 nghĩa là góc.
+VÍ DỤ:
+1. 隅 | すみ | NGUNG | góc, xó
+2. 片隅 | かたすみ | PHIẾN NGUNG | một góc nhỏ
+3. 四隅 | よすみ | TỨ NGUNG | bốn góc
+4. 隅々 | すみずみ | NGUNG NGUNG | mọi ngóc ngách
+5. 一隅 | いちぐう | NHẤT NGUNG | một góc, một phần nhỏ
+
+KANJI: 机
+HÁN VIỆT: CƠ
+NGHĨA: bàn
+ON: キ
+KUN: つくえ
+NÉT: 6
+JLPT: N2
+MẸO NHỚ: Vẽ 木 như một cây còn đứng bên trái. Bên phải, kéo bút theo 几 thành mặt bàn và hai chân, giữ nguyên cái móc nhỏ ở chân phải. Chỉ cần thêm một quyển vở mỏng trên nét ngang là thấy ngay chiếc bàn gỗ 机.
+VÍ DỤ:
+1. 机 | つくえ | CƠ | cái bàn
+2. 書き物机 | かきものづくえ | THƯ VẬT CƠ | bàn viết
+3. 勉強机 | べんきょうづくえ | MIỄN CƯỜNG CƠ | bàn học
+4. 事務机 | じむづくえ | SỰ VỤ CƠ | bàn làm việc văn phòng
+5. 机上 | きじょう | CƠ THƯỢNG | trên mặt bàn
+
+KANJI: 箱
+HÁN VIỆT: TƯƠNG
+NGHĨA: hộp
+ON: ソウ
+KUN: はこ
+NÉT: 15
+JLPT: N3
+MẸO NHỚ: Vẽ chiếc hộp đựng bút với hai cụm nét của ⺮ làm nan tre trên nắp. Dưới nắp, giữ nguyên 木 bên trái như dấu hiệu đồ gỗ. Lấy khung 目 bên phải làm thân hộp, hai nét ngang bên trong thành vạch chia ngăn. Mở chiếc nắp tre ấy là nhớ chữ 箱 nghĩa là hộp.
+VÍ DỤ:
+1. 箱 | はこ | TƯƠNG | cái hộp
+2. ごみ箱 | ごみばこ | TƯƠNG | thùng rác
+3. 本箱 | ほんばこ | BẢN TƯƠNG | tủ hoặc kệ sách
+4. 筆箱 | ふでばこ | BÚT TƯƠNG | hộp bút
+5. 空き箱 | あきばこ | KHÔNG TƯƠNG | hộp rỗng
+
+KANJI: 置
+HÁN VIỆT: TRÍ
+NGHĨA: đặt, để
+ON: チ
+KUN: おく, おき
+NÉT: 13
+JLPT: N3
+MẸO NHỚ: Ai vừa đặt giỏ đồ lên kệ? Trên nền trắng, vẽ chiếc giỏ nhìn ngang thành 罒, giữ nguyên các nan dọc. Ngay dưới giỏ, dùng phần 直 làm giá đỡ, lấy nét ngang dài dưới cùng làm chân kệ. Thêm hai đầu ngón tay vừa buông quai giỏ. Nhìn từ trên xuống, bạn thấy chiếc giỏ đã được đặt ngay ngắn vào chỗ.
+VÍ DỤ:
+1. 置く | おく | TRÍ | đặt, để
+2. 位置 | いち | VỊ TRÍ | vị trí
+3. 設置 | せっち | THIẾT TRÍ | việc lắp đặt
+4. 配置 | はいち | PHỐI TRÍ | sự bố trí, sắp xếp
+5. 置き場 | おきば | TRÍ TRƯỜNG | chỗ để đồ
+
+KANJI: 触
+HÁN VIỆT: XÚC
+NGHĨA: chạm
+ON: ショク
+KUN: ふれる, さわる, さわ
+NÉT: 13
+JLPT: N2
+MẸO NHỚ: Một con bọ đậu cạnh chiếc sừng. Dùng những nét của 角 bên trái làm chiếc sừng, với đầu nhọn ở trên. Bên phải, giữ nguyên khung của 虫 làm thân bọ, thêm hai chân mảnh và một chiếc râu vươn sang trái. Chấm một chấm đen ở nơi đầu râu vừa chạm sừng để nhớ 触 là chạm.
+VÍ DỤ:
+1. 触る | さわる | XÚC | sờ, chạm vào
+2. 触れる | ふれる | XÚC | chạm khẽ, tiếp xúc
+3. 接触 | せっしょく | TIẾP XÚC | sự tiếp xúc
+4. 触覚 | しょっかく | XÚC GIÁC | xúc giác
+5. 感触 | かんしょく | CẢM XÚC | cảm giác khi chạm vào
+
+KANJI: 菓
+HÁN VIỆT: QUẢ
+NGHĨA: bánh kẹo
+ON: カ
+KUN: —
+NÉT: 11
+JLPT: N2
+MẸO NHỚ: Tưởng tượng một chiếc kẹo trái cây có que cắm. Vẽ ô vuông chia tư của 果 thành viên kẹo có bốn múi, kéo nét dọc ở giữa xuống làm que và dùng hai nét xòe của 木 làm hai góc giấy gói. Trên đỉnh, biến 艹 thành hai chiếc lá nhỏ nhưng giữ đường ngang nối chúng. Thấy viên kẹo hình quả dưới đôi lá là nhớ 菓 trong お菓子.
+VÍ DỤ:
+1. お菓子 | おかし | QUẢ TỬ | bánh kẹo
+2. 和菓子 | わがし | HÒA QUẢ TỬ | bánh ngọt truyền thống Nhật Bản
+3. 洋菓子 | ようがし | DƯƠNG QUẢ TỬ | bánh ngọt kiểu phương Tây
+4. 駄菓子 | だがし | ĐÀ QUẢ TỬ | bánh kẹo bình dân, giá rẻ
+5. 製菓 | せいか | CHẾ QUẢ | việc làm bánh kẹo
+
+KANJI: 磨
+HÁN VIỆT: MA
+NGHĨA: mài, đánh bóng
+ON: マ
+KUN: みがく, する
+NÉT: 16
+JLPT: N2
+MẸO NHỚ: Trong xưởng nhỏ, một người thợ đang mài đá. Phác mái xưởng theo nét 广, dùng hai hình cây dưới mái làm hai cán gỗ. Ngay dưới cán, giữ nguyên 石 làm hòn đá mài, thêm hai nét cong ngắn cạnh mặt đá để gợi động tác chà qua chà lại. Đọc hình từ trên xuống: cán gỗ chuyển động trên đá, đồ vật dần nhẵn bóng.
+VÍ DỤ:
+1. 磨く | みがく | MA | mài, đánh bóng, chải cho sạch
+2. 歯磨き | はみがき | XỈ MA | việc đánh răng
+3. 靴磨き | くつみがき | NGOA MA | việc đánh giày
+4. 研磨 | けんま | NGHIÊN MA | sự mài, đánh bóng bề mặt
+5. 歯を磨く | はをみがく | XỈ MA | đánh răng

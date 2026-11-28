@@ -679,7 +679,6 @@ export default function HomePage() {
                     onClick={() => setActiveKanji(kanji)}
                     lessonStyle
                     lessonNumbers={searchingLessons ? lessonNumbersByCard.get(kanji.id) : undefined}
-                    lessonGloss={!searchingLessons && activeTab === 'lessons' ? worksheet.words.find(w => w.word === kanji.kanji)?.meaning ?? '' : undefined}
                     viewMode="grid"
                   />
                 ))}
