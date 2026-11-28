@@ -30,4 +30,4 @@ export interface KanjiEntry {
   isModified?: boolean;
 }
 
-export type BookFilter = 'all' | 'custom' | 'bookmarked' | 'lessons';
+export type BookFilter = 'all' | 'custom' | 'bookmarked' | 'lessons' | 'vocabulary';

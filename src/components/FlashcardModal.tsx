@@ -1,107 +1,113 @@
 'use client';
 
-import React, { useState, useEffect, useRef, useId } from 'react';
-import { X, Volume2, Check, Shuffle, Sparkles } from 'lucide-react';
-import { KanjiEntry } from '@/types/kanji';
+import React, { useEffect, useId, useRef, useState } from 'react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Check, RotateCw, Shuffle, Sparkles, Volume2, X } from 'lucide-react';
+import type { KanjiEntry } from '@/types/kanji';
+import { minnaPronunciation, type VocabularyCard } from '@/lib/minnaVocabulary';
 import { speakJapanese } from '@/lib/speech';
+
+type StudyCard = KanjiEntry | VocabularyCard;
 
 interface FlashcardModalProps {
   isOpen: boolean;
   onClose: () => void;
-  kanjiList: KanjiEntry[];
+  cardList: StudyCard[];
 }
 
-export const FlashcardModal: React.FC<FlashcardModalProps> = ({
-  isOpen,
-  onClose,
-  kanjiList,
-}) => {
+function newReview() {
+  return { index: 0, flipped: false, answers: new Map<StudyCard, boolean>() };
+}
+
+const iconButton = 'inline-grid h-10 w-10 shrink-0 place-items-center rounded-xl text-[#655941] transition-colors hover:bg-[#eee3d2] hover:text-[#913829]';
+
+export const FlashcardModal: React.FC<FlashcardModalProps> = ({ isOpen, onClose, cardList }) => {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
+  const [cards, setCards] = useState<StudyCard[]>([]);
+  const [review, setReview] = useState(newReview);
 
-  const [cards, setCards] = useState<KanjiEntry[]>([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isFlipped, setIsFlipped] = useState(false);
-  const [rememberedCount, setRememberedCount] = useState(0);
+  useEffect(() => {
+    if (isOpen && cardList.length > 0) {
+      setCards(cardList);
+      setReview(newReview());
+    }
+  }, [isOpen, cardList]);
 
-  // Open/close native <dialog> and bind light-dismiss fallback
+  const hasCards = cards.length > 0;
+
   useEffect(() => {
     const dialog = dialogRef.current;
-    if (!dialog) return;
-
-    if (isOpen && kanjiList.length > 0 && !dialog.open) {
-      dialog.showModal();
-    } else if (!isOpen && dialog.open) {
-      dialog.close();
-    }
+    if (!isOpen || !hasCards || !dialog) return;
+    if (!dialog.open) dialog.showModal();
 
     const handleLightDismissFallback = (event: MouseEvent) => {
-      if ('closedBy' in HTMLDialogElement.prototype) return;
-      if (event.target !== dialog) return;
-      const rect = dialog.getBoundingClientRect();
-      const isDialogContent =
-        rect.top <= event.clientY &&
-        event.clientY <= rect.top + rect.height &&
-        rect.left <= event.clientX &&
-        event.clientX <= rect.left + rect.width;
-      if (isDialogContent) return;
-      dialog.close();
+      if ('closedBy' in HTMLDialogElement.prototype || event.target !== dialog) return;
+      const { top, bottom, left, right } = dialog.getBoundingClientRect();
+      if (event.clientY < top || event.clientY > bottom || event.clientX < left || event.clientX > right) {
+        dialog.close();
+      }
     };
 
     dialog.addEventListener('click', handleLightDismissFallback);
-    return () => {
-      dialog.removeEventListener('click', handleLightDismissFallback);
-    };
-  }, [isOpen, kanjiList.length, cards.length]);
+    return () => dialog.removeEventListener('click', handleLightDismissFallback);
+  }, [isOpen, hasCards]);
 
-  useEffect(() => {
-    if (isOpen && kanjiList.length > 0) {
-      setCards([...kanjiList]);
-      setCurrentIndex(0);
-      setIsFlipped(false);
-      setRememberedCount(0);
-    }
-  }, [isOpen, kanjiList]);
+  const current = cards[review.index];
+  const kanji = current && 'kanji' in current ? current : undefined;
+  const vocabulary = current && 'word' in current ? current : undefined;
+  const prompt = vocabulary?.word ?? kanji?.kanji;
+  const reading = vocabulary ? minnaPronunciation(vocabulary.reading) : kanji?.kanji;
+  const image = kanji?.mnemonic.image_url;
+  const story = kanji?.mnemonic.story;
 
+  const flip = () => setReview(previous => ({ ...previous, flipped: !previous.flipped }));
+  const move = (direction: -1 | 1) => {
+    setReview(previous => {
+      const index = Math.min(cards.length, Math.max(0, previous.index + direction));
+      return index === previous.index ? previous : { ...previous, index, flipped: false };
+    });
+  };
+  const rate = (remembered: boolean) => {
+    setReview(previous => {
+      const card = cards[previous.index];
+      if (!card) return previous;
+      const answers = new Map(previous.answers);
+      answers.set(card, remembered);
+      return { answers, index: previous.index + 1, flipped: false };
+    });
+  };
+  const shuffle = () => {
+    setCards([...cards].sort(() => Math.random() - 0.5));
+    setReview(previous => ({ ...previous, index: 0, flipped: false }));
+  };
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (!isOpen || currentIndex >= cards.length) return;
-      if (e.code === 'Space') {
-        e.preventDefault();
-        setIsFlipped((prev) => !prev);
-      } else if (e.code === 'ArrowRight') {
-        e.preventDefault();
-        handleNext(true);
-      } else if (e.code === 'ArrowLeft') {
-        e.preventDefault();
-        handleNext(false);
+    if (!isOpen || !hasCards) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (!dialogRef.current?.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.isComposing) return;
+
+      if (event.code === 'Space') {
+        if (!current || (event.target instanceof HTMLElement && event.target.closest('button'))) return;
+        event.preventDefault();
+        if (!event.repeat) flip();
+        return;
+      }
+
+      if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+      event.preventDefault();
+      if (event.repeat) return;
+
+      switch (event.key) {
+        case 'ArrowUp': rate(true); break;
+        case 'ArrowDown': rate(false); break;
+        case 'ArrowLeft': move(-1); break;
+        case 'ArrowRight': move(1); break;
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, currentIndex, cards.length]);
+  });
 
-  if (!isOpen || cards.length === 0) return null;
-
-  const current = cards[currentIndex];
-
-  const handleShuffle = () => {
-    const shuffled = [...cards].sort(() => Math.random() - 0.5);
-    setCards(shuffled);
-    setCurrentIndex(0);
-    setIsFlipped(false);
-  };
-
-  const handleNext = (remembered: boolean) => {
-    if (currentIndex >= cards.length) return;
-    if (remembered) {
-      setRememberedCount((prev) => prev + 1);
-    }
-    setIsFlipped(false);
-    setCurrentIndex((prev) => prev + 1);
-  };
-
-  const isCompleted = currentIndex >= cards.length;
+  if (!isOpen || !hasCards) return null;
 
   return (
     <dialog
@@ -109,182 +115,130 @@ export const FlashcardModal: React.FC<FlashcardModalProps> = ({
       {...({ closedby: 'any' } as any)}
       aria-labelledby={titleId}
       onClose={onClose}
-      className="m-auto p-0 w-[calc(100%-1.5rem)] max-w-lg bg-white rounded-3xl shadow-2xl border border-slate-200/90 overflow-hidden backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm outline-none"
+      className="m-auto max-h-[calc(100dvh-1rem)] w-[calc(100%-1rem)] max-w-lg overflow-y-auto rounded-[1.5rem] border border-[#e3d8c6] bg-[#fffdf8] p-0 text-[#302d27] shadow-2xl backdrop:bg-[#302820]/55 backdrop:backdrop-blur-sm"
     >
-      <div className="flex flex-col">
-        {/* Header */}
-        <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-100 bg-white">
-          <div className="flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-amber-500" />
-            <h3 id={titleId} className="text-sm font-bold text-slate-800">
-              Flashcard
-            </h3>
-            <span className="text-xs text-slate-400 font-mono">
-              {Math.min(currentIndex + 1, cards.length)} / {cards.length}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-1">
-            <button
-              type="button"
-              onClick={handleShuffle}
-              className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-lg transition-colors"
-              title="Xáo trộn thẻ"
-            >
-              <Shuffle className="w-4 h-4" />
-            </button>
-            <button
-              type="button"
-              onClick={onClose}
-              className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-lg transition-colors"
-              title="Đóng (Esc)"
-            >
-              <X className="w-5 h-5" />
-            </button>
+      <header className="flex items-center justify-between gap-3 px-4 py-3 sm:px-5">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#f3e6d4] text-[#913829]">
+            <Sparkles size={18} aria-hidden="true" />
+          </span>
+          <div>
+            <h3 id={titleId} className="text-sm font-bold">Flashcard</h3>
+            <p className="text-xs tabular-nums text-[#655941]">
+              {Math.min(review.index + 1, cards.length)} / {cards.length}
+            </p>
           </div>
         </div>
-
-        {/* Thin Progress Bar */}
-        <div className="w-full h-1 bg-slate-100">
-          <div
-            className="h-full bg-red-600 transition-all duration-300"
-            style={{ width: `${(currentIndex / cards.length) * 100}%` }}
-          />
+        <div className="flex gap-1">
+          <button type="button" onClick={shuffle} className={iconButton} aria-label="Xáo trộn thẻ" title="Xáo trộn thẻ">
+            <Shuffle size={17} aria-hidden="true" />
+          </button>
+          <button type="button" onClick={onClose} className={iconButton} aria-label="Đóng flashcard" title="Đóng (Esc)">
+            <X size={19} aria-hidden="true" />
+          </button>
         </div>
+      </header>
 
-        {/* Card Content Area */}
-        <div className="p-5 sm:p-6">
-          {!isCompleted ? (
-            <div className="space-y-4">
-              {/* Fixed-Height Flashcard Box */}
-              <div
-                onClick={() => setIsFlipped(!isFlipped)}
-                className="relative w-full h-[350px] bg-slate-50/60 hover:bg-slate-50 border border-slate-200/90 hover:border-red-300 rounded-2xl p-6 cursor-pointer transition-all flex flex-col items-center justify-between select-none"
-              >
-                {!isFlipped ? (
-                  /* FRONT FACE */
-                  <>
-                    <div className="w-full flex items-center justify-between text-xs text-slate-400">
-                      <span>
-                        {current.book === 1 ? 'Q1' : current.book === 2 ? 'Q2' : current.book === 4 ? 'Phiếu' : 'Tự thêm'} • Bài {current.lesson}
-                      </span>
-                      <span>
-                        {current.strokes} nét {current.jlpt ? `• ${current.jlpt}` : ''}
-                      </span>
-                    </div>
-
-                    <div className="flex items-center justify-center my-auto">
-                      <span className="text-8xl sm:text-9xl font-bold font-serif text-slate-900 leading-none">
-                        {current.kanji}
-                      </span>
-                    </div>
-
-                    <span className="text-[11px] text-slate-400">
-                      Chạm hoặc nhấn <kbd className="px-1.5 py-0.5 bg-white border border-slate-200 rounded text-[10px]">Space</kbd> để lật
-                    </span>
-                  </>
-                ) : (
-                  /* BACK FACE: Look & Learn Illustration + Han Viet + Story */
-                  <div className="flex flex-col items-center justify-between text-center w-full h-full">
-                    <div className="w-full flex items-center justify-between">
-                      <span className="text-2xl font-bold font-serif text-slate-800">
-                        {current.kanji}
-                      </span>
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          speakJapanese(current.kanji);
-                        }}
-                        className="p-1.5 text-slate-400 hover:text-red-600 hover:bg-white rounded-lg transition-colors"
-                        title="Nghe phát âm"
-                      >
-                        <Volume2 className="w-4 h-4" />
-                      </button>
-                    </div>
-
-                    {current.mnemonic.image_url && (
-                      <div className="w-32 h-32 rounded-xl bg-white p-1.5 border border-slate-200/80 flex items-center justify-center overflow-hidden shrink-0">
-                        <img
-                          src={current.mnemonic.image_url}
-                          alt={current.kanji}
-                          className="max-w-full max-h-full object-contain"
-                        />
-                      </div>
-                    )}
-
-                    <div>
-                      <h4 className="text-xl font-bold text-red-700 tracking-wide uppercase">
-                        {current.han_viet}
-                      </h4>
-                      <p className="text-sm font-medium text-slate-700 mt-0.5">
-                        {current.meaning_vi}
-                      </p>
-                    </div>
-
-                    {current.mnemonic.story ? (
-                      <p className="text-xs text-amber-950 bg-amber-50/90 border border-amber-200/60 px-3 py-2 rounded-xl w-full line-clamp-3">
-                        💡 {current.mnemonic.story}
-                      </p>
-                    ) : (
-                      <div />
-                    )}
-                  </div>
-                )}
-              </div>
-
-              {/* Action Buttons */}
-              <div className="grid grid-cols-2 gap-3">
-                <button
-                  type="button"
-                  onClick={() => handleNext(false)}
-                  className="py-2.5 px-4 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200/80 transition-colors"
-                >
-                  Chưa thuộc (←)
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleNext(true)}
-                  className="py-2.5 px-4 rounded-xl text-xs font-bold text-white bg-red-600 hover:bg-red-700 transition-colors shadow-sm"
-                >
-                  Đã nhớ (→)
-                </button>
-              </div>
-            </div>
-          ) : (
-            /* Completed Screen */
-            <div className="py-10 flex flex-col items-center justify-center text-center space-y-3">
-              <div className="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
-                <Check className="w-7 h-7" />
-              </div>
-              <h4 className="text-lg font-bold text-slate-800">Hoàn thành phiên ôn tập!</h4>
-              <p className="text-xs text-slate-500">
-                Đã nhớ <b>{rememberedCount}</b> / {cards.length} chữ Kanji.
-              </p>
-              <div className="flex gap-2.5 pt-3">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setCurrentIndex(0);
-                    setRememberedCount(0);
-                    setIsFlipped(false);
-                  }}
-                  className="px-4 py-2 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl"
-                >
-                  Ôn tập lại
-                </button>
-                <button
-                  type="button"
-                  onClick={onClose}
-                  className="px-5 py-2 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-xl"
-                >
-                  Đóng
-                </button>
-              </div>
-            </div>
-          )}
-        </div>
+      <div className="h-1 bg-[#eee5d6]" aria-hidden="true">
+        <div className="h-full bg-[#973d2e] transition-[width] motion-reduce:transition-none" style={{ width: `${(review.index / cards.length) * 100}%` }} />
       </div>
+
+      {current ? (
+        <div className="space-y-3 p-3 sm:p-5">
+          <div className="relative isolate grid min-h-[clamp(13.5rem,42dvh,21rem)] rounded-2xl border border-[#e3d8c6] bg-[#f8f0e1] transition-colors hover:border-[#bb8878]">
+            <button
+              type="button"
+              autoFocus
+              onClick={flip}
+              aria-label={review.flipped ? 'Lật về mặt trước' : 'Lật thẻ xem đáp án'}
+              aria-keyshortcuts="Space"
+              className="absolute inset-0 w-full cursor-pointer rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#913829]"
+            />
+            {review.flipped ? (
+              <div className="pointer-events-none relative flex min-w-0 flex-col items-center justify-between gap-3 p-4 text-center sm:p-5">
+                <div className="flex w-full items-start justify-between gap-2">
+                  <span lang="ja" className="min-w-0 whitespace-pre-line break-words text-left font-serif text-2xl font-bold">{prompt}</span>
+                  <button
+                    type="button"
+                    onClick={() => { if (reading) speakJapanese(reading); }}
+                    className={`pointer-events-auto ${iconButton}`}
+                    aria-label="Nghe phát âm"
+                    title="Nghe phát âm"
+                  >
+                    <Volume2 size={18} aria-hidden="true" />
+                  </button>
+                </div>
+                {image && <img src={image} alt="" className="h-[clamp(4rem,16dvh,8rem)] w-auto max-w-full rounded-lg bg-white object-contain" />}
+                <div className="min-w-0 max-w-full">
+                  <h4 lang={vocabulary ? 'ja' : undefined} className="whitespace-pre-line break-words text-xl font-bold text-[#913829]">
+                    {vocabulary?.reading ?? kanji?.han_viet}
+                  </h4>
+                  <p className="mt-1 whitespace-pre-line break-words text-sm">{vocabulary?.meaning ?? kanji?.meaning_vi}</p>
+                </div>
+                {story && <p className="line-clamp-3 w-full rounded-lg bg-[#fffaf0] px-3 py-2 text-xs leading-relaxed text-[#655941]">{story}</p>}
+              </div>
+            ) : (
+              <div className="pointer-events-none relative grid min-w-0 grid-rows-[auto_1fr_auto] gap-2 rounded-2xl bg-[linear-gradient(90deg,#ddcfba55_1px,transparent_1px),linear-gradient(#ddcfba55_1px,transparent_1px)] bg-[size:24px_24px] p-4 sm:p-5">
+                <div className="flex flex-wrap justify-between gap-1 text-xs text-[#655941]">
+                  <span>
+                    {kanji ? (kanji.book === 1 ? 'Q1' : kanji.book === 2 ? 'Q2' : kanji.book === 4 ? 'Phiếu' : 'Tự thêm') : 'Minna no Nihongo'} · Bài {current.lesson}
+                  </span>
+                  {kanji && <span>{kanji.strokes} nét {kanji.jlpt && `· ${kanji.jlpt}`}</span>}
+                </div>
+                <div lang="ja" className={`self-center text-center font-serif font-bold ${vocabulary
+                  ? 'whitespace-pre-line break-words text-3xl sm:text-4xl'
+                  : 'text-[clamp(4rem,14dvh,8rem)] leading-none'}`}>
+                  {prompt}
+                </div>
+                <span className="mx-auto inline-flex items-center gap-1.5 rounded-full border border-[#e3d8c6] bg-[#fffdf8] px-2.5 py-1 text-xs font-medium text-[#655941]">
+                  <RotateCw size={13} aria-hidden="true" /> Lật thẻ
+                  <kbd className="hidden rounded border border-[#e3d8c6] px-1 sm:inline">Space</kbd>
+                </span>
+              </div>
+            )}
+          </div>
+
+          <div className="grid grid-cols-2 gap-2.5">
+            <button type="button" onClick={() => rate(false)} aria-keyshortcuts="ArrowDown"
+              className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#e1cbb4] bg-[#f6ebdc] px-2 py-2 text-sm font-semibold text-[#684924] transition-colors hover:bg-[#efe0cc]">
+              <ArrowDown size={16} aria-hidden="true" /> Chưa thuộc
+            </button>
+            <button type="button" onClick={() => rate(true)} aria-keyshortcuts="ArrowUp"
+              className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#2e604c] px-2 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#244d3c]">
+              <ArrowUp size={16} aria-hidden="true" /> Thuộc rồi
+            </button>
+          </div>
+
+          <div className="flex justify-between gap-2 border-t border-[#ece3d5] pt-2 text-sm font-medium text-[#655941]">
+            <button type="button" onClick={() => move(-1)} disabled={review.index === 0} aria-keyshortcuts="ArrowLeft"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2 hover:bg-[#f3eadd] disabled:opacity-40 disabled:hover:bg-transparent">
+              <ArrowLeft size={16} aria-hidden="true" /> Quay lại
+            </button>
+            <button type="button" onClick={() => move(1)} aria-keyshortcuts="ArrowRight"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2 hover:bg-[#f3eadd]">
+              Tiếp theo <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      ) : (
+        <div className="flex flex-col items-center space-y-3 px-4 py-10 text-center">
+          <span className="grid h-14 w-14 place-items-center rounded-full bg-[#e7f0e9] text-[#2e604c]">
+            <Check size={27} aria-hidden="true" />
+          </span>
+          <h4 className="text-lg font-bold">Hoàn thành phiên ôn tập!</h4>
+          <p className="text-sm text-[#655941]">
+            Đã nhớ <b>{Array.from(review.answers.values()).filter(Boolean).length}</b> / {cards.length} {'word' in cards[0] ? 'mục từ' : 'chữ Kanji'}.
+          </p>
+          <div className="flex flex-wrap justify-center gap-2 pt-2 text-sm font-semibold">
+            <button type="button" onClick={() => move(-1)} aria-keyshortcuts="ArrowLeft" className="inline-flex items-center gap-1 rounded-lg px-3 py-2 text-[#655941] hover:bg-[#f3eadd]">
+              <ArrowLeft size={16} aria-hidden="true" /> Quay lại
+            </button>
+            <button type="button" onClick={() => setReview(newReview())} className="rounded-lg bg-[#973d2e] px-3 py-2 text-white hover:bg-[#843427]">
+              Ôn tập lại
+            </button>
+          </div>
+        </div>
+      )}
     </dialog>
   );
 };

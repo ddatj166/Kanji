@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
-import { LessonPicker, LessonExercises, StudyCover, lessons, StudySection } from '@/components/WorksheetStudy';
+import { LessonPicker, LessonExercises, StudyCover, StudyLessonControl, lessons, StudySection } from '@/components/WorksheetStudy';
 import Fuse from 'fuse.js';
 import { Navbar } from '@/components/Navbar';
 import { FilterBar } from '@/components/FilterBar';
@@ -9,11 +9,14 @@ import { KanjiCard } from '@/components/KanjiCard';
 import { KanjiModal } from '@/components/KanjiModal';
 import { AddKanjiModal } from '@/components/AddKanjiModal';
 import { FlashcardModal } from '@/components/FlashcardModal';
+import { VocabularyStudy } from '@/components/VocabularyStudy';
+import { StudyColumnControl, useStudyColumns } from '@/components/StudyColumnControl';
 import { AuthModal } from '@/components/AuthModal';
 import { KanjiEntry, BookFilter } from '@/types/kanji';
 import { foldRomajiVowels, normalizeRomaji, readingToRomaji } from '@/lib/romaji';
+import { filterMinnaLessons, minnaLessons, minnaLessonNumbers } from '@/lib/minnaVocabulary';
 import { createClient } from '@/lib/supabase/client';
-import { Loader2, SearchX, Undo2, X, AlertTriangle } from 'lucide-react';
+import { Layers, Loader2, SearchX, Undo2, X, AlertTriangle } from 'lucide-react';
 
 const lessonNumbersByCard = new Map<string, number[]>();
 for (const lesson of lessons) {
@@ -25,7 +28,7 @@ for (const lesson of lessons) {
 }
 
 const collectionCopy = {
-  all: { title: 'Thư viện Kanji', description: 'Tra chữ theo Hán Việt, nghĩa hoặc cấp độ JLPT.', heading: 'Danh sách Kanji' },
+  all: { title: 'Thư viện Kanji', description: 'Tra chữ theo Kanji, Hán Việt, nghĩa hoặc rōmaji.', heading: 'Danh sách Kanji' },
   custom: { title: 'Kanji tự thêm', description: 'Các chữ Kanji bạn đã thêm vào bộ sưu tập.', heading: 'Bộ sưu tập của bạn' },
   bookmarked: { title: 'Kanji đã lưu', description: 'Mở lại những chữ đã đánh dấu để ôn tập.', heading: 'Danh sách đã lưu' },
 } as const;
@@ -77,10 +80,22 @@ export default function HomePage() {
   // Filter & Search states
   const [searchQuery, setSearchQuery] = useState('');
   const [activeTab, setActiveTab] = useState<BookFilter>('all');
-  const [selectedLesson, setSelectedLesson] = useState<number | 'all'>('all');
-  const [selectedJlpt, setSelectedJlpt] = useState<string | 'all'>('all');
   const [viewMode, setViewMode] = useState<'grid' | 'compact'>('grid');
   const [displayCount, setDisplayCount] = useState(50);
+  const isVocabulary = activeTab === 'vocabulary';
+  const [vocabularyLessonNumber, setVocabularyLessonNumber] = useState(minnaLessonNumbers[0]);
+  const vocabularyLesson = minnaLessons.find(lesson => lesson.number === vocabularyLessonNumber)!;
+  const searchingVocabulary = isVocabulary && searchQuery.trim().length > 0;
+  const vocabularyLessons = useMemo(
+    () => {
+      if (!isVocabulary) return [];
+      return searchingVocabulary ? filterMinnaLessons('all', searchQuery) : [vocabularyLesson];
+    },
+    [isVocabulary, searchingVocabulary, vocabularyLesson, searchQuery],
+  );
+  const vocabularyCards = useMemo(() => vocabularyLessons.flatMap(lesson =>
+    lesson.words.map(word => ({ ...word, lesson: lesson.number })),
+  ), [vocabularyLessons]);
 
   const searchingLessons = activeTab === 'lessons' && searchQuery.trim().length > 0;
   const [worksheetNumber, setWorksheetNumber] = useState(1);
@@ -91,8 +106,9 @@ export default function HomePage() {
   }, [worksheet, allKanji]);
 
   const [studySection, setStudySection] = useState<StudySection>('kanji');
-  const collection = activeTab === 'lessons' ? null : collectionCopy[activeTab];
+  const collection = activeTab === 'lessons' || activeTab === 'vocabulary' ? null : collectionCopy[activeTab];
   const tabCards = useMemo(() => {
+    if (activeTab === 'vocabulary') return [];
     if (activeTab === 'lessons') return lessonCards;
     if (activeTab === 'custom') return allKanji.filter(k => k.book === 3);
     if (activeTab === 'bookmarked') return allKanji.filter(k => bookmarkedIds.has(k.id));
@@ -100,10 +116,15 @@ export default function HomePage() {
   }, [activeTab, allKanji, bookmarkedIds, lessonCards]);
 
   const coverChoices = useMemo(() => {
+    if (isVocabulary) {
+      const characters = new Set(vocabularyLesson.words.flatMap(word => Array.from(word.word)));
+      return allKanji.filter(card => card.mnemonic.image_url && characters.has(card.kanji));
+    }
     const illustrated = tabCards.filter(k => k.mnemonic.image_url);
     return illustrated.length ? illustrated : allKanji.filter(k => k.book !== 3 && k.mnemonic.image_url);
-  }, [tabCards, allKanji]);
-  const coverContext = activeTab === 'lessons' ? `lesson-${worksheetNumber}` : activeTab;
+  }, [isVocabulary, vocabularyLesson, tabCards, allKanji]);
+  const coverContext = isVocabulary ? `vocabulary-${vocabularyLessonNumber}`
+    : activeTab === 'lessons' ? `lesson-${worksheetNumber}` : activeTab;
   const [cover, setCover] = useState<{ context: string; card: KanjiEntry }>();
   useEffect(() => {
     const roll = Math.random();
@@ -373,20 +394,13 @@ export default function HomePage() {
     }
   };
 
-  // Reset lesson filter when switching book
   const handleTabChange = (tab: BookFilter) => {
     setActiveTab(tab);
-    if (tab === 'lessons') {
-      setSelectedJlpt('all');
-    }
-    setSelectedLesson('all');
     setDisplayCount(50);
   };
 
   const handleResetFilters = () => {
     setSearchQuery('');
-    setSelectedLesson('all');
-    setSelectedJlpt('all');
     setDisplayCount(50);
   };
 
@@ -394,22 +408,6 @@ export default function HomePage() {
     setActiveTab('all');
     handleResetFilters();
   };
-
-  // Available lessons based on active tab
-  const availableLessons = useMemo(() => {
-    if (activeTab === 'lessons') return [];
-    return Array.from(new Set(tabCards.map(k => k.lesson))).sort((a, b) => a - b);
-  }, [activeTab, tabCards]);
-
-  // Counts
-  const counts = useMemo(() => {
-    return {
-      lessons: lessons.length,
-      total: allKanji.length,
-      custom: allKanji.filter((k) => k.book === 3).length,
-      bookmarked: bookmarkedIds.size,
-    };
-  }, [allKanji, bookmarkedIds]);
 
   // Fuzzy Search Index
   const fuse = useMemo(() => {
@@ -443,6 +441,7 @@ export default function HomePage() {
 
   // Filtered List
   const filteredKanji = useMemo(() => {
+    if (isVocabulary) return tabCards;
     const source = searchingLessons ? allKanji.filter(card => lessonNumbersByCard.has(card.id)) : tabCards;
     let result = source;
 
@@ -491,16 +490,12 @@ export default function HomePage() {
       }
     }
 
-    if (selectedLesson !== 'all') {
-      result = result.filter((k) => k.lesson === selectedLesson);
-    }
-
-    if (selectedJlpt !== 'all') {
-      result = result.filter((k) => k.jlpt === selectedJlpt);
-    }
-
     return result;
-  }, [tabCards, allKanji, searchQuery, searchingLessons, selectedLesson, selectedJlpt, fuse, romajiReadings, lessonWords]);
+  }, [isVocabulary, tabCards, allKanji, searchQuery, searchingLessons, fuse, romajiReadings, lessonWords]);
+
+  const { columns: kanjiColumns, selected: selectedKanjiColumns, toggleColumn: toggleKanjiColumn } = useStudyColumns(
+    activeTab === 'lessons' && !isLoading && filteredKanji.length > 0 && (searchingLessons || studySection === 'kanji'),
+  );
 
   const displayedItems = useMemo(() => {
     return filteredKanji.slice(0, displayCount);
@@ -512,14 +507,14 @@ export default function HomePage() {
     return filteredKanji.findIndex((k) => k.id === activeKanji.id);
   }, [activeKanji, filteredKanji]);
 
-  const hasActiveFilters =
-    searchQuery.trim() !== '' || selectedLesson !== 'all' || selectedJlpt !== 'all';
+  const hasActiveFilters = searchQuery.trim() !== '';
 
   return (
     <div className="min-h-screen flex flex-col bg-[#faf8f3] text-slate-800">
       {/* Unified Header with Centered Search */}
       <Navbar
         searchQuery={searchQuery}
+        searchPlaceholder={isVocabulary ? 'Tìm từ, kana, rōmaji, nghĩa…' : undefined}
         onSearchChange={(q) => {
           setSearchQuery(q);
           setStudySection('kanji');
@@ -538,7 +533,7 @@ export default function HomePage() {
           setIsAddModalOpen(true);
         }}
         onOpenFlashcards={() => setIsFlashcardOpen(true)}
-        filteredCount={filteredKanji.length}
+        filteredCount={isVocabulary ? vocabularyCards.length : filteredKanji.length}
         userEmail={userEmail}
         onOpenAuthModal={() => {
           setAuthReasonMessage('');
@@ -565,21 +560,8 @@ export default function HomePage() {
       <FilterBar
         activeTab={activeTab}
         onTabChange={handleTabChange}
-        selectedLesson={selectedLesson}
-        onLessonChange={(l) => {
-          setSelectedLesson(l);
-          setDisplayCount(50);
-        }}
-        selectedJlpt={selectedJlpt}
-        onJlptChange={(j) => {
-          setSelectedJlpt(j);
-          setStudySection('kanji');
-          setDisplayCount(50);
-        }}
         viewMode={viewMode}
         onViewModeChange={setViewMode}
-        counts={counts}
-        availableLessons={availableLessons}
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}
       />
@@ -608,12 +590,30 @@ export default function HomePage() {
             </div>
           </>
         )}
-        {searchingLessons && !isLoading && (
+        {(searchingVocabulary || (searchingLessons && !isLoading)) && (
           <div className="study-nav">
             <h2 className="pb-3 pt-2 font-semibold">Kết quả tìm kiếm trong tất cả các bài</h2>
           </div>
         )}
-        {isLoading ? (
+        {isVocabulary ? (
+          <>
+            {!searchingVocabulary && (
+              <StudyCover {...coverControls} openPreview={setActiveKanji}>
+                <div className="study-selectors">
+                  <div>Minna no Nihongo</div>
+                  <span aria-hidden="true">/</span>
+                  <StudyLessonControl number={vocabularyLessonNumber} options={minnaLessonNumbers} select={setVocabularyLessonNumber} />
+                </div>
+                <h2>{vocabularyLesson.title}</h2>
+                <p>{vocabularyLesson.words.length} mục từ</p>
+                <button type="button" className="study-practice" onClick={() => setIsFlashcardOpen(true)}>
+                  <Layers size={16} /> Ôn bài này
+                </button>
+              </StudyCover>
+            )}
+            <VocabularyStudy lessons={vocabularyLessons} viewMode={viewMode} isSearching={searchingVocabulary} />
+          </>
+        ) : isLoading ? (
           <div className="flex flex-col items-center justify-center py-24 space-y-3">
             <Loader2 className="w-7 h-7 text-red-600 animate-spin" />
             <p className="text-xs text-slate-400 font-medium">Đang tải dữ liệu Kanji...</p>
@@ -660,6 +660,9 @@ export default function HomePage() {
           </div>
         ) : (
           <div className="space-y-4">
+            {activeTab === 'lessons' && (
+              <StudyColumnControl selected={selectedKanjiColumns} onToggle={toggleKanjiColumn} termLabel="Chữ Kanji" />
+            )}
             {/* Show subtle filter count ONLY when actively searching or filtering */}
             {hasActiveFilters && (
               <div className="text-xs text-slate-500">
@@ -668,37 +671,21 @@ export default function HomePage() {
             )}
 
             {/* Grid or Compact List */}
-            {viewMode === 'grid' ? (
-              <div className="study-grid">
-                {displayedItems.map((kanji) => (
-                  <KanjiCard
-                    key={kanji.id}
-                    kanji={kanji}
-                    isBookmarked={bookmarkedIds.has(kanji.id)}
-                    onToggleBookmark={handleToggleBookmark}
-                    onClick={() => setActiveKanji(kanji)}
-                    lessonStyle
-                    lessonNumbers={searchingLessons ? lessonNumbersByCard.get(kanji.id) : undefined}
-                    viewMode="grid"
-                  />
-                ))}
-              </div>
-            ) : (
-              <div className="study-list">
-                {displayedItems.map((kanji) => (
-                  <KanjiCard
-                    key={kanji.id}
-                    kanji={kanji}
-                    isBookmarked={bookmarkedIds.has(kanji.id)}
-                    onToggleBookmark={handleToggleBookmark}
-                    onClick={() => setActiveKanji(kanji)}
-                    lessonStyle
-                    lessonNumbers={searchingLessons ? lessonNumbersByCard.get(kanji.id) : undefined}
-                    viewMode="compact"
-                  />
-                ))}
-              </div>
-            )}
+            <div className={viewMode === 'grid' ? 'study-grid' : 'study-list'}>
+              {displayedItems.map((kanji) => (
+                <KanjiCard
+                  key={kanji.id}
+                  kanji={kanji}
+                  isBookmarked={bookmarkedIds.has(kanji.id)}
+                  onToggleBookmark={handleToggleBookmark}
+                  onClick={() => setActiveKanji(kanji)}
+                  lessonStyle
+                  lessonNumbers={searchingLessons ? lessonNumbersByCard.get(kanji.id) : undefined}
+                  columns={activeTab === 'lessons' ? kanjiColumns : undefined}
+                  viewMode={viewMode}
+                />
+              ))}
+            </div>
 
             {/* Load More Button */}
             {displayCount < filteredKanji.length && (
@@ -780,7 +767,7 @@ export default function HomePage() {
       <FlashcardModal
         isOpen={isFlashcardOpen}
         onClose={() => setIsFlashcardOpen(false)}
-        kanjiList={filteredKanji}
+        cardList={isVocabulary ? vocabularyCards : filteredKanji}
       />
 
       {/* Sign-in / Sign-up Modal */}

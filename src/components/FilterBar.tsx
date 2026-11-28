@@ -7,19 +7,8 @@ import { BookFilter } from '@/types/kanji';
 interface FilterBarProps {
   activeTab: BookFilter;
   onTabChange: (tab: BookFilter) => void;
-  selectedLesson: number | 'all';
-  onLessonChange: (lesson: number | 'all') => void;
-  selectedJlpt: string | 'all';
-  onJlptChange: (jlpt: string | 'all') => void;
   viewMode: 'grid' | 'compact';
   onViewModeChange: (mode: 'grid' | 'compact') => void;
-  counts: {
-    total: number;
-    lessons: number;
-    custom: number;
-    bookmarked: number;
-  };
-  availableLessons: number[];
   hasActiveFilters: boolean;
   onResetFilters: () => void;
 }
@@ -27,30 +16,23 @@ interface FilterBarProps {
 export const FilterBar: React.FC<FilterBarProps> = ({
   activeTab,
   onTabChange,
-  selectedLesson,
-  onLessonChange,
-  selectedJlpt,
-  onJlptChange,
   viewMode,
   onViewModeChange,
-  counts,
-  availableLessons,
   hasActiveFilters,
   onResetFilters,
 }) => {
   const tabs: {
     id: BookFilter;
     label: string;
-    count: number;
     icon?: React.ReactNode;
   }[] = [
-    { id: 'all', label: 'Tất cả', count: counts.total },
-    { id: 'lessons', label: 'Học theo bài', count: counts.lessons },
-    { id: 'custom', label: 'Tự thêm', count: counts.custom },
+    { id: 'all', label: 'Tất cả' },
+    { id: 'lessons', label: 'Kanji theo bài' },
+    { id: 'vocabulary', label: 'Từ vựng theo bài' },
+    { id: 'custom', label: 'Tự thêm' },
     {
       id: 'bookmarked',
       label: 'Đã lưu',
-      count: counts.bookmarked,
       icon: (
         <Star
           className={`w-3.5 h-3.5 ${
@@ -83,60 +65,13 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 >
                   {tab.icon}
                   <span>{tab.label}</span>
-                  <span
-                    className={`text-[11px] tabular-nums ${
-                      isActive ? 'text-red-600 font-bold' : 'text-slate-400'
-                    }`}
-                  >
-                    {tab.count}
-                  </span>
                 </button>
               );
             })}
           </div>
 
-          {/* Right Controls: Lesson, JLPT, Reset, View Mode */}
+          {/* Search reset and view mode */}
           <div className="flex items-center gap-2 ml-auto">
-            {availableLessons.length > 0 && (
-              <select
-                value={selectedLesson}
-                onChange={(e) =>
-                  onLessonChange(e.target.value === 'all' ? 'all' : Number(e.target.value))
-                }
-                aria-label="Lọc theo bài học"
-                className={`text-xs rounded-lg px-2.5 py-1.5 border outline-none transition-colors cursor-pointer ${
-                  selectedLesson !== 'all'
-                    ? 'bg-red-50/70 border-red-200 text-red-700 font-semibold'
-                    : 'bg-slate-50 hover:bg-slate-100/80 border-slate-200/80 text-slate-700 font-medium'
-                }`}
-              >
-                <option value="all">Tất cả bài</option>
-                {availableLessons.map((l) => (
-                  <option key={l} value={l}>
-                    Bài {l}
-                  </option>
-                ))}
-              </select>
-            )}
-
-            <select
-              value={selectedJlpt}
-              onChange={(e) => onJlptChange(e.target.value)}
-              aria-label="Lọc theo cấp độ JLPT"
-              className={`text-xs rounded-lg px-2.5 py-1.5 border outline-none transition-colors cursor-pointer ${
-                selectedJlpt !== 'all'
-                  ? 'bg-red-50/70 border-red-200 text-red-700 font-semibold'
-                  : 'bg-slate-50 hover:bg-slate-100/80 border-slate-200/80 text-slate-700 font-medium'
-              }`}
-            >
-              <option value="all">Mọi JLPT</option>
-              <option value="N5">JLPT N5</option>
-              <option value="N4">JLPT N4</option>
-              <option value="N3">JLPT N3</option>
-              <option value="N2">JLPT N2</option>
-              <option value="N1">JLPT N1</option>
-            </select>
-
             {hasActiveFilters && (
               <button
                 type="button"

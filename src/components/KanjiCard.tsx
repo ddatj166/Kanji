@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { ChevronRight, Star, Volume2 } from 'lucide-react';
+import type { StudyColumns } from '@/components/StudyColumnControl';
 import { KanjiEntry } from '@/types/kanji';
 import { speakJapanese } from '@/lib/speech';
 
@@ -10,6 +11,7 @@ interface KanjiCardProps {
   isBookmarked: boolean;
   lessonStyle?: boolean;
   lessonNumbers?: number[];
+  columns?: StudyColumns;
   onToggleBookmark: (id: string, e: React.MouseEvent) => void;
   onClick: () => void;
   viewMode: 'grid' | 'compact';
@@ -23,6 +25,7 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
   viewMode,
   lessonStyle,
   lessonNumbers,
+  columns,
 }) => {
   const handleAudio = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -45,27 +48,43 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
       .join(' · ');
 
   const lessonLabel = lessonNumbers?.map(number => `Bài ${number}`).join(' · ');
+  const termVisibility = columns?.term === false ? 'invisible' : '';
+  const readingVisibility = columns?.reading === false ? 'invisible' : '';
+  const meaningVisibility = columns?.meaning === false ? 'invisible' : '';
+  const audioVisibility = columns && !columns.term && !columns.reading ? 'invisible' : '';
+  const cardLabel = columns && !columns.term && !columns.reading && !columns.meaning ? 'Xem chi tiết Kanji' : undefined;
+  const bookmarkName = columns?.term !== false ? kanji.kanji : columns.meaning ? kanji.han_viet || meaning : 'thẻ này';
+  const bookmarkLabel = (isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + bookmarkName;
 
   if (viewMode === 'compact') {
+    const glyph = <span className={`study-row-kanji ${termVisibility}`} lang="ja">{kanji.kanji}</span>;
+    const definition = (
+      <span className={`study-row-definition ${columns ? 'text-right' : ''} ${meaningVisibility}`}>
+        <strong>{kanji.han_viet}</strong>
+        <span>{meaning}</span>
+        {!columns && readings && <small lang="ja">{readings}</small>}
+        {lessonLabel && <small>{lessonLabel}</small>}
+      </span>
+    );
     return (
       <article className="study-row">
-        <button type="button" onClick={onClick} className="study-row-main">
-          <span className="study-row-kanji" lang="ja">{kanji.kanji}</span>
-          <span className="study-row-definition">
-            <strong>{kanji.han_viet}</strong>
-            <span>{meaning}</span>
-            {readings && <small lang="ja">{readings}</small>}
-            {lessonLabel && <small>{lessonLabel}</small>}
-          </span>
+        <button type="button" onClick={onClick} className="study-row-main" aria-label={cardLabel}>
+          {columns ? (
+            <span className="study-lesson-row-content study-lesson-row-content--kanji">
+              {glyph}
+              <span lang="ja" className={`text-xs leading-snug text-[#655941] sm:text-sm ${readingVisibility}`}>{readings}</span>
+              {definition}
+            </span>
+          ) : <>{glyph}{definition}</>}
           <span className="study-row-level">{kanji.jlpt}</span>
           <ChevronRight size={16} className="study-row-chevron" aria-hidden="true"/>
         </button>
         <div className="study-row-actions">
-          <button type="button" onClick={handleAudio} aria-label={`Nghe phát âm ${kanji.kanji}`} title="Nghe phát âm">
+          <button type="button" onClick={handleAudio} aria-label={`Nghe phát âm ${kanji.kanji}`} title="Nghe phát âm" className={audioVisibility}>
             <Volume2 size={17}/>
           </button>
           <button type="button" onClick={e => onToggleBookmark(kanji.id, e)} aria-pressed={isBookmarked}
-            aria-label={(isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + kanji.kanji} title={isBookmarked ? 'Bỏ lưu' : 'Lưu chữ này'}>
+            aria-label={bookmarkLabel} title={isBookmarked ? 'Bỏ lưu' : 'Lưu chữ này'}>
             <Star size={17} fill={isBookmarked ? 'currentColor' : 'none'}/>
           </button>
         </div>
@@ -74,14 +93,23 @@ export const KanjiCard: React.FC<KanjiCardProps> = ({
   }
 
   if (lessonStyle) {
+    const glyph = <span lang="ja" className={`study-glyph-character ${termVisibility}`}>{kanji.kanji}</span>;
+    const definition = <>
+      <strong>{kanji.han_viet}</strong>
+      <small>{meaning}</small>
+      {lessonLabel && <em className="study-glyph-lesson">{lessonLabel}</em>}
+    </>;
     return <article className="study-glyph">
-      <button className="study-glyph-main" onClick={onClick}>
-        <span lang="ja">{kanji.kanji}</span>
-        <strong>{kanji.han_viet}</strong>
-        <small>{meaning}</small>
-        {lessonLabel && <em className="study-glyph-lesson">{lessonLabel}</em>}
+      <button type="button" className={columns ? 'study-glyph-main study-kanji-card' : 'study-glyph-main'} onClick={onClick} aria-label={cardLabel}>
+        {columns ? (
+          <span className="study-card-columns">
+            {glyph}
+            <span lang="ja" className={`text-sm leading-snug text-[#655941] ${readingVisibility}`}>{readings}</span>
+            <span className={`col-span-2 grid gap-0.5 text-right ${meaningVisibility}`}>{definition}</span>
+          </span>
+        ) : <>{glyph}{definition}</>}
       </button>
-      <button className="study-star" aria-label={(isBookmarked ? 'Bỏ lưu ' : 'Lưu ') + kanji.kanji}
+      <button type="button" className="study-star" aria-label={bookmarkLabel}
         aria-pressed={isBookmarked} onClick={e=>onToggleBookmark(kanji.id,e)}>
         <Star size={15} fill={isBookmarked ? 'currentColor' : 'none'}/>
       </button>

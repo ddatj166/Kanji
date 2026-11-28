@@ -10,6 +10,7 @@ export { lessons };
 type Lesson = (typeof lessons)[number];
 const sources = Array.from(new Set(lessons.map((lesson) => lesson.source)));
 const sourceNames = ['Vở luyện viết', 'Phiếu luyện Kanji', 'Minna no Nihongo II'];
+const worksheetLessonNumbers = lessons.map(lesson => lesson.number);
 
 export type StudySection = 'kanji' | 'reading' | 'writing';
 const titles: Record<number,string> = {
@@ -53,13 +54,15 @@ export function StudyCover({children, preview, openPreview, randomize, canRandom
   );
 }
 
-export function LessonPicker({lesson, select, practice, section, changeSection, ...coverControls}: CoverControls & {
-  lesson: Lesson; select: (n: number) => void; practice: () => void;
-  section: StudySection; changeSection: (s: StudySection) => void;
+export function StudyLessonControl({number, options, order = options, select}: {
+  number: number;
+  options: number[];
+  order?: number[];
+  select: (number: number) => void;
 }) {
-  const lessonIndex = lessons.findIndex(item => item.number === lesson.number);
-  const previous = lessons[lessonIndex - 1];
-  const next = lessons[lessonIndex + 1];
+  const index = order.indexOf(number);
+  const previous = order[index - 1];
+  const next = order[index + 1];
 
   useEffect(() => {
     function handleArrow(event: KeyboardEvent) {
@@ -68,16 +71,35 @@ export function LessonPicker({lesson, select, practice, section, changeSection, 
       if (event.target instanceof HTMLElement &&
         (event.target.isContentEditable || event.target.closest('input, textarea, select'))) return;
       const target = event.key === 'ArrowLeft' ? previous : event.key === 'ArrowRight' ? next : undefined;
-      if (target) {
+      if (target !== undefined) {
         event.preventDefault();
-        select(target.number);
+        select(target);
       }
     }
     window.addEventListener('keydown', handleArrow);
     return () => window.removeEventListener('keydown', handleArrow);
   }, [previous, next, select]);
 
-  const bookLessons = lessons.filter(l => l.source === lesson.source);
+  return <div className="study-lesson-control">
+    <button type="button" className="study-step" onClick={() => previous !== undefined && select(previous)}
+      disabled={previous === undefined} aria-label="Bài trước" title={previous === undefined ? 'Bài đầu tiên' : `Bài ${previous}`}>
+      <ChevronLeft size={17}/>
+    </button>
+    <select aria-label="Bài học" value={number} onChange={event => select(Number(event.target.value))}>
+      {options.map(option => <option key={option} value={option}>Bài {option}</option>)}
+    </select>
+    <button type="button" className="study-step" onClick={() => next !== undefined && select(next)}
+      disabled={next === undefined} aria-label="Bài sau" title={next === undefined ? 'Bài cuối cùng' : `Bài ${next}`}>
+      <ChevronRight size={17}/>
+    </button>
+  </div>;
+}
+
+export function LessonPicker({lesson, select, practice, section, changeSection, ...coverControls}: CoverControls & {
+  lesson: Lesson; select: (n: number) => void; practice: () => void;
+  section: StudySection; changeSection: (s: StudySection) => void;
+}) {
+  const bookLessons = lessons.filter(l => l.source === lesson.source).map(l => l.number);
   const sections = [
     {id:'kanji', label:'Chữ Kanji', count:lesson.ids.length, Icon:Grid2X2},
     {id:'reading', label:'Luyện đọc', count:lesson.words.length, Icon:BookOpen},
@@ -89,18 +111,7 @@ export function LessonPicker({lesson, select, practice, section, changeSection, 
           <select aria-label="Tài liệu" value={lesson.source} onChange={e=>select(lessons.find(l=>l.source===e.target.value)!.number)}>
             {sources.map((source,i)=><option key={source} value={source}>{sourceNames[i]}</option>)}</select>
           <span aria-hidden="true">/</span>
-          <div className="study-lesson-control">
-          <button type="button" className="study-step" onClick={() => previous && select(previous.number)}
-            disabled={!previous} aria-label="Bài trước" title={previous ? `Bài ${previous.number}` : 'Bài đầu tiên'}>
-            <ChevronLeft size={17}/>
-          </button>
-          <select aria-label="Bài học" value={lesson.number} onChange={e=>select(Number(e.target.value))}>
-            {bookLessons.map(l=><option key={l.number} value={l.number}>Bài {l.number}</option>)}</select>
-          <button type="button" className="study-step" onClick={() => next && select(next.number)}
-            disabled={!next} aria-label="Bài sau" title={next ? `Bài ${next.number}` : 'Bài cuối cùng'}>
-            <ChevronRight size={17}/>
-          </button>
-          </div>
+          <StudyLessonControl number={lesson.number} options={bookLessons} order={worksheetLessonNumbers} select={select}/>
         </div>
         <h2>{titles[lesson.number]}</h2>
         <p>{lesson.ids.length} chữ Kanji <span>·</span> {lesson.words.length} mục luyện đọc <span>·</span> Trang {lesson.pages.join(', ')}</p>
